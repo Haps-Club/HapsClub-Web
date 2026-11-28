@@ -361,7 +361,7 @@ def build(prune=True):
       <input type="hidden" name="ml-submit" value="1"><input type="hidden" name="anticsrf" value="true">
       <button class="btn or" type="submit">Get the Tuesday edit</button>
     </form>
-    <div class="join-note mono mute" id="joinnote">Join 1,400+ Angelenos. One email a week. Leave any&nbsp;time.</div>
+    <div class="join-note mono mute" id="joinnote">Join 1,900+ Angelenos. One email a week. Leave any&nbsp;time.</div>
     <div class="stats">
       <div><div class="num c-sig" data-count="{total}">{total}</div><p class="mono mute">Picks this week</p></div>
       <div><div class="num c-free" data-count="{free}">{free}</div><p class="mono mute">Free&nbsp;picks</p></div>
