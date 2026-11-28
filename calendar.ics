@@ -193,19 +193,6 @@ DESCRIPTION:Runs Nov 27 - Nov 28. Two days of house and techno across thre
 URL:https://www.time-warp.de/usa/la/
 END:VEVENT
 BEGIN:VEVENT
-UID:fd66981b44bf1f319711@haps.club
-DTSTAMP:20261123T000000Z
-DTSTART:20261128T040000Z
-DTEND:20261128T063000Z
-SUMMARY:The Holiday in Concert at Dolby Theatre
-LOCATION:Dolby Theatre\, Hollywood\, 6801 Hollywood Blvd\, Los Angeles\, C
- A 90028
-DESCRIPTION:The 2006 movie plays on a big screen while an orchestra perfor
- ms the score live. One night only. Price: From $49.50.\nhttps://www.dolby
- theatre.com/events/details/the_holiday_in_concert
-URL:https://www.dolbytheatre.com/events/details/the_holiday_in_concert
-END:VEVENT
-BEGIN:VEVENT
 UID:b2a7b0704d18f84a274e@haps.club
 DTSTAMP:20261123T000000Z
 DTSTART:20261128T040000Z

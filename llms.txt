@@ -30,7 +30,6 @@ Hand-picked, dated events for the next 14 days, generated from the site's data a
 - [California Collectives: Asian American Moderns at the Vincent Price Art Museum](https://www.lacma.org/art/exhibition/california-collectives-asian-american-moderns-1924-1965-vincent-price-gallery): Sat Nov 21 · Vincent Price Art Museum, Monterey Park · Eastside · Varies
 - [LA Kings Holiday Ice Festival at L.A. LIVE](https://link.bucketlisters.com/Tw8k): Fri Nov 27 · L.A. LIVE, Downtown · Downtown · From $25
 - [Time Warp Los Angeles at ACE Mission](https://www.time-warp.de/usa/la/): Fri Nov 27 · ACE*Mission, Boyle Heights · Eastside · Tickets
-- [The Holiday in Concert at Dolby Theatre](https://www.dolbytheatre.com/events/details/the_holiday_in_concert): Fri Nov 27 · Dolby Theatre, Hollywood · Hollywood · From $49.50
 - [Home Alone in Concert at Walt Disney Concert Hall](https://www.laphil.com/events/instances/1py8126p/2026-11-27/home-alone-in-concert-2026): Fri Nov 27 · Walt Disney Concert Hall, Downtown · Downtown · From $90
 - [A Charlie Brown Christmas at Catalina Jazz Club](https://www.catalinajazzclub.com/): Fri Nov 27 · Catalina Jazz Club, 6725 W Sunset Blvd · Hollywood · Tickets
 - [Bob Baker's Nutcracker at Sierra Madre Playhouse](https://www.sierramadreplayhouse.org/2027/theatre-family-bob-bakers-nutcracker): Sat Nov 28 · Sierra Madre Playhouse, Sierra Madre · Citywide · From $25
@@ -46,6 +45,11 @@ Hand-picked, dated events for the next 14 days, generated from the site's data a
 - [Winterfest Arts & Crafts Festival and Tree Lighting at Christmas Tree Lane](https://christmastreelane.net/events): Sat Dec 5 · Christmas Tree Lane, Altadena · Citywide · Free
 - [Hanukkah Festival at the Skirball](https://www.skirball.org/programs/hanukkah-festival): Sun Dec 6 · Skirball Cultural Center, Sepulveda Pass · Westside · $23 adults
 - [Joseph Wright of Derby: Painter and Draftsman at the Getty](https://www.getty.edu/calendar/derby-painter-draftsman/): Sun Dec 6 · Getty Center, Brentwood · Westside · Free, reserve
+- [Figuring Space at The Geffen Contemporary at MOCA](https://www.moca.org/events/figuring-space): Fri Dec 11 · The Geffen Contemporary at MOCA, Little Tokyo · Downtown · $12
+- [Mindy Seu: A Recital of Citations at REDCAT](https://www.redcat.org/events/recital-citations): Fri Dec 11 · REDCAT, Downtown · Downtown · $25
+- [New Orleans Legends with Andy Garcia](https://www.catalinajazzclub.com/): Fri Dec 11 · Catalina Jazz Club, 6725 W Sunset Blvd · Hollywood · From $83
+- [Notte Italiana at Eataly](https://www.eventbrite.com/e/notte-italiana-holidays-at-eataly-tickets-2003690997712): Fri Dec 11 · Eataly, Century City · Westside · Tickets
+- [Gilmore Girls Holidays at Warner Bros. Studio Tour Hollywood](https://www.wbstudiotour.com/tour/gilmore-girls-holidays/): Sat Dec 12 · Warner Bros. Studio Tour Hollywood, Burbank · Citywide · From $79
 <!-- /AUTO:WEEK -->
 
 ## Guides
