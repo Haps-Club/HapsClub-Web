@@ -461,7 +461,7 @@ Updated 2026-11-29. Generated from https://haps.club/ data; times are America/Lo
 ### Culture
 - [Purpose at Geffen Playhouse](https://www.geffenplayhouse.org/shows/purpose/): Geffen Playhouse, Westwood, 10886 Le Conte Ave, Los Angeles, CA 90024 · Westside
 - [Lucas Museum of Narrative Art](https://lucasmuseum.org/plan-your-visit): Exposition Park · Citywide · new
-- [MAUM Market at ROW DTLA](https://www.maummarket.com/): ROW DTLA · Downtown
+- [MAUM Market at ROW DTLA](https://maum.market/lax): Dock Street, ROW DTLA · Downtown
 - [Cookie Queens](https://www.ticketingcookiequeens.com/): In theaters · Citywide · new
 - [Skylight Books](https://www.skylightbooks.com/): Los Feliz · Eastside
 - [Evergreen at Sabbatikal](https://sabbatikal.com): Sabbatikal, 1224 25th St, Santa Monica · Westside · new
@@ -471,25 +471,25 @@ Updated 2026-11-29. Generated from https://haps.club/ data; times are America/Lo
 - [Holly Jolly Christmas Bar at 3rd Base](https://3rdbasehollywood.com/): 3rd Base, Hollywood, 1562 N Cahuenga Blvd, Hollywood, CA 90028 · Hollywood
 - [Matilda's](https://matildasbakery.com/): 3200 Airport Ave, Santa Monica · Westside · new
 - [Ueki at Blue Ribbon Sushi](https://palisadesvillageca.com/dining/ueki-at-blue-ribbon-sushi/): Palisades Village, Pacific Palisades · Westside · new
-- [The Hart and the Hunter](https://hoodline.com/2026/09/the-hart-and-the-hunter-returns-to-west-hollywood-after-five-year-absence/): Palihotel Melrose, West Hollywood · Hollywood · new
+- [The Hart and the Hunter](https://www.palisociety.com/hotels/melrose/dining): Palihotel Melrose, 7950 Melrose Ave · Hollywood · new
 - [Marina del Rey Farmers’ Market](https://beaches.lacounty.gov/mdrfarmersmarket/): Marina del Rey · Westside
-- [Vandell](https://www.instagram.com/vandell.la/): Los Feliz · Eastside · new
+- [Vandell](https://www.thevandell.com/): 1966 Hillhurst Ave, Los Feliz · Eastside · new
 - [San Damián](https://damianrestaurants.com/san-damian/): Venice · Westside · new
 - [West Side Oyster Club](https://www.westsideoysterclub.com/): Santa Monica · Westside · new
 - [The Tasting Kitchen](https://www.thetastingkitchen.com/): Venice · Westside
-- [Smorgasburg LA — Sundays](https://smorgasburg.com/): DTLA · Downtown
+- [Smorgasburg LA — Sundays](https://smorgasburg.com/new-york/los-angeles): 777 S Alameda St, DTLA · Downtown
 - [Alta Adams](https://altaadams.com): West Adams · Mid-City
-- [Cinnies at Grand Central Market](https://www.grandcentralmarket.com): DTLA · Downtown
+- [Cinnies at Grand Central Market](https://grandcentralmarket.com/vendor/cinnies/): DTLA · Downtown
 - [Lielle](https://www.lielle.la): Pico-Robertson · Mid-City
 - [Gjelina](https://www.gjelina.com/): Venice · Westside
-- [Guelaguetza](https://www.google.com/maps/search/Guelaguetza+Restaurant+Los+Angeles): Koreatown · Mid-City
+- [Guelaguetza](https://www.ilovemole.com/): 3014 W Olympic Blvd, Koreatown · Mid-City
 - [Mh Zh](https://www.instagram.com/mh.zh/): Echo Park · Eastside
 - [All Time](https://www.alltimelosangeles.com/): Los Feliz · Eastside
 - [Tacos 1986](https://www.tacos1986.com/): Citywide · Citywide
 - [Bavel](https://baveldtla.com/): Arts District · Downtown
 - [Phorage](https://www.phoragela.com/): Palms · Westside
-- [Twentieth Street Garden](https://www.twentiethstreetgarden.com/upcomingevents): Santa Monica · Westside
-- [Teddy's Hot House](https://maps.apple.com/?address=1915%20Lincoln%20Blvd,%20Venice,%20CA%2090291&q=Teddy%E2%80%99s%20Hot%20House): Venice · Westside
+- [Twentieth Street Garden](https://www.twentiethstreetgarden.com/): 2267 W 20th St, West Adams · Mid-City
+- [Teddy's Hot House](https://www.teddyshothouse.com/): 1915 Lincoln Blvd, Venice · Westside
 - [Bodega + Palms](https://bodegaandpalms.com/): 1915 Penmar Ave, Venice · Westside · new
 - [Bar Fortuna](https://lamag.com/food/bar-fortuna-california-italian-wine-bar-opens-main-street-santa-monica/): 2917 Main St, Santa Monica · Westside · new
 - [Spacca Tutto](https://www.spaccatutto.com/): Palisades Village, Pacific Palisades, 15255 Palisades Village Ln, Pacific Palisades, CA 90272 · Westside
@@ -504,19 +504,19 @@ Updated 2026-11-29. Generated from https://haps.club/ data; times are America/Lo
 - [LA Kings Holiday Ice Festival](https://link.bucketlisters.com/Tw8k):  · Downtown
 
 ### Music
-- [Mic Drop karaoke lounge](https://www.micdrop.la/): West Hollywood · Hollywood · new
+- [Mic Drop karaoke lounge](https://micdropkaraoke.com/): 8811 Santa Monica Blvd, West Hollywood · Hollywood · new
 - [Sunday Jazz at The World Stage](https://www.leimertparkjazzfestival.org/sunday-jazz): Leimert Park · Mid-City
 - [Alana's Open Mic](https://www.handstamp.com/e/alanas-open-mic-mar-vista-6b8yr5oj): Mar Vista · Westside
-- [Jazz nightly at Sam First](https://samfirstbar.com/): Westchester · Westside
+- [Live jazz at Sam First](https://samfirstbar.com/): 6171 W Century Blvd, Westchester · Westside
 - [The World Stage: Thursday Jam](https://theworldstage.org): The World Stage, Leimert Park · Mid-City
 - [Elf in Concert at Walt Disney Concert Hall](https://www.laphil.com/events/elf-in-concert): Walt Disney Concert Hall, Downtown, 111 S Grand Ave, Los Angeles, CA 90012 · Downtown
 
 ### Outdoors
 - [Enchanted: Forest of Light at Descanso Gardens](https://www.descansogardens.org/enchanted/): Descanso Gardens, La Cañada Flintridge, 1418 Descanso Dr, La Cañada Flintridge, CA 91011 · Eastside
-- [Venice Run Club — Long Run Saturday](https://venicerunclub.co/pages/schedule): Venice · Westside
+- [Venice Run Club — Long Run Saturday](https://venicerunclub.co/pages/schedule): 2150 Dell Ave, Venice · Westside
 - [Get on the water in the Marina](https://visitmdr.com/play/activities-marina-del-rey): Marina del Rey · Westside
-- [Runyon Canyon](https://www.alltrails.com/parks/us/california/runyon-canyon-park): Hollywood · Hollywood
-- [Escondido Falls](https://www.alltrails.com/trail/us/california/escondido-falls-trail): Malibu · Westside
+- [Runyon Canyon](https://www.laparks.org/park/runyon-canyon): 2000 N Fuller Ave, Hollywood · Hollywood
+- [Escondido Falls](https://mrca.ca.gov/parks/park-listing/escondido-canyon-park/): 27200 Winding Way, Malibu · Westside
 - [Primal Moves Venice](https://linktr.ee/primalveniceevents): Primal Moves, Venice · Westside
 
 ## Newsletter archive

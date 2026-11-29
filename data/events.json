@@ -959,9 +959,9 @@
       "tags": "food",
       "area": "hollywood",
       "hood": "west-hollywood",
-      "where": "Palihotel Melrose, West Hollywood",
+      "where": "Palihotel Melrose, 7950 Melrose Ave",
       "price": "$$",
-      "link": "https://hoodline.com/2026/09/the-hart-and-the-hunter-returns-to-west-hollywood-after-five-year-absence/",
+      "link": "https://www.palisociety.com/hotels/melrose/dining",
       "added": "2026-11-04"
     },
     {
@@ -997,9 +997,9 @@
       "tags": "culture free",
       "area": "dtla",
       "hood": "dtla",
-      "where": "ROW DTLA",
+      "where": "Dock Street, ROW DTLA",
       "price": "Free",
-      "link": "https://www.maummarket.com/"
+      "link": "https://maum.market/lax"
     },
     {
       "title": "Vandell",
@@ -1009,9 +1009,9 @@
       "tags": "food date",
       "area": "eastside",
       "hood": "los-feliz",
-      "where": "Los Feliz",
+      "where": "1966 Hillhurst Ave, Los Feliz",
       "price": "",
-      "link": "https://www.instagram.com/vandell.la/",
+      "link": "https://www.thevandell.com/",
       "added": "2026-11-04"
     },
     {
@@ -1022,9 +1022,9 @@
       "tags": "music date",
       "area": "hollywood",
       "hood": "west-hollywood",
-      "where": "West Hollywood",
+      "where": "8811 Santa Monica Blvd, West Hollywood",
       "price": "",
-      "link": "https://www.micdrop.la/",
+      "link": "https://micdropkaraoke.com/",
       "added": "2026-11-04"
     },
     {
@@ -1097,7 +1097,7 @@
       "tags": "outdoors free",
       "area": "westside",
       "hood": "venice",
-      "where": "Venice",
+      "where": "2150 Dell Ave, Venice",
       "price": "Free",
       "link": "https://venicerunclub.co/pages/schedule"
     },
@@ -1126,15 +1126,15 @@
       "link": "https://visitmdr.com/play/activities-marina-del-rey"
     },
     {
-      "title": "Jazz nightly at Sam First",
+      "title": "Live jazz at Sam First",
       "month": "Now",
       "day": "♪",
       "cat": "Music",
       "tags": "music",
       "area": "westside",
       "hood": "westchester",
-      "where": "Westchester",
-      "price": "2 sets nightly",
+      "where": "6171 W Century Blvd, Westchester",
+      "price": "Tickets",
       "link": "https://samfirstbar.com/"
     },
     {
@@ -1145,9 +1145,9 @@
       "tags": "food free",
       "area": "dtla",
       "hood": "dtla",
-      "where": "DTLA",
-      "price": "",
-      "link": "https://smorgasburg.com/"
+      "where": "777 S Alameda St, DTLA",
+      "price": "Free",
+      "link": "https://smorgasburg.com/new-york/los-angeles"
     },
     {
       "title": "Alta Adams",
@@ -1171,7 +1171,7 @@
       "hood": "dtla",
       "where": "DTLA",
       "price": "",
-      "link": "https://www.grandcentralmarket.com"
+      "link": "https://grandcentralmarket.com/vendor/cinnies/"
     },
     {
       "title": "Lielle",
@@ -1193,9 +1193,9 @@
       "tags": "outdoors free",
       "area": "hollywood",
       "hood": "hollywood",
-      "where": "Hollywood",
-      "price": "",
-      "link": "https://www.alltrails.com/parks/us/california/runyon-canyon-park"
+      "where": "2000 N Fuller Ave, Hollywood",
+      "price": "Free",
+      "link": "https://www.laparks.org/park/runyon-canyon"
     },
     {
       "title": "Gjelina",
@@ -1217,9 +1217,9 @@
       "tags": "food",
       "area": "midcity",
       "hood": "koreatown",
-      "where": "Koreatown",
+      "where": "3014 W Olympic Blvd, Koreatown",
       "price": "",
-      "link": "https://www.google.com/maps/search/Guelaguetza+Restaurant+Los+Angeles"
+      "link": "https://www.ilovemole.com/"
     },
     {
       "title": "Mh Zh",
@@ -1300,9 +1300,9 @@
       "tags": "outdoors free",
       "area": "westside",
       "hood": "malibu",
-      "where": "Malibu",
+      "where": "27200 Winding Way, Malibu",
       "price": "",
-      "link": "https://www.alltrails.com/trail/us/california/escondido-falls-trail"
+      "link": "https://mrca.ca.gov/parks/park-listing/escondido-canyon-park/"
     },
     {
       "title": "Twentieth Street Garden",
@@ -1310,11 +1310,11 @@
       "day": "★",
       "cat": "Food",
       "tags": "food date",
-      "area": "westside",
+      "area": "midcity",
       "hood": "west-adams",
-      "where": "Santa Monica",
+      "where": "2267 W 20th St, West Adams",
       "price": "",
-      "link": "https://www.twentiethstreetgarden.com/upcomingevents"
+      "link": "https://www.twentiethstreetgarden.com/"
     },
     {
       "title": "Teddy's Hot House",
@@ -1324,9 +1324,9 @@
       "tags": "food",
       "area": "westside",
       "hood": "venice",
-      "where": "Venice",
-      "price": "",
-      "link": "https://maps.apple.com/?address=1915%20Lincoln%20Blvd,%20Venice,%20CA%2090291&q=Teddy%E2%80%99s%20Hot%20House"
+      "where": "1915 Lincoln Blvd, Venice",
+      "price": "$48 drop-in",
+      "link": "https://www.teddyshothouse.com/"
     },
     {
       "title": "Bodega + Palms",
