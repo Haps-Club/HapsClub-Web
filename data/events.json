@@ -1,21 +1,7 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-29",
   "weekLabel": "Week of Nov 23",
   "featured": [
-    {
-      "title": "Felipe Baeza: Anima at the Hammer",
-      "pill": "Free · Now open",
-      "tagline": "Over 40 works in the artist's first Los Angeles museum survey.",
-      "meta": "Tue–Sun 11 AM–6 PM · Westwood · Free",
-      "cta": "Details",
-      "link": "https://hammer.ucla.edu/exhibitions/2026/felipe-baeza-anima",
-      "tags": "culture free",
-      "area": "westside",
-      "where": "Hammer Museum, Westwood",
-      "price": "Free",
-      "starts": "20261121T110000",
-      "ends": "20270404T180000"
-    },
     {
       "title": "Haps Club Dinner at Hermanito Broadway",
       "pill": "From $79 · Thu 12/17",
@@ -32,17 +18,32 @@
       "lead": true
     },
     {
-      "title": "Enchanted: Forest of Light at Descanso Gardens",
-      "pill": "From $29 · Through Jan 9",
-      "tagline": "The light walk turns 10, with a new laser show that ends in snowfall.",
-      "meta": "Nightly through Jan 9 · La Cañada Flintridge · From $29",
-      "cta": "Get tickets",
-      "link": "https://www.descansogardens.org/enchanted/",
+      "title": "Drawing in the Dark at the Getty",
+      "pill": "Free · Sat 12/5",
+      "tagline": "Sketch costumed models under candle-style light, inspired by Joseph Wright of Derby. Any skill level.",
+      "meta": "Sat Dec 5 · 5–9 PM · Brentwood · Free",
+      "cta": "Details",
+      "link": "https://www.getty.edu/calendar/drawing-in-the-dark/",
+      "tags": "culture free date",
+      "area": "westside",
+      "where": "Getty Center, Brentwood",
+      "price": "Free",
+      "starts": "20261205T170000",
+      "ends": "20261205T210000"
+    },
+    {
+      "title": "Marina del Rey Holiday Boat Parade",
+      "pill": "Sat 12/12",
+      "tagline": "The 64th parade of lit-up boats, themed Hollywood Under the Stars. Get to Burton Chace Park early.",
+      "meta": "Sat Dec 12 · Light show 5:45, parade 6–8 PM · Marina del Rey",
+      "cta": "Details",
+      "link": "https://mdrboatparade.org/parade-schedule",
       "tags": "outdoors date",
-      "area": "eastside",
-      "where": "Descanso Gardens, La Cañada Flintridge",
-      "price": "From $29",
-      "ends": "20270109T235900"
+      "area": "westside",
+      "where": "Burton Chace Park, Marina del Rey",
+      "price": "Details",
+      "starts": "20261212T174500",
+      "ends": "20261212T200000"
     }
   ],
   "events": [
@@ -242,50 +243,6 @@
       "addr": "800 W Olympic Blvd"
     },
     {
-      "title": "Time Warp Los Angeles at ACE Mission",
-      "month": "NOV",
-      "day": "27",
-      "cat": "Music",
-      "tags": "music date",
-      "area": "eastside",
-      "where": "ACE*Mission, Boyle Heights",
-      "price": "Tickets",
-      "link": "https://www.time-warp.de/usa/la/",
-      "tagline": "Two days of house and techno across three floors, with Helena Hauff b2b Juliana Huxtable, Richie Hawtin and Ben Klock. 21+.",
-      "starts": "20261127T140000",
-      "ends": "20261129T020000",
-      "addr": "516 S Mission Rd, Los Angeles, CA 90033"
-    },
-    {
-      "title": "Home Alone in Concert at Walt Disney Concert Hall",
-      "month": "NOV",
-      "day": "27",
-      "cat": "Music",
-      "tags": "music date",
-      "area": "dtla",
-      "where": "Walt Disney Concert Hall, Downtown",
-      "price": "From $90",
-      "link": "https://www.laphil.com/events/instances/1py8126p/2026-11-27/home-alone-in-concert-2026",
-      "tagline": "The Hollywood Bowl Orchestra plays John Williams' score live while Home Alone screens. Friday 8 PM and Saturday 2 PM.",
-      "starts": "20261127T200000",
-      "ends": "20261128T163000",
-      "addr": "111 S Grand Ave, Los Angeles, CA 90012"
-    },
-    {
-      "title": "A Charlie Brown Christmas at Catalina Jazz Club",
-      "month": "NOV",
-      "day": "27",
-      "cat": "Music",
-      "tags": "music date",
-      "area": "hollywood",
-      "where": "Catalina Jazz Club, 6725 W Sunset Blvd",
-      "price": "Tickets",
-      "link": "https://www.catalinajazzclub.com/",
-      "tagline": "David Benoit plays Vince Guaraldi with a children's choir. Two nights.",
-      "starts": "20261127T203000",
-      "ends": "20261128T223000"
-    },
-    {
       "title": "Bob Baker's Nutcracker at Sierra Madre Playhouse",
       "month": "NOV",
       "day": "28",
@@ -361,6 +318,21 @@
       "addr": "10361 W Pico Blvd"
     },
     {
+      "title": "Janis Siegel: The Art of Vocalese at Sam First",
+      "month": "DEC",
+      "day": "1",
+      "cat": "Music",
+      "tags": "music date",
+      "area": "westside",
+      "where": "Sam First, Westchester",
+      "price": "From $33.60",
+      "link": "https://www.samfirstbar.com/events/janis-siegel-album-release-the-art-of-vocalese-with-john-dimartino-darek-oles-clayton-cameron",
+      "tagline": "The Manhattan Transfer singer celebrates her 16th solo album. Two sets, 7:30 and 9:30, ticketed separately. Ages 14+.",
+      "starts": "20261201T193000",
+      "ends": "20261201T223000",
+      "addr": "6171 W Century Blvd #180, Los Angeles, CA 90045"
+    },
+    {
       "title": "Holiday Brass at Walt Disney Concert Hall",
       "month": "DEC",
       "day": "1",
@@ -391,6 +363,36 @@
       "addr": "350 S Grand Ave, Los Angeles, CA 90071"
     },
     {
+      "title": "DTLA ArtNight",
+      "month": "DEC",
+      "day": "3",
+      "cat": "Culture",
+      "tags": "culture free date",
+      "area": "dtla",
+      "where": "Galleries across Downtown Los Angeles",
+      "price": "Free",
+      "link": "https://dtlaartnight.com/",
+      "tagline": "First-Thursday art night: about fifty galleries, studios and museums open late across three neighborhoods, with a free trolley.",
+      "starts": "20261203T180000",
+      "ends": "20261203T220000",
+      "addr": "125 W 4th St, Los Angeles, CA 90013"
+    },
+    {
+      "title": "Wreath Making at Ovation Hollywood",
+      "month": "DEC",
+      "day": "3",
+      "cat": "Culture",
+      "tags": "culture date",
+      "area": "hollywood",
+      "where": "Ovation Hollywood, Hollywood",
+      "price": "Tickets",
+      "link": "https://www.ovationhollywood.com/events/crafts-cocktails-wreath-making",
+      "tagline": "Build a 10-inch wreath with a local floral artist, cocktails and snacks included. Space is limited.",
+      "starts": "20261203T183000",
+      "ends": "20261203T203000",
+      "addr": "6801 Hollywood Blvd"
+    },
+    {
       "title": "Makers Market at Craft Contemporary",
       "month": "DEC",
       "day": "4",
@@ -419,6 +421,36 @@
       "starts": "20261204T200000",
       "ends": "20261205T213000",
       "addr": "631 W 2nd St, Los Angeles, CA 90012"
+    },
+    {
+      "title": "Artur Zakiyan: The Sound of Armenia at Catalina Jazz Club",
+      "month": "DEC",
+      "day": "4",
+      "cat": "Music",
+      "tags": "music date",
+      "area": "hollywood",
+      "where": "Catalina Jazz Club, 6725 W Sunset Blvd",
+      "price": "Tickets",
+      "link": "https://catalinajazzclub.com/",
+      "tagline": "Two nights of Armenian music in a jazz room. Doors 7, show 8:30.",
+      "starts": "20261204T203000",
+      "ends": "20261205T223000",
+      "addr": "6725 W Sunset Blvd"
+    },
+    {
+      "title": "Palisades Village Tree Lighting and Holiday Stroll",
+      "month": "DEC",
+      "day": "5",
+      "cat": "Outdoors",
+      "tags": "outdoors culture",
+      "area": "westside",
+      "where": "Palisades Village, Pacific Palisades",
+      "price": "RSVP",
+      "link": "https://palisadesvillageca.com/events/christmas-tree-lighting-and-holiday-stroll/",
+      "tagline": "Holiday market from 11, live music all day, then Santa lights the tree at 5:30 and the snow starts.",
+      "starts": "20261205T110000",
+      "ends": "20261205T190000",
+      "addr": "15225 Palisades Village Ln, Pacific Palisades, CA 90272"
     },
     {
       "title": "Nutcracker Brunch at ORLA",
@@ -452,6 +484,21 @@
       "addr": "Santa Rosa Ave & Mariposa St, Altadena, CA 91001"
     },
     {
+      "title": "Drawing in the Dark at the Getty",
+      "month": "DEC",
+      "day": "5",
+      "cat": "Culture",
+      "tags": "culture free date",
+      "area": "westside",
+      "where": "Getty Center, Brentwood",
+      "price": "Free",
+      "link": "https://www.getty.edu/calendar/drawing-in-the-dark/",
+      "tagline": "Drop in and sketch costumed models under candle-style lighting inspired by Joseph Wright of Derby. All skill levels, no ticket needed.",
+      "starts": "20261205T170000",
+      "ends": "20261205T210000",
+      "addr": "1200 Getty Center Dr, Los Angeles, CA 90049"
+    },
+    {
       "title": "Hanukkah Festival at the Skirball",
       "month": "DEC",
       "day": "6",
@@ -467,6 +514,21 @@
       "addr": "2701 N Sepulveda Blvd, Los Angeles, CA 90049"
     },
     {
+      "title": "Call It Evil: Susan Neiman and Paul Holdengräber at the Wende",
+      "month": "DEC",
+      "day": "6",
+      "cat": "Culture",
+      "tags": "culture free",
+      "area": "westside",
+      "where": "Wende Museum Community Center, Culver City",
+      "price": "RSVP",
+      "link": "https://wendemuseum.org/event/call-it-evil-susan-neiman-and-paul-holdengraber-in-conversation/",
+      "tagline": "The philosopher talks about her new book with Paul Holdengräber, then a reception. RSVP; seats are first come.",
+      "starts": "20261206T140000",
+      "ends": "20261206T160000",
+      "addr": "10858 Culver Blvd, Culver City, CA 90230"
+    },
+    {
       "title": "Joseph Wright of Derby: Painter and Draftsman at the Getty",
       "month": "DEC",
       "day": "6",
@@ -480,6 +542,81 @@
       "starts": "20261206T160000",
       "ends": "20261206T173000",
       "addr": "1200 Getty Center Dr, Los Angeles, CA 90049"
+    },
+    {
+      "title": "Corre Larkin: Season to Taste at Zibby's Bookshop",
+      "month": "DEC",
+      "day": "6",
+      "cat": "Food",
+      "tags": "food culture free",
+      "area": "westside",
+      "where": "Zibby's Bookshop, Santa Monica",
+      "price": "RSVP",
+      "link": "https://www.eventbrite.com/e/corre-larkin-celebrates-instant-1-nyt-bestseller-season-to-taste-tickets-2004316008135",
+      "tagline": "The cookbook author in conversation with Kristen James, with bites from the book by O&V California.",
+      "starts": "20261206T160000",
+      "ends": "20261206T170000",
+      "addr": "1113 Montana Ave, Santa Monica, CA 90403"
+    },
+    {
+      "title": "Canto Ostinato at the Marciano Art Foundation",
+      "month": "DEC",
+      "day": "7",
+      "cat": "Music",
+      "tags": "music culture date",
+      "area": "midcity",
+      "where": "Marciano Art Foundation, Mid-Wilshire",
+      "price": "Tickets",
+      "link": "https://www.mondayeveningconcerts.org/canto-ostinato",
+      "tagline": "Monday Evening Concerts: ECHOI plays Simeon ten Holt's Canto Ostinato with Tacita Dean's film FILM. Mondays Dec 7 and 14, 7 PM.",
+      "starts": "20261207T190000",
+      "ends": "20261214T235900",
+      "addr": "4357 Wilshire Blvd, Los Angeles, CA 90010"
+    },
+    {
+      "title": "Kamasi Washington at Walt Disney Concert Hall",
+      "month": "DEC",
+      "day": "8",
+      "cat": "Music",
+      "tags": "music date",
+      "area": "dtla",
+      "where": "Walt Disney Concert Hall, Downtown",
+      "price": "From $101",
+      "link": "https://www.laphil.com/events/performances/4404/2026-12-08/kamasi-washington",
+      "tagline": "The saxophonist premieres new arrangements of Coltrane, Miles Davis and Sonny Rollins. 8 PM.",
+      "starts": "20261208T200000",
+      "ends": "20261208T223000",
+      "addr": "111 S Grand Ave, Los Angeles, CA 90012"
+    },
+    {
+      "title": "Hopscotch opens at West Harbor",
+      "month": "DEC",
+      "day": "11",
+      "cat": "Culture",
+      "tags": "culture date",
+      "area": "citywide",
+      "where": "West Harbor, San Pedro",
+      "price": "Tickets",
+      "link": "https://letshopscotch.com/losangeles",
+      "tagline": "A walk-through immersive art space on the San Pedro waterfront. Open 11 to 8, closed Wednesdays and Thursdays.",
+      "starts": "20261211T110000",
+      "ends": "20270103T200000",
+      "addr": "1332 S Harbor Blvd, San Pedro, CA 90731"
+    },
+    {
+      "title": "WeHo Winter Ice Rink",
+      "month": "DEC",
+      "day": "11",
+      "cat": "Outdoors",
+      "tags": "outdoors date",
+      "area": "hollywood",
+      "where": "West Hollywood Park, West Hollywood",
+      "price": "From $15",
+      "link": "https://wehoicerink.com/unlock",
+      "tagline": "Real ice in West Hollywood Park through Jan 3. 90-minute sessions, skates included. Opens 4 PM on Dec 11.",
+      "starts": "20261211T160000",
+      "ends": "20270103T213000",
+      "addr": "647 N San Vicente Blvd, West Hollywood, CA 90069"
     },
     {
       "title": "Figuring Space at The Geffen Contemporary at MOCA",
@@ -555,6 +692,21 @@
       "addr": "3400 Warner Blvd, Burbank, CA 91505"
     },
     {
+      "title": "Fistful of Love screening with Reynaldo Rivera at Craft Contemporary",
+      "month": "DEC",
+      "day": "12",
+      "cat": "Culture",
+      "tags": "culture",
+      "area": "midcity",
+      "where": "Craft Contemporary, Miracle Mile",
+      "price": "Pay what you wish",
+      "link": "https://www.craftcontemporary.org/programs/fistful-of-love-film-screening-and-conversation-with-reynaldo-rivera/",
+      "tagline": "Rivera's debut feature, built from his 1990s Hi8 footage, then a talk with the artist. RSVP required.",
+      "starts": "20261212T143000",
+      "ends": "20261212T170000",
+      "addr": "5814 Wilshire Blvd, Los Angeles, CA 90036"
+    },
+    {
       "title": "Gala Porras-Kim: Non-Consenting Collaborators at the Getty",
       "month": "DEC",
       "day": "12",
@@ -570,6 +722,21 @@
       "addr": "1200 Getty Center Dr, Los Angeles, CA 90049"
     },
     {
+      "title": "Marina del Rey Holiday Boat Parade",
+      "month": "DEC",
+      "day": "12",
+      "cat": "Outdoors",
+      "tags": "outdoors date",
+      "area": "westside",
+      "where": "Burton Chace Park, Marina del Rey",
+      "price": "Details",
+      "link": "https://mdrboatparade.org/parade-schedule",
+      "tagline": "The 64th parade of lit-up boats, themed Hollywood Under the Stars. Light show 5:45, parade 6 to 8.",
+      "starts": "20261212T174500",
+      "ends": "20261212T200000",
+      "addr": "13650 Mindanao Way, Marina del Rey, CA 90292"
+    },
+    {
       "title": "A Christmas Carol Goes Wrong at Ahmanson Theatre",
       "month": "DEC",
       "day": "12",
@@ -583,6 +750,21 @@
       "starts": "20261212T200000",
       "ends": "20270110T211000",
       "addr": "135 N Grand Ave, Los Angeles, CA 90012"
+    },
+    {
+      "title": "Salsa Navidad with Spanish Harlem Orchestra at The Soraya",
+      "month": "DEC",
+      "day": "12",
+      "cat": "Music",
+      "tags": "music date",
+      "area": "citywide",
+      "where": "The Soraya, Northridge",
+      "price": "From $43",
+      "link": "https://thesoraya.org/whats-on/en/spanish-harlem-orchestra-salsa-navidad",
+      "tagline": "The salsa band's holiday show with special guest Arturo Sandoval. 8 PM, limited seats left.",
+      "starts": "20261212T200000",
+      "ends": "20261212T223000",
+      "addr": "18111 Nordhoff St, Northridge, CA 91330"
     },
     {
       "title": "Celebración de las Artes at The Music Center",
@@ -629,6 +811,21 @@
       "ends": "20261219T223000"
     },
     {
+      "title": "2001: A Space Odyssey at LACMA",
+      "month": "DEC",
+      "day": "19",
+      "cat": "Culture",
+      "tags": "culture date",
+      "area": "midcity",
+      "where": "LACMA, Miracle Mile",
+      "price": "$10",
+      "link": "https://www.lacma.org/event/2001-space-odyssey",
+      "tagline": "Kubrick on a big screen for Third Weekends, paired with the Home of the Future show. 6 PM.",
+      "starts": "20261219T180000",
+      "ends": "20261219T200000",
+      "addr": "5905 Wilshire Blvd, Los Angeles, CA 90036"
+    },
+    {
       "title": "The Hot Sardines: Holiday Stomp",
       "month": "DEC",
       "day": "19",
@@ -656,6 +853,21 @@
       "starts": "20261220T110000",
       "ends": "20261220T163000",
       "addr": "135 N Grand Ave, Los Angeles, CA 90012"
+    },
+    {
+      "title": "Solstice Sound Bath at LACMA",
+      "month": "DEC",
+      "day": "21",
+      "cat": "Culture",
+      "tags": "culture outdoors",
+      "area": "midcity",
+      "where": "East West Bank Commons, LACMA",
+      "price": "$20",
+      "link": "https://www.lacma.org/event/solstice-sound-bath",
+      "tagline": "An outdoor sound bath on the longest night. Bring a mat or blanket and dress warm. 6 PM.",
+      "starts": "20261221T180000",
+      "ends": "20261221T190000",
+      "addr": "5905 Wilshire Blvd, Los Angeles, CA 90036"
     },
     {
       "title": "Poncho Sanchez New Year's Eve",

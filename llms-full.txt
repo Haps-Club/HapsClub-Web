@@ -4,7 +4,7 @@
 
 Haps Club is independent and editorial: a real person reading the city, not an algorithmic listings feed. Every pick names its LA neighborhood and links straight to the source. Coverage spans the Eastside, Westside, Hollywood, West Hollywood, Mid-City, Downtown, and beyond. Founded and written by Michael Abraham.
 
-Updated 2026-11-23. Generated from https://haps.club/ data; times are America/Los_Angeles.
+Updated 2026-11-29. Generated from https://haps.club/ data; times are America/Los_Angeles.
 
 ## Dated picks (Week of Nov 23 onward)
 
@@ -80,14 +80,6 @@ Updated 2026-11-23. Generated from https://haps.club/ data; times are America/Lo
 - Details: https://lazoo.org/plan-your-visit/special-experiences/zoolights/
 - About: The zoo grounds after dark with light displays, running select nights from Nov 20 to Jan 10. Check the closed dates before you go.
 
-### Felipe Baeza: Anima at the Hammer
-- When: Saturday, November 21 to Apr 4, 11:00 AM
-- Where: Hammer Museum, Westwood (Westside)
-- Price: Free
-- Category: 
-- Details: https://hammer.ucla.edu/exhibitions/2026/felipe-baeza-anima
-- About: Over 40 works in the artist's first Los Angeles museum survey.
-
 ### Has the Myth Been Shattered at The Broad
 - When: Saturday, November 21 to Apr 4, 11:00 AM
 - Where: The Broad, Downtown, 221 S Grand Ave (Downtown)
@@ -95,6 +87,14 @@ Updated 2026-11-23. Generated from https://haps.club/ data; times are America/Lo
 - Category: Culture
 - Details: https://www.thebroad.org/art/collection-exhibitions/has-myth-been-shattered
 - About: A free new show of six decades of art that uses the media as material. Through Apr 4.
+
+### Felipe Baeza: Anima at the Hammer
+- When: Saturday, November 21 to Apr 4, 11:00 AM
+- Where: Hammer Museum, Westwood, 10899 Wilshire Blvd, Los Angeles, CA 90024 (Westside)
+- Price: Free
+- Category: Culture
+- Details: https://hammer.ucla.edu/exhibitions/2026/felipe-baeza-anima
+- About: Over 40 works in Baeza's first museum survey in Los Angeles, rooted in printmaking. Free, Tuesday to Sunday.
 
 ### California Collectives: Asian American Moderns at the Vincent Price Art Museum
 - When: Saturday, November 21 to Mar 6, 11:00 AM
@@ -111,30 +111,6 @@ Updated 2026-11-23. Generated from https://haps.club/ data; times are America/Lo
 - Category: Outdoors
 - Details: https://link.bucketlisters.com/Tw8k
 - About: Skate under the lights, browse the holiday village, see the giant tree. Daily through Jan 3.
-
-### Time Warp Los Angeles at ACE Mission
-- When: Friday, November 27 to Nov 29, 2:00 PM
-- Where: ACE*Mission, Boyle Heights, 516 S Mission Rd, Los Angeles, CA 90033 (Eastside)
-- Price: Tickets
-- Category: Music
-- Details: https://www.time-warp.de/usa/la/
-- About: Two days of house and techno across three floors, with Helena Hauff b2b Juliana Huxtable, Richie Hawtin and Ben Klock. 21+.
-
-### Home Alone in Concert at Walt Disney Concert Hall
-- When: Friday, November 27 to Nov 28, 8:00 PM
-- Where: Walt Disney Concert Hall, Downtown, 111 S Grand Ave, Los Angeles, CA 90012 (Downtown)
-- Price: From $90
-- Category: Music
-- Details: https://www.laphil.com/events/instances/1py8126p/2026-11-27/home-alone-in-concert-2026
-- About: The Hollywood Bowl Orchestra plays John Williams' score live while Home Alone screens. Friday 8 PM and Saturday 2 PM.
-
-### A Charlie Brown Christmas at Catalina Jazz Club
-- When: Friday, November 27 to Nov 28, 8:30 PM
-- Where: Catalina Jazz Club, 6725 W Sunset Blvd (Hollywood)
-- Price: Tickets
-- Category: Music
-- Details: https://www.catalinajazzclub.com/
-- About: David Benoit plays Vince Guaraldi with a children's choir. Two nights.
 
 ### Bob Baker's Nutcracker at Sierra Madre Playhouse
 - When: Saturday, November 28 to Jan 3, 10:30 AM
@@ -176,6 +152,14 @@ Updated 2026-11-23. Generated from https://haps.club/ data; times are America/Lo
 - Details: https://www.theatreraymondkabbaz.com/4211km
 - About: A family story stretched between Paris and Tehran.
 
+### Janis Siegel: The Art of Vocalese at Sam First
+- When: Tuesday, December 1, 7:30 PM
+- Where: Sam First, Westchester, 6171 W Century Blvd #180, Los Angeles, CA 90045 (Westside)
+- Price: From $33.60
+- Category: Music
+- Details: https://www.samfirstbar.com/events/janis-siegel-album-release-the-art-of-vocalese-with-john-dimartino-darek-oles-clayton-cameron
+- About: The Manhattan Transfer singer celebrates her 16th solo album. Two sets, 7:30 and 9:30, ticketed separately. Ages 14+.
+
 ### Holiday Brass at Walt Disney Concert Hall
 - When: Tuesday, December 1, 8:00 PM
 - Where: Walt Disney Concert Hall, Downtown, 111 S Grand Ave, Los Angeles, CA 90012 (Downtown)
@@ -191,6 +175,22 @@ Updated 2026-11-23. Generated from https://haps.club/ data; times are America/Lo
 - Category: Culture
 - Details: https://downtownla.com/do/3rd-annual-grand-illuminations-opening-night-celebration
 - About: Holiday market from noon, stage show at 5 and the tree lighting at 5:30 PM, with a live band after. Free with RSVP.
+
+### DTLA ArtNight
+- When: Thursday, December 3, 6:00 PM
+- Where: Galleries across Downtown Los Angeles, 125 W 4th St, Los Angeles, CA 90013 (Downtown)
+- Price: Free
+- Category: Culture
+- Details: https://dtlaartnight.com/
+- About: First-Thursday art night: about fifty galleries, studios and museums open late across three neighborhoods, with a free trolley.
+
+### Wreath Making at Ovation Hollywood
+- When: Thursday, December 3, 6:30 PM
+- Where: Ovation Hollywood, Hollywood, 6801 Hollywood Blvd (Hollywood)
+- Price: Tickets
+- Category: Culture
+- Details: https://www.ovationhollywood.com/events/crafts-cocktails-wreath-making
+- About: Build a 10-inch wreath with a local floral artist, cocktails and snacks included. Space is limited.
 
 ### Makers Market at Craft Contemporary
 - When: Friday, December 4 to Dec 6, 11:00 AM
@@ -208,6 +208,22 @@ Updated 2026-11-23. Generated from https://haps.club/ data; times are America/Lo
 - Details: https://www.redcat.org/events/calarts-winter-dance-festival
 - About: CalArts dance students perform new works by four commissioned choreographers. About 90 minutes with one intermission.
 
+### Artur Zakiyan: The Sound of Armenia at Catalina Jazz Club
+- When: Friday, December 4 to Dec 5, 8:30 PM
+- Where: Catalina Jazz Club, 6725 W Sunset Blvd (Hollywood)
+- Price: Tickets
+- Category: Music
+- Details: https://catalinajazzclub.com/
+- About: Two nights of Armenian music in a jazz room. Doors 7, show 8:30.
+
+### Palisades Village Tree Lighting and Holiday Stroll
+- When: Saturday, December 5, 11:00 AM
+- Where: Palisades Village, Pacific Palisades, 15225 Palisades Village Ln, Pacific Palisades, CA 90272 (Westside)
+- Price: RSVP
+- Category: Outdoors
+- Details: https://palisadesvillageca.com/events/christmas-tree-lighting-and-holiday-stroll/
+- About: Holiday market from 11, live music all day, then Santa lights the tree at 5:30 and the snow starts.
+
 ### Nutcracker Brunch at ORLA
 - When: Saturday, December 5, 11:30 AM
 - Where: ORLA, Regent Santa Monica Beach, 1700 Ocean Ave (Westside)
@@ -224,6 +240,14 @@ Updated 2026-11-23. Generated from https://haps.club/ data; times are America/Lo
 - Details: https://christmastreelane.net/events
 - About: Arts and crafts booths from 3 to 9 PM, then the tree lighting at 6 PM on Santa Rosa Avenue. Free.
 
+### Drawing in the Dark at the Getty
+- When: Saturday, December 5, 5:00 PM
+- Where: Getty Center, Brentwood (Westside)
+- Price: Free
+- Category: 
+- Details: https://www.getty.edu/calendar/drawing-in-the-dark/
+- About: Sketch costumed models under candle-style light, inspired by Joseph Wright of Derby. Any skill level.
+
 ### Hanukkah Festival at the Skirball
 - When: Sunday, December 6, 12:00 PM
 - Where: Skirball Cultural Center, Sepulveda Pass, 2701 N Sepulveda Blvd, Los Angeles, CA 90049 (Westside)
@@ -232,6 +256,14 @@ Updated 2026-11-23. Generated from https://haps.club/ data; times are America/Lo
 - Details: https://www.skirball.org/programs/hanukkah-festival
 - About: The Skirball's annual Hanukkah festival runs noon to 5 PM on a Sunday. Parking on site is free.
 
+### Call It Evil: Susan Neiman and Paul Holdengräber at the Wende
+- When: Sunday, December 6, 2:00 PM
+- Where: Wende Museum Community Center, Culver City, 10858 Culver Blvd, Culver City, CA 90230 (Westside)
+- Price: RSVP
+- Category: Culture
+- Details: https://wendemuseum.org/event/call-it-evil-susan-neiman-and-paul-holdengraber-in-conversation/
+- About: The philosopher talks about her new book with Paul Holdengräber, then a reception. RSVP; seats are first come.
+
 ### Joseph Wright of Derby: Painter and Draftsman at the Getty
 - When: Sunday, December 6, 4:00 PM
 - Where: Getty Center, Brentwood, 1200 Getty Center Dr, Los Angeles, CA 90049 (Westside)
@@ -239,6 +271,46 @@ Updated 2026-11-23. Generated from https://haps.club/ data; times are America/Lo
 - Category: Culture
 - Details: https://www.getty.edu/calendar/derby-painter-draftsman/
 - About: A Sunday talk on the painter of candlelit scenes. Free, but book a ticket; it doubles as your Getty entry.
+
+### Corre Larkin: Season to Taste at Zibby's Bookshop
+- When: Sunday, December 6, 4:00 PM
+- Where: Zibby's Bookshop, Santa Monica, 1113 Montana Ave, Santa Monica, CA 90403 (Westside)
+- Price: RSVP
+- Category: Food
+- Details: https://www.eventbrite.com/e/corre-larkin-celebrates-instant-1-nyt-bestseller-season-to-taste-tickets-2004316008135
+- About: The cookbook author in conversation with Kristen James, with bites from the book by O&V California.
+
+### Canto Ostinato at the Marciano Art Foundation
+- When: Monday, December 7 to Dec 14, 7:00 PM
+- Where: Marciano Art Foundation, Mid-Wilshire, 4357 Wilshire Blvd, Los Angeles, CA 90010 (Mid-City)
+- Price: Tickets
+- Category: Music
+- Details: https://www.mondayeveningconcerts.org/canto-ostinato
+- About: Monday Evening Concerts: ECHOI plays Simeon ten Holt's Canto Ostinato with Tacita Dean's film FILM. Mondays Dec 7 and 14, 7 PM.
+
+### Kamasi Washington at Walt Disney Concert Hall
+- When: Tuesday, December 8, 8:00 PM
+- Where: Walt Disney Concert Hall, Downtown, 111 S Grand Ave, Los Angeles, CA 90012 (Downtown)
+- Price: From $101
+- Category: Music
+- Details: https://www.laphil.com/events/performances/4404/2026-12-08/kamasi-washington
+- About: The saxophonist premieres new arrangements of Coltrane, Miles Davis and Sonny Rollins. 8 PM.
+
+### Hopscotch opens at West Harbor
+- When: Friday, December 11 to Jan 3, 11:00 AM
+- Where: West Harbor, San Pedro, 1332 S Harbor Blvd, San Pedro, CA 90731 (Citywide)
+- Price: Tickets
+- Category: Culture
+- Details: https://letshopscotch.com/losangeles
+- About: A walk-through immersive art space on the San Pedro waterfront. Open 11 to 8, closed Wednesdays and Thursdays.
+
+### WeHo Winter Ice Rink
+- When: Friday, December 11 to Jan 3, 4:00 PM
+- Where: West Hollywood Park, West Hollywood, 647 N San Vicente Blvd, West Hollywood, CA 90069 (Hollywood)
+- Price: From $15
+- Category: Outdoors
+- Details: https://wehoicerink.com/unlock
+- About: Real ice in West Hollywood Park through Jan 3. 90-minute sessions, skates included. Opens 4 PM on Dec 11.
 
 ### Figuring Space at The Geffen Contemporary at MOCA
 - When: Friday, December 11 to Dec 12, 6:30 PM
@@ -280,6 +352,14 @@ Updated 2026-11-23. Generated from https://haps.club/ data; times are America/Lo
 - Details: https://www.wbstudiotour.com/tour/gilmore-girls-holidays/
 - About: Walk through the Stars Hollow sets dressed for the holidays, with themed food, shopping and a nightly tree lighting.
 
+### Fistful of Love screening with Reynaldo Rivera at Craft Contemporary
+- When: Saturday, December 12, 2:30 PM
+- Where: Craft Contemporary, Miracle Mile, 5814 Wilshire Blvd, Los Angeles, CA 90036 (Mid-City)
+- Price: Pay what you wish
+- Category: Culture
+- Details: https://www.craftcontemporary.org/programs/fistful-of-love-film-screening-and-conversation-with-reynaldo-rivera/
+- About: Rivera's debut feature, built from his 1990s Hi8 footage, then a talk with the artist. RSVP required.
+
 ### Gala Porras-Kim: Non-Consenting Collaborators at the Getty
 - When: Saturday, December 12, 3:00 PM
 - Where: Getty Center, Brentwood, 1200 Getty Center Dr, Los Angeles, CA 90049 (Westside)
@@ -288,6 +368,14 @@ Updated 2026-11-23. Generated from https://haps.club/ data; times are America/Lo
 - Details: https://www.getty.edu/calendar/non-consenting-collaborators-gala-porras-kim/
 - About: The Los Angeles artist talks through her recent work. Saturday at 3; the Getty stays open until 9.
 
+### Marina del Rey Holiday Boat Parade
+- When: Saturday, December 12, 5:45 PM
+- Where: Burton Chace Park, Marina del Rey (Westside)
+- Price: Details
+- Category: 
+- Details: https://mdrboatparade.org/parade-schedule
+- About: The 64th parade of lit-up boats, themed Hollywood Under the Stars. Get to Burton Chace Park early.
+
 ### A Christmas Carol Goes Wrong at Ahmanson Theatre
 - When: Saturday, December 12 to Jan 10, 8:00 PM
 - Where: Ahmanson Theatre, Music Center, Downtown, 135 N Grand Ave, Los Angeles, CA 90012 (Downtown)
@@ -295,6 +383,14 @@ Updated 2026-11-23. Generated from https://haps.club/ data; times are America/Lo
 - Category: Culture
 - Details: https://www.centertheatregroup.org/shows-tickets/ahmanson/2026-27/christmas-carol-goes-wrong/
 - About: A community theater troupe tries to stage A Christmas Carol and everything breaks. The North American premiere runs through January 10.
+
+### Salsa Navidad with Spanish Harlem Orchestra at The Soraya
+- When: Saturday, December 12, 8:00 PM
+- Where: The Soraya, Northridge, 18111 Nordhoff St, Northridge, CA 91330 (Citywide)
+- Price: From $43
+- Category: Music
+- Details: https://thesoraya.org/whats-on/en/spanish-harlem-orchestra-salsa-navidad
+- About: The salsa band's holiday show with special guest Arturo Sandoval. 8 PM, limited seats left.
 
 ### Celebración de las Artes at The Music Center
 - When: Sunday, December 13, 4:30 PM
@@ -320,6 +416,14 @@ Updated 2026-11-23. Generated from https://haps.club/ data; times are America/Lo
 - Details: https://www.catalinajazzclub.com/
 - About: A powerhouse jazz vocalist for two nights in Hollywood.
 
+### 2001: A Space Odyssey at LACMA
+- When: Saturday, December 19, 6:00 PM
+- Where: LACMA, Miracle Mile, 5905 Wilshire Blvd, Los Angeles, CA 90036 (Mid-City)
+- Price: $10
+- Category: Culture
+- Details: https://www.lacma.org/event/2001-space-odyssey
+- About: Kubrick on a big screen for Third Weekends, paired with the Home of the Future show. 6 PM.
+
 ### The Hot Sardines: Holiday Stomp
 - When: Saturday, December 19, 7:30 PM
 - Where: BroadStage, Santa Monica (Westside)
@@ -335,6 +439,14 @@ Updated 2026-11-23. Generated from https://haps.club/ data; times are America/Lo
 - Category: Music
 - Details: https://www.musiccenter.org/tickets-free-events/tmc-arts/l-a-county-holiday-celebration/
 - About: Twelve local choirs, ensembles and dance companies in a free holiday show, with two performances at 11 AM and 3 PM.
+
+### Solstice Sound Bath at LACMA
+- When: Monday, December 21, 6:00 PM
+- Where: East West Bank Commons, LACMA, 5905 Wilshire Blvd, Los Angeles, CA 90036 (Mid-City)
+- Price: $20
+- Category: Culture
+- Details: https://www.lacma.org/event/solstice-sound-bath
+- About: An outdoor sound bath on the longest night. Bring a mat or blanket and dress warm. 6 PM.
 
 ### Poncho Sanchez New Year's Eve
 - When: Thursday, December 31, 8:30 PM
@@ -389,7 +501,6 @@ Updated 2026-11-23. Generated from https://haps.club/ data; times are America/Lo
 - [The Win~Dow, West Adams](https://www.thewin-dow.la/location/west-adams/): 3701 W Jefferson Blvd, West Adams, 3701 W Jefferson Blvd, Los Angeles, CA 90016 · Mid-City · new
 
 ### More
-- [Enchanted: Forest of Light at Descanso Gardens](https://www.descansogardens.org/enchanted/): Descanso Gardens, La Cañada Flintridge · Eastside
 - [LA Kings Holiday Ice Festival](https://link.bucketlisters.com/Tw8k):  · Downtown
 
 ### Music
@@ -401,6 +512,7 @@ Updated 2026-11-23. Generated from https://haps.club/ data; times are America/Lo
 - [Elf in Concert at Walt Disney Concert Hall](https://www.laphil.com/events/elf-in-concert): Walt Disney Concert Hall, Downtown, 111 S Grand Ave, Los Angeles, CA 90012 · Downtown
 
 ### Outdoors
+- [Enchanted: Forest of Light at Descanso Gardens](https://www.descansogardens.org/enchanted/): Descanso Gardens, La Cañada Flintridge, 1418 Descanso Dr, La Cañada Flintridge, CA 91011 · Eastside
 - [Venice Run Club — Long Run Saturday](https://venicerunclub.co/pages/schedule): Venice · Westside
 - [Get on the water in the Marina](https://visitmdr.com/play/activities-marina-del-rey): Marina del Rey · Westside
 - [Runyon Canyon](https://www.alltrails.com/parks/us/california/runyon-canyon-park): Hollywood · Hollywood
