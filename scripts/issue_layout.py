@@ -132,8 +132,15 @@ def main_html(iss, intro_html, cal):
     for s in sections:
         if s["lbl"] not in labels:
             labels.append(s["lbl"])
-    callouts = [s for s in sections if s["lbl"] != labels[-1]] if len(labels) > 1 else sections[:1]
+    # Groups with a big "lead" pick (our own events) are callouts; the rest are rows.
+    # Issues parsed before the lead flag existed: every group but the last is a callout.
+    lead_lbls = {s["lbl"] for s in sections if s.get("lead")}
+    if lead_lbls and len(lead_lbls) < len(labels):
+        callouts = [s for s in sections if s["lbl"] in lead_lbls]
+    else:
+        callouts = [s for s in sections if s["lbl"] != labels[-1]] if len(labels) > 1 else sections[:1]
     rows = [s for s in sections if s not in callouts]
+    row_lbls = [l for l in labels if any(s["lbl"] == l for s in rows)]
 
     # ---- callouts
     ours = []
@@ -141,6 +148,10 @@ def main_html(iss, intro_html, cal):
         href, cta, paras = link_of(s)
         plain, facts = split_meta(s["meta"])
         btn = f'<a class="ix-btn" href="{html.escape(href)}">{html.escape(cta)} &rarr;</a>' if href else ""
+        pic = ""
+        if s.get("img"):
+            pic = (f'<img src="{html.escape(s["img"]["src"])}" alt="{html.escape(s["img"].get("alt", ""))}" '
+                   f'loading="lazy" style="display:block;width:100%;height:auto;border-radius:16px;margin:4px 0 18px">')
         if i == 0:
             start, _ = dates_of(plain[0] if plain else "", year)
             big = (f'<div class="ix-date" aria-hidden="true"><span>{DAYS[start.weekday()]}</span>'
@@ -152,7 +163,7 @@ def main_html(iss, intro_html, cal):
             ours.append(f'''    <article class="ix-lead">
       <div class="ix-lead-main">
         <div class="ix-kick">{icon("haps", 16)} {html.escape(s["lbl"])}</div>
-        <h2>{s["h2"]}</h2>
+        {pic}<h2>{s["h2"]}</h2>
         <p class="ix-tl">{s["tagline"]}</p>{more}
         <dl class="ix-facts">{facts_html}</dl>
         {btn}
@@ -165,7 +176,7 @@ def main_html(iss, intro_html, cal):
             link = f'<a href="{html.escape(href)}">{html.escape(cta)} &rarr;</a>' if href else ""
             ours.append(f'''    <article class="ix-side">
       <div class="ix-kick">{icon(category(s), 16)} {html.escape(s["lbl"])}</div>
-      <h2>{s["h2"]}</h2>
+      {pic}<h2>{s["h2"]}</h2>
       {body}
       <div class="ix-side-foot"><span>{foot}</span>{link}</div>
     </article>''')
@@ -177,7 +188,7 @@ def main_html(iss, intro_html, cal):
 
     # ---- rows, grouped by date
     week_end = issue_day + datetime.timedelta(days=(6 - issue_day.weekday()) % 7)
-    soon, later, first_of = [], [], {}
+    soon, later, first_of, by_lbl = [], [], {}, {}
     for n, s in enumerate(rows):
         href, cta, paras = link_of(s)
         plain, facts = split_meta(s["meta"])
@@ -200,6 +211,7 @@ def main_html(iss, intro_html, cal):
       {go}
     </{tag}>'''
         (soon if start and start <= week_end else later).append((row, start, end))
+        by_lbl.setdefault(s["lbl"], []).append((row, start, end))
 
     def group(items, title, gid):
         if not items:
@@ -210,7 +222,14 @@ def main_html(iss, intro_html, cal):
                 + "\n".join(r for r, _, _ in items) + "\n  </section>")
 
     weekend = soon and all(a.weekday() >= 4 for _, a, _ in soon)
-    lists = group(soon, "This weekend" if weekend else "This week", "soon") + "\n" + group(later, "Coming up", "later")
+    if len(row_lbls) > 1:                 # the email had its own headings ("Thanksgiving week", ...): keep them
+        lists = "\n".join(group(by_lbl[l], html.escape(l), f"g{n + 1}") for n, l in enumerate(row_lbls))
+    else:
+        lists = group(soon, "This weekend" if weekend else "This week", "soon") + "\n" + group(later, "Coming up", "later")
+    outro = "".join(f"<p>{p}</p>" for p in iss.get("outro", []))
+    if outro:
+        lists += f'\n  <section class="ix-intro" style="margin-top:40px">{outro}</section>'
+
 
     # ---- wayfinding
     counts = {}
