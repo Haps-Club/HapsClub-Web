@@ -12,7 +12,7 @@ Haps Club is independent and editorial: a real person reading the city, not an a
 - [Sitemap](https://haps.club/sitemap): A full, human-readable index of pages.
 
 <!-- AUTO:WEEK -->
-## This week (Week of Nov 23)
+## This week (Week of Nov 30)
 
 Hand-picked, dated events for the next 14 days, generated from the site's data and refreshed daily. Full list: https://haps.club/ and https://haps.club/llms-full.txt.
 
@@ -22,7 +22,6 @@ Hand-picked, dated events for the next 14 days, generated from the site's data a
 - [Julian Charrière: Deep End and Cecilia Vicuña: The Dream of Water at MOCA](https://www.moca.org/exhibitions/julian-charriere): Sun Nov 15 · MOCA Grand Avenue, Downtown Los Angeles · Downtown · Free
 - [Sparkle DTLA at The Bloc](https://www.theblocla.com/event/44603-sparkle-dtla-nightly-light-show): Sun Nov 15 · The Bloc, Downtown · Downtown · Free
 - [Swiss Winter Village](https://swisswintervillage.com/santa-monica/): Wed Nov 18 · Event Deck, Santa Monica Pier · Westside · From $18.90
-- [Los Angeles Auto Show](https://laautoshow.com/): Fri Nov 20 · Los Angeles Convention Center, Downtown Los Angeles · Downtown · From $25
 - [Harbor Glow at West Harbor](https://harborglownights.com/): Fri Nov 20 · West Harbor, San Pedro · Citywide · Tickets
 - [LA Zoo Lights](https://lazoo.org/plan-your-visit/special-experiences/zoolights/): Fri Nov 20 · Los Angeles Zoo, Griffith Park · Citywide · From $19
 - [Has the Myth Been Shattered at The Broad](https://www.thebroad.org/art/collection-exhibitions/has-myth-been-shattered): Sat Nov 21 · The Broad, Downtown · Downtown · Free, reserve
@@ -44,6 +43,7 @@ Hand-picked, dated events for the next 14 days, generated from the site's data a
 - [Artur Zakiyan: The Sound of Armenia at Catalina Jazz Club](https://catalinajazzclub.com/): Fri Dec 4 · Catalina Jazz Club, 6725 W Sunset Blvd · Hollywood · Tickets
 - [Palisades Village Tree Lighting and Holiday Stroll](https://palisadesvillageca.com/events/christmas-tree-lighting-and-holiday-stroll/): Sat Dec 5 · Palisades Village, Pacific Palisades · Westside · RSVP
 - [Nutcracker Brunch at ORLA](https://www.sevenrooms.com/experiences/orlabymichaelmina/nutcracker-brunch-at-orla-santa-monica-5591308148523008): Sat Dec 5 · ORLA, Regent Santa Monica Beach · Westside · Tickets
+- [Focaccia Pop-Up at Twentieth Street Garden](https://www.twentiethstreetgarden.com/upcomingevents/p/december-5-focaccia-pop-up): Sat Dec 5 · Twentieth Street Garden, West Adams · Mid-City · From $20
 - [Winterfest Arts & Crafts Festival and Tree Lighting at Christmas Tree Lane](https://christmastreelane.net/events): Sat Dec 5 · Christmas Tree Lane, Altadena · Citywide · Free
 - [Drawing in the Dark at the Getty](https://www.getty.edu/calendar/drawing-in-the-dark/): Sat Dec 5 · Getty Center, Brentwood · Westside · Free
 - [Hanukkah Festival at the Skirball](https://www.skirball.org/programs/hanukkah-festival): Sun Dec 6 · Skirball Cultural Center, Sepulveda Pass · Westside · $23 adults
@@ -62,8 +62,10 @@ Hand-picked, dated events for the next 14 days, generated from the site's data a
 - [Fistful of Love screening with Reynaldo Rivera at Craft Contemporary](https://www.craftcontemporary.org/programs/fistful-of-love-film-screening-and-conversation-with-reynaldo-rivera/): Sat Dec 12 · Craft Contemporary, Miracle Mile · Mid-City · Pay what you wish
 - [Gala Porras-Kim: Non-Consenting Collaborators at the Getty](https://www.getty.edu/calendar/non-consenting-collaborators-gala-porras-kim/): Sat Dec 12 · Getty Center, Brentwood · Westside · Free, reserve
 - [Marina del Rey Holiday Boat Parade](https://mdrboatparade.org/parade-schedule): Sat Dec 12 · Burton Chace Park, Marina del Rey · Westside · Details
+- [Sumi X: American Dream Album Release Party](https://tour.xosumix.com/): Sat Dec 12 · Santa Monica (address with ticket) · Westside · From $25
 - [A Christmas Carol Goes Wrong at Ahmanson Theatre](https://www.centertheatregroup.org/shows-tickets/ahmanson/2026-27/christmas-carol-goes-wrong/): Sat Dec 12 · Ahmanson Theatre, Music Center, Downtown · Downtown · From $37.95
 - [Salsa Navidad with Spanish Harlem Orchestra at The Soraya](https://thesoraya.org/whats-on/en/spanish-harlem-orchestra-salsa-navidad): Sat Dec 12 · The Soraya, Northridge · Citywide · From $43
+- [Celebración de las Artes at The Music Center](https://www.laopera.org/community-learning/performances-events-for-all-ages/celebracion-de-las-artes/): Sun Dec 13 · Jerry Moss Plaza, The Music Center, Downtown · Downtown · Free
 <!-- /AUTO:WEEK -->
 
 ## Guides

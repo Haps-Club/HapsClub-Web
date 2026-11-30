@@ -4,9 +4,9 @@
 
 Haps Club is independent and editorial: a real person reading the city, not an algorithmic listings feed. Every pick names its LA neighborhood and links straight to the source. Coverage spans the Eastside, Westside, Hollywood, West Hollywood, Mid-City, Downtown, and beyond. Founded and written by Michael Abraham.
 
-Updated 2026-11-29. Generated from https://haps.club/ data; times are America/Los_Angeles.
+Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Los_Angeles.
 
-## Dated picks (Week of Nov 23 onward)
+## Dated picks (Week of Nov 30 onward)
 
 ### NightTales at the Natural History Museum
 - When: Thursday, November 12 to Jan 10, 6:00 PM
@@ -55,14 +55,6 @@ Updated 2026-11-29. Generated from https://haps.club/ data; times are America/Lo
 - Category: Outdoors
 - Details: https://swisswintervillage.com/santa-monica/
 - About: A Swiss-style holiday market with 60+ chalets and an oceanfront ice rink. Opening night is Nov 18 at 5 PM.
-
-### Los Angeles Auto Show
-- When: Friday, November 20 to Nov 29, 9:00 AM
-- Where: Los Angeles Convention Center, Downtown Los Angeles, 1201 S Figueroa St, Los Angeles, CA 90015 (Downtown)
-- Price: From $25
-- Category: Culture
-- Details: https://laautoshow.com/
-- About: 2027 models, test drives, The Underground and hot rods at the Convention Center, with long weekend hours.
 
 ### Harbor Glow at West Harbor
 - When: Friday, November 20 to Jan 3, 5:00 PM
@@ -232,6 +224,14 @@ Updated 2026-11-29. Generated from https://haps.club/ data; times are America/Lo
 - Details: https://www.sevenrooms.com/experiences/orlabymichaelmina/nutcracker-brunch-at-orla-santa-monica-5591308148523008
 - About: Michael Mina brunch with ballet, Santa, and a snowfall finale.
 
+### Focaccia Pop-Up at Twentieth Street Garden
+- When: Saturday, December 5, 12:00 PM
+- Where: Twentieth Street Garden, West Adams, 2267 W 20th St, Los Angeles, CA 90018 (Mid-City)
+- Price: From $20
+- Category: Food
+- Details: https://www.twentiethstreetgarden.com/upcomingevents/p/december-5-focaccia-pop-up
+- About: Rosemary and flaky salt or apple fritter focaccia. Order online by noon Dec 4, then pick up 12 to 4 PM.
+
 ### Winterfest Arts & Crafts Festival and Tree Lighting at Christmas Tree Lane
 - When: Saturday, December 5, 3:00 PM
 - Where: Christmas Tree Lane, Altadena, Santa Rosa Ave & Mariposa St, Altadena, CA 91001 (Citywide)
@@ -376,6 +376,14 @@ Updated 2026-11-29. Generated from https://haps.club/ data; times are America/Lo
 - Details: https://mdrboatparade.org/parade-schedule
 - About: The 64th parade of lit-up boats, themed Hollywood Under the Stars. Get to Burton Chace Park early.
 
+### Sumi X: American Dream Album Release Party
+- When: Saturday, December 12, 7:00 PM
+- Where: Santa Monica (address with ticket) (Westside)
+- Price: From $25
+- Category: Music
+- Details: https://tour.xosumix.com/
+- About: An album release show and mixer with complimentary drinks and professional photographers. Doors 7 PM.
+
 ### A Christmas Carol Goes Wrong at Ahmanson Theatre
 - When: Saturday, December 12 to Jan 10, 8:00 PM
 - Where: Ahmanson Theatre, Music Center, Downtown, 135 N Grand Ave, Los Angeles, CA 90012 (Downtown)
@@ -465,7 +473,6 @@ Updated 2026-11-29. Generated from https://haps.club/ data; times are America/Lo
 - [Cookie Queens](https://www.ticketingcookiequeens.com/): In theaters · Citywide · new
 - [Skylight Books](https://www.skylightbooks.com/): Los Feliz · Eastside
 - [Evergreen at Sabbatikal](https://sabbatikal.com): Sabbatikal, 1224 25th St, Santa Monica · Westside · new
-- [Hollywood Christmas Parade](https://thehollywoodchristmasparade.org/): Hollywood Boulevard, Hollywood · Hollywood
 
 ### Food
 - [Holly Jolly Christmas Bar at 3rd Base](https://3rdbasehollywood.com/): 3rd Base, Hollywood, 1562 N Cahuenga Blvd, Hollywood, CA 90028 · Hollywood
@@ -509,7 +516,6 @@ Updated 2026-11-29. Generated from https://haps.club/ data; times are America/Lo
 - [Alana's Open Mic](https://www.handstamp.com/e/alanas-open-mic-mar-vista-6b8yr5oj): Mar Vista · Westside
 - [Live jazz at Sam First](https://samfirstbar.com/): 6171 W Century Blvd, Westchester · Westside
 - [The World Stage: Thursday Jam](https://theworldstage.org): The World Stage, Leimert Park · Mid-City
-- [Elf in Concert at Walt Disney Concert Hall](https://www.laphil.com/events/elf-in-concert): Walt Disney Concert Hall, Downtown, 111 S Grand Ave, Los Angeles, CA 90012 · Downtown
 
 ### Outdoors
 - [Enchanted: Forest of Light at Descanso Gardens](https://www.descansogardens.org/enchanted/): Descanso Gardens, La Cañada Flintridge, 1418 Descanso Dr, La Cañada Flintridge, CA 91011 · Eastside

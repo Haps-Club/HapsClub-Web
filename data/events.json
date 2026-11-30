@@ -454,6 +454,21 @@
       "hood": "santa-monica"
     },
     {
+      "title": "Focaccia Pop-Up at Twentieth Street Garden",
+      "month": "DEC",
+      "day": "5",
+      "cat": "Food",
+      "tags": "food",
+      "area": "midcity",
+      "where": "Twentieth Street Garden, West Adams",
+      "price": "From $20",
+      "link": "https://www.twentiethstreetgarden.com/upcomingevents/p/december-5-focaccia-pop-up",
+      "tagline": "Rosemary and flaky salt or apple fritter focaccia. Order online by noon Dec 4, then pick up 12 to 4 PM.",
+      "starts": "20261205T120000",
+      "ends": "20261205T160000",
+      "addr": "2267 W 20th St, Los Angeles, CA 90018"
+    },
+    {
       "title": "Winterfest Arts & Crafts Festival and Tree Lighting at Christmas Tree Lane",
       "month": "DEC",
       "day": "5",
@@ -722,6 +737,20 @@
       "addr": "13650 Mindanao Way, Marina del Rey, CA 90292"
     },
     {
+      "title": "Sumi X: American Dream Album Release Party",
+      "month": "DEC",
+      "day": "12",
+      "cat": "Music",
+      "tags": "music date",
+      "area": "westside",
+      "where": "Santa Monica (address with ticket)",
+      "price": "From $25",
+      "link": "https://tour.xosumix.com/",
+      "tagline": "An album release show and mixer with complimentary drinks and professional photographers. Doors 7 PM.",
+      "starts": "20261212T190000",
+      "ends": "20261212T235900"
+    },
+    {
       "title": "A Christmas Carol Goes Wrong at Ahmanson Theatre",
       "month": "DEC",
       "day": "12",
@@ -840,20 +869,6 @@
       "addr": "135 N Grand Ave, Los Angeles, CA 90012"
     },
     {
-      "title": "Purpose at Geffen Playhouse",
-      "month": "DEC",
-      "day": "20",
-      "cat": "Culture",
-      "tags": "culture date",
-      "area": "westside",
-      "where": "Geffen Playhouse, Westwood",
-      "price": "Tickets",
-      "link": "https://www.geffenplayhouse.org/shows/purpose/",
-      "tagline": "The original Broadway cast in Branden Jacobs-Jenkins' Pulitzer and Tony winner. Los Angeles premiere, through Dec 20.",
-      "ends": "20261220T235900",
-      "addr": "10886 Le Conte Ave, Los Angeles, CA 90024"
-    },
-    {
       "title": "Solstice Sound Bath at LACMA",
       "month": "DEC",
       "day": "21",
@@ -869,20 +884,6 @@
       "addr": "5905 Wilshire Blvd, Los Angeles, CA 90036"
     },
     {
-      "title": "Holly Jolly Christmas Bar at 3rd Base",
-      "month": "DEC",
-      "day": "27",
-      "cat": "Food",
-      "tags": "food date",
-      "area": "hollywood",
-      "where": "3rd Base, Hollywood",
-      "price": "Tickets from $20.35",
-      "link": "https://3rdbasehollywood.com/",
-      "tagline": "Christmas pop-up bar at 3rd Base on Cahuenga, 21 and over, through December 27.",
-      "ends": "20261227T235900",
-      "addr": "1562 N Cahuenga Blvd, Hollywood, CA 90028"
-    },
-    {
       "title": "Poncho Sanchez New Year's Eve",
       "month": "DEC",
       "day": "31",
@@ -895,6 +896,34 @@
       "tagline": "Latin jazz to close the year. Early show 8:30, late show 11pm.",
       "starts": "20261231T203000",
       "ends": "20261231T235900"
+    },
+    {
+      "title": "Purpose at Geffen Playhouse",
+      "month": "DEC",
+      "day": "20",
+      "cat": "Culture",
+      "tags": "culture date",
+      "area": "westside",
+      "where": "Geffen Playhouse, Westwood",
+      "price": "Tickets",
+      "link": "https://www.geffenplayhouse.org/shows/purpose/",
+      "tagline": "The original Broadway cast in Branden Jacobs-Jenkins' Pulitzer and Tony winner. Los Angeles premiere, through Dec 20.",
+      "ends": "20261220T235900",
+      "addr": "10886 Le Conte Ave, Los Angeles, CA 90024"
+    },
+    {
+      "title": "Holly Jolly Christmas Bar at 3rd Base",
+      "month": "DEC",
+      "day": "27",
+      "cat": "Food",
+      "tags": "food date",
+      "area": "hollywood",
+      "where": "3rd Base, Hollywood",
+      "price": "Tickets from $20.35",
+      "link": "https://3rdbasehollywood.com/",
+      "tagline": "Christmas pop-up bar at 3rd Base on Cahuenga, 21 and over, through December 27.",
+      "ends": "20261227T235900",
+      "addr": "1562 N Cahuenga Blvd, Hollywood, CA 90028"
     },
     {
       "title": "Enchanted: Forest of Light at Descanso Gardens",
