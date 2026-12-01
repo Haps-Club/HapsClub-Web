@@ -196,19 +196,6 @@ DESCRIPTION:Runs Nov 28 - Dec 19. Outdoor holiday movies on select nights\
 URL:https://www.streetfoodcinema.com
 END:VEVENT
 BEGIN:VEVENT
-UID:a47590ba5587cb0c57db@haps.club
-DTSTAMP:20261130T000000Z
-DTSTART:20261201T033000Z
-DTEND:20261201T050000Z
-SUMMARY:Celebrating the Music of Obsession at the GRAMMY Museum
-LOCATION:GRAMMY Museum\, L.A. Live\, 800 W Olympic Blvd\, Los Angeles\, CA
-  90015
-DESCRIPTION:Composer Rock Burwell talks through his score for the film Obs
- ession\, with clips. Doors 7\, talk 7:30. Price: Tickets.\nhttps://www.gr
- ammymuseum.org/event/celebrating-the-music-of-obsession
-URL:https://www.grammymuseum.org/event/celebrating-the-music-of-obsession
-END:VEVENT
-BEGIN:VEVENT
 UID:22834dea09d9acc3ab5b@haps.club
 DTSTAMP:20261130T000000Z
 DTSTART:20261202T033000Z
