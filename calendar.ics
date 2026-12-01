@@ -196,21 +196,6 @@ DESCRIPTION:Runs Nov 28 - Dec 19. Outdoor holiday movies on select nights\
 URL:https://www.streetfoodcinema.com
 END:VEVENT
 BEGIN:VEVENT
-UID:bb649301e59c983b92f9@haps.club
-DTSTAMP:20261130T000000Z
-DTSTART:20261201T010000Z
-DTEND:20261201T030000Z
-SUMMARY:LA County Tree Lighting at The Music Center
-LOCATION:Jerry Moss Plaza\, The Music Center\, Downtown\, 135 N Grand Ave\
- , Los Angeles\, CA 90012
-DESCRIPTION:Live music from the Master Chorale\, art-making\, snow flurrie
- s\, hot chocolate and a holiday market before the county lights the tree.
-  Price: Free.\nhttps://www.musiccenter.org/tickets-free-events/tmc-arts/l
- -a-county-holiday-tree-lighting/
-URL:https://www.musiccenter.org/tickets-free-events/tmc-arts/l-a-county-ho
- liday-tree-lighting/
-END:VEVENT
-BEGIN:VEVENT
 UID:a47590ba5587cb0c57db@haps.club
 DTSTAMP:20261130T000000Z
 DTSTART:20261201T033000Z
