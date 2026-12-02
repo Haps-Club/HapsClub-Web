@@ -196,45 +196,6 @@ DESCRIPTION:Runs Nov 28 - Dec 19. Outdoor holiday movies on select nights\
 URL:https://www.streetfoodcinema.com
 END:VEVENT
 BEGIN:VEVENT
-UID:22834dea09d9acc3ab5b@haps.club
-DTSTAMP:20261130T000000Z
-DTSTART:20261202T033000Z
-DTEND:20261202T053000Z
-SUMMARY:4211KM at Théâtre Raymond Kabbaz
-LOCATION:Théâtre Raymond Kabbaz\, Cheviot Hills\, 10361 W Pico Blvd
-DESCRIPTION:A family story stretched between Paris and Tehran. Price: Tick
- ets.\nhttps://www.theatreraymondkabbaz.com/4211km
-URL:https://www.theatreraymondkabbaz.com/4211km
-END:VEVENT
-BEGIN:VEVENT
-UID:23fb4243e2051edccb2a@haps.club
-DTSTAMP:20261130T000000Z
-DTSTART:20261202T033000Z
-DTEND:20261202T063000Z
-SUMMARY:Janis Siegel: The Art of Vocalese at Sam First
-LOCATION:Sam First\, Westchester\, 6171 W Century Blvd #180\, Los Angeles\
- , CA 90045
-DESCRIPTION:The Manhattan Transfer singer celebrates her 16th solo album. 
- Two sets\, 7:30 and 9:30\, ticketed separately. Ages 14+. Price: From $33
- .60.\nhttps://www.samfirstbar.com/events/janis-siegel-album-release-the-a
- rt-of-vocalese-with-john-dimartino-darek-oles-clayton-cameron
-URL:https://www.samfirstbar.com/events/janis-siegel-album-release-the-art-
- of-vocalese-with-john-dimartino-darek-oles-clayton-cameron
-END:VEVENT
-BEGIN:VEVENT
-UID:60564b2cc5d391f4249c@haps.club
-DTSTAMP:20261130T000000Z
-DTSTART:20261202T040000Z
-DTEND:20261202T063000Z
-SUMMARY:Holiday Brass at Walt Disney Concert Hall
-LOCATION:Walt Disney Concert Hall\, Downtown\, 111 S Grand Ave\, Los Angel
- es\, CA 90012
-DESCRIPTION:LA Phil brass play holiday arrangements\, a narrated Twas the 
- Night Before Christmas and a Hanukkah medley. Wine reception at 6:30. Pri
- ce: From $29.\nhttps://www.laphil.com/events/holiday-brass-chamber-music
-URL:https://www.laphil.com/events/holiday-brass-chamber-music
-END:VEVENT
-BEGIN:VEVENT
 UID:d966b56408e9404a50e4@haps.club
 DTSTAMP:20261130T000000Z
 DTSTART:20261203T200000Z
