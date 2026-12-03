@@ -262,6 +262,21 @@ DESCRIPTION:Runs Dec 4 - Dec 5. CalArts dance students perform new works b
 URL:https://www.redcat.org/events/calarts-winter-dance-festival
 END:VEVENT
 BEGIN:VEVENT
+UID:fc4960e79dffd4ae5985@haps.club
+DTSTAMP:20261130T000000Z
+DTSTART:20261205T040000Z
+DTEND:20261205T060000Z
+SUMMARY:Simply Beethoven with Dudamel at Walt Disney Concert Hall
+LOCATION:Walt Disney Concert Hall\, Downtown\, 111 S Grand Ave\, Los Angel
+ es\, CA 90012
+DESCRIPTION:Runs Dec 4 - Dec 6. Dudamel conducts the Eroica\; Rudolf Buchb
+ inder plays a different piano concerto each day. Fri and Sat 8 PM\, Sun 2
+  PM. Price: Tickets.\nhttps://www.laphil.com/events/instances/f9b5t07p/20
+ 26-12-04/simply-beethoven-eroica-and-piano-concerto-no-1-with-dudamel
+URL:https://www.laphil.com/events/instances/f9b5t07p/2026-12-04/simply-bee
+ thoven-eroica-and-piano-concerto-no-1-with-dudamel
+END:VEVENT
+BEGIN:VEVENT
 UID:2ed665d650a0fa647853@haps.club
 DTSTAMP:20261130T000000Z
 DTSTART:20261205T043000Z
@@ -271,6 +286,19 @@ LOCATION:Catalina Jazz Club\, 6725 W Sunset Blvd
 DESCRIPTION:Runs Dec 4 - Dec 5. Two nights of Armenian music in a jazz roo
  m. Doors 7\, show 8:30. Price: Tickets.\nhttps://catalinajazzclub.com/
 URL:https://catalinajazzclub.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:1b555e620d0a14662c6f@haps.club
+DTSTAMP:20261130T000000Z
+DTSTART:20261205T043000Z
+DTEND:20261205T073000Z
+SUMMARY:Azar Lawrence at The World Stage
+LOCATION:The World Stage\, Leimert Park\, 4321 Degnan Blvd\, Los Angeles\,
+  CA 90008
+DESCRIPTION:The saxophonist and his band\, The Azar Lawrence Experience. D
+ oors 8\, show 8:30. $20 at the door\, cash only. Price: $20.\nhttps://www
+ .theworldstage.org/events.html
+URL:https://www.theworldstage.org/events.html
 END:VEVENT
 BEGIN:VEVENT
 UID:7b1c64fd93530b915d80@haps.club
@@ -338,6 +366,60 @@ DESCRIPTION:Sketch costumed models under candle-style light\, inspired by
  Joseph Wright of Derby. Any skill level. Price: Free.\nhttps://www.getty.
  edu/calendar/drawing-in-the-dark/
 URL:https://www.getty.edu/calendar/drawing-in-the-dark/
+END:VEVENT
+BEGIN:VEVENT
+UID:0d165aa4945d11475136@haps.club
+DTSTAMP:20261130T000000Z
+DTSTART:20261206T010000Z
+DTEND:20261206T020000Z
+SUMMARY:Music in the Time of Manet at the Norton Simon
+LOCATION:Norton Simon Museum\, Pasadena\, 411 W Colorado Blvd\, Pasadena\,
+  CA 91105
+DESCRIPTION:Chamber ensemble Salastina plays French composers from Manet's
+  era. Walk-up tickets are released at 4 PM\; concert at 5. Price: With ad
+ mission.\nhttps://www.nortonsimon.org/calendar/2026/fall-2026/Music-in-th
+ e-Time-of-Manet-12-5-2026-500PM
+URL:https://www.nortonsimon.org/calendar/2026/fall-2026/Music-in-the-Time-
+ of-Manet-12-5-2026-500PM
+END:VEVENT
+BEGIN:VEVENT
+UID:723bb7f99b7a3bac31e2@haps.club
+DTSTAMP:20261130T000000Z
+DTSTART:20261206T020000Z
+DTEND:20261206T050000Z
+SUMMARY:Venice Holiday Sign Lighting
+LOCATION:Venice Sign\, Venice\, Windward Ave & Pacific Ave\, Venice\, CA 9
+ 0291
+DESCRIPTION:The Venice Chamber's 15th annual changing of the Venice Sign f
+ or the holidays. Saturday\, 6 to 9 PM. Price: Details.\nhttps://venicecha
+ mber.net/
+URL:https://venicechamber.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:cea9461437f5a1d346ae@haps.club
+DTSTAMP:20261130T000000Z
+DTSTART:20261206T033000Z
+DTEND:20261206T053000Z
+SUMMARY:A Page of Madness with live benshi at the Hammer
+LOCATION:Billy Wilder Theater\, Hammer Museum\, Westwood\, 10899 Wilshire 
+ Blvd\, Los Angeles\, CA 90024
+DESCRIPTION:Three Japanese silent films narrated live by benshi Ichirō Ka
+ taoka\, with Makia Matsumura at the piano. 7:30 PM\, free. Price: Free.\n
+ https://hammer.ucla.edu/programs-events/2026/page-madness
+URL:https://hammer.ucla.edu/programs-events/2026/page-madness
+END:VEVENT
+BEGIN:VEVENT
+UID:5f2de382f541073fc83f@haps.club
+DTSTAMP:20261130T000000Z
+DTSTART:20261206T190000Z
+DTEND:20261207T030000Z
+SUMMARY:Abbot Kinney Holiday Stroll
+LOCATION:Abbot Kinney Blvd\, Venice\, Abbot Kinney Blvd\, Venice\, CA 9029
+ 1
+DESCRIPTION:Santa\, carolers\, in-store events and sales along the bouleva
+ rd\, plus kids' crafts in The Brig lot. Sunday\, 11 AM to 7 PM. Price: De
+ tails.\nhttps://www.abbotkinneyblvd.com/blog/2026-holiday-stroll
+URL:https://www.abbotkinneyblvd.com/blog/2026-holiday-stroll
 END:VEVENT
 BEGIN:VEVENT
 UID:f420dc6937134ad9a614@haps.club
@@ -410,6 +492,19 @@ DESCRIPTION:Runs Dec 7 - Dec 14. Monday Evening Concerts: ECHOI plays Sime
 URL:https://www.mondayeveningconcerts.org/canto-ostinato
 END:VEVENT
 BEGIN:VEVENT
+UID:a0b0c35c66c4509f9588@haps.club
+DTSTAMP:20261130T000000Z
+DTSTART:20261208T033000Z
+DTEND:20261208T060000Z
+SUMMARY:Once Upon a Time in Harlem at the Hammer
+LOCATION:Hammer Museum\, Westwood\, 10899 Wilshire Blvd\, Los Angeles\, CA
+  90024
+DESCRIPTION:William Greaves's footage of a 1972 gathering of Harlem Renais
+ sance figures. Director David Greaves talks after. 7:30 PM. Price: $20.\n
+ https://hammer.ucla.edu/programs-events/2026/once-upon-time-harlem
+URL:https://hammer.ucla.edu/programs-events/2026/once-upon-time-harlem
+END:VEVENT
+BEGIN:VEVENT
 UID:41d4644fd3ed80b09d0f@haps.club
 DTSTAMP:20261130T000000Z
 DTSTART:20261209T040000Z
@@ -461,6 +556,22 @@ DESCRIPTION:Runs Dec 11 - Dec 12. Four Los Angeles artists make new dance
  and performance for MOCA's warehouse. Fri and Sat at 6:30. Price: $12.\nh
  ttps://www.moca.org/events/figuring-space
 URL:https://www.moca.org/events/figuring-space
+END:VEVENT
+BEGIN:VEVENT
+UID:48912f08c2ce8a9c7b9a@haps.club
+DTSTAMP:20261130T000000Z
+DTSTART:20261212T033000Z
+DTEND:20261212T063000Z
+SUMMARY:Chick's Tunes: The Music of Chick Corea at Sam First
+LOCATION:Sam First\, Westchester\, 6171 W Century Blvd #180\, Los Angeles\
+ , CA 90045
+DESCRIPTION:Runs Dec 11 - Dec 12. Pianist Eric Scott Reed's quartet with t
+ enor saxophonist Ralph Moore plays Chick Corea. Friday and Saturday\, fro
+ m 7:30 PM. Price: From $39.20.\nhttps://www.samfirstbar.com/events/chicks
+ -tunes-the-music-of-chick-corea-with-eric-scott-reed-ralph-moore-luca-ale
+ manno-marcello-carelli
+URL:https://www.samfirstbar.com/events/chicks-tunes-the-music-of-chick-cor
+ ea-with-eric-scott-reed-ralph-moore-luca-alemanno-marcello-carelli
 END:VEVENT
 BEGIN:VEVENT
 UID:6c92e7046d1f9e50bb53@haps.club
@@ -542,6 +653,21 @@ DESCRIPTION:The Los Angeles artist talks through her recent work. Saturday
  .getty.edu/calendar/non-consenting-collaborators-gala-porras-kim/
 URL:https://www.getty.edu/calendar/non-consenting-collaborators-gala-porra
  s-kim/
+END:VEVENT
+BEGIN:VEVENT
+UID:83631067e13495202759@haps.club
+DTSTAMP:20261130T000000Z
+DTSTART:20261212T230000Z
+DTEND:20261213T003000Z
+SUMMARY:Ana Prvački: Applied Honey Proverbs at the Marciano
+LOCATION:Marciano Art Foundation\, Mid-Wilshire\, 4357 Wilshire Blvd\, Los
+  Angeles\, CA 90010
+DESCRIPTION:A lecture-performance in the garden: bee and honey proverbs fr
+ om oral traditions around the world. 3 PM. Price: With admission.\nhttps:
+ //marcianoartfoundation.org/event/ana-prvacki-applied-honey-proverbs-in-m
+ afs/
+URL:https://marcianoartfoundation.org/event/ana-prvacki-applied-honey-prov
+ erbs-in-mafs/
 END:VEVENT
 BEGIN:VEVENT
 UID:9db88467ba7c66a51b97@haps.club

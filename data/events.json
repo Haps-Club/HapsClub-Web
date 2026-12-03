@@ -333,6 +333,21 @@
       "addr": "631 W 2nd St, Los Angeles, CA 90012"
     },
     {
+      "title": "Simply Beethoven with Dudamel at Walt Disney Concert Hall",
+      "month": "DEC",
+      "day": "4",
+      "cat": "Music",
+      "tags": "music culture date",
+      "area": "dtla",
+      "where": "Walt Disney Concert Hall, Downtown",
+      "price": "Tickets",
+      "link": "https://www.laphil.com/events/instances/f9b5t07p/2026-12-04/simply-beethoven-eroica-and-piano-concerto-no-1-with-dudamel",
+      "tagline": "Dudamel conducts the Eroica; Rudolf Buchbinder plays a different piano concerto each day. Fri and Sat 8 PM, Sun 2 PM.",
+      "starts": "20261204T200000",
+      "ends": "20261206T160000",
+      "addr": "111 S Grand Ave, Los Angeles, CA 90012"
+    },
+    {
       "title": "Artur Zakiyan: The Sound of Armenia at Catalina Jazz Club",
       "month": "DEC",
       "day": "4",
@@ -346,6 +361,21 @@
       "starts": "20261204T203000",
       "ends": "20261205T223000",
       "addr": "6725 W Sunset Blvd"
+    },
+    {
+      "title": "Azar Lawrence at The World Stage",
+      "month": "DEC",
+      "day": "4",
+      "cat": "Music",
+      "tags": "music date",
+      "area": "midcity",
+      "where": "The World Stage, Leimert Park",
+      "price": "$20",
+      "link": "https://www.theworldstage.org/events.html",
+      "tagline": "The saxophonist and his band, The Azar Lawrence Experience. Doors 8, show 8:30. $20 at the door, cash only.",
+      "starts": "20261204T203000",
+      "ends": "20261204T233000",
+      "addr": "4321 Degnan Blvd, Los Angeles, CA 90008"
     },
     {
       "title": "Palisades Village Tree Lighting and Holiday Stroll",
@@ -424,6 +454,66 @@
       "addr": "1200 Getty Center Dr, Los Angeles, CA 90049"
     },
     {
+      "title": "Music in the Time of Manet at the Norton Simon",
+      "month": "DEC",
+      "day": "5",
+      "cat": "Music",
+      "tags": "music culture date",
+      "area": "citywide",
+      "where": "Norton Simon Museum, Pasadena",
+      "price": "With admission",
+      "link": "https://www.nortonsimon.org/calendar/2026/fall-2026/Music-in-the-Time-of-Manet-12-5-2026-500PM",
+      "tagline": "Chamber ensemble Salastina plays French composers from Manet's era. Walk-up tickets are released at 4 PM; concert at 5.",
+      "starts": "20261205T170000",
+      "ends": "20261205T180000",
+      "addr": "411 W Colorado Blvd, Pasadena, CA 91105"
+    },
+    {
+      "title": "Venice Holiday Sign Lighting",
+      "month": "DEC",
+      "day": "5",
+      "cat": "Outdoors",
+      "tags": "outdoors date",
+      "area": "westside",
+      "where": "Venice Sign, Venice",
+      "price": "Details",
+      "link": "https://venicechamber.net/",
+      "tagline": "The Venice Chamber's 15th annual changing of the Venice Sign for the holidays. Saturday, 6 to 9 PM.",
+      "starts": "20261205T180000",
+      "ends": "20261205T210000",
+      "addr": "Windward Ave & Pacific Ave, Venice, CA 90291"
+    },
+    {
+      "title": "A Page of Madness with live benshi at the Hammer",
+      "month": "DEC",
+      "day": "5",
+      "cat": "Culture",
+      "tags": "culture free date",
+      "area": "westside",
+      "where": "Billy Wilder Theater, Hammer Museum, Westwood",
+      "price": "Free",
+      "link": "https://hammer.ucla.edu/programs-events/2026/page-madness",
+      "tagline": "Three Japanese silent films narrated live by benshi Ichirō Kataoka, with Makia Matsumura at the piano. 7:30 PM, free.",
+      "starts": "20261205T193000",
+      "ends": "20261205T213000",
+      "addr": "10899 Wilshire Blvd, Los Angeles, CA 90024"
+    },
+    {
+      "title": "Abbot Kinney Holiday Stroll",
+      "month": "DEC",
+      "day": "6",
+      "cat": "Outdoors",
+      "tags": "outdoors date",
+      "area": "westside",
+      "where": "Abbot Kinney Blvd, Venice",
+      "price": "Details",
+      "link": "https://www.abbotkinneyblvd.com/blog/2026-holiday-stroll",
+      "tagline": "Santa, carolers, in-store events and sales along the boulevard, plus kids' crafts in The Brig lot. Sunday, 11 AM to 7 PM.",
+      "starts": "20261206T110000",
+      "ends": "20261206T190000",
+      "addr": "Abbot Kinney Blvd, Venice, CA 90291"
+    },
+    {
       "title": "Hanukkah Festival at the Skirball",
       "month": "DEC",
       "day": "6",
@@ -499,6 +589,21 @@
       "addr": "4357 Wilshire Blvd, Los Angeles, CA 90010"
     },
     {
+      "title": "Once Upon a Time in Harlem at the Hammer",
+      "month": "DEC",
+      "day": "7",
+      "cat": "Culture",
+      "tags": "culture date",
+      "area": "westside",
+      "where": "Hammer Museum, Westwood",
+      "price": "$20",
+      "link": "https://hammer.ucla.edu/programs-events/2026/once-upon-time-harlem",
+      "tagline": "William Greaves's footage of a 1972 gathering of Harlem Renaissance figures. Director David Greaves talks after. 7:30 PM.",
+      "starts": "20261207T193000",
+      "ends": "20261207T220000",
+      "addr": "10899 Wilshire Blvd, Los Angeles, CA 90024"
+    },
+    {
       "title": "Kamasi Washington at Walt Disney Concert Hall",
       "month": "DEC",
       "day": "8",
@@ -557,6 +662,21 @@
       "starts": "20261211T183000",
       "ends": "20261212T203000",
       "addr": "152 N Central Ave, Los Angeles, CA 90012"
+    },
+    {
+      "title": "Chick's Tunes: The Music of Chick Corea at Sam First",
+      "month": "DEC",
+      "day": "11",
+      "cat": "Music",
+      "tags": "music date",
+      "area": "westside",
+      "where": "Sam First, Westchester",
+      "price": "From $39.20",
+      "link": "https://www.samfirstbar.com/events/chicks-tunes-the-music-of-chick-corea-with-eric-scott-reed-ralph-moore-luca-alemanno-marcello-carelli",
+      "tagline": "Pianist Eric Scott Reed's quartet with tenor saxophonist Ralph Moore plays Chick Corea. Friday and Saturday, from 7:30 PM.",
+      "starts": "20261211T193000",
+      "ends": "20261212T223000",
+      "addr": "6171 W Century Blvd #180, Los Angeles, CA 90045"
     },
     {
       "title": "Mindy Seu: A Recital of Citations at REDCAT",
@@ -645,6 +765,21 @@
       "starts": "20261212T150000",
       "ends": "20261212T163000",
       "addr": "1200 Getty Center Dr, Los Angeles, CA 90049"
+    },
+    {
+      "title": "Ana Prvački: Applied Honey Proverbs at the Marciano",
+      "month": "DEC",
+      "day": "12",
+      "cat": "Culture",
+      "tags": "culture date",
+      "area": "midcity",
+      "where": "Marciano Art Foundation, Mid-Wilshire",
+      "price": "With admission",
+      "link": "https://marcianoartfoundation.org/event/ana-prvacki-applied-honey-proverbs-in-mafs/",
+      "tagline": "A lecture-performance in the garden: bee and honey proverbs from oral traditions around the world. 3 PM.",
+      "starts": "20261212T150000",
+      "ends": "20261212T163000",
+      "addr": "4357 Wilshire Blvd, Los Angeles, CA 90010"
     },
     {
       "title": "Marina del Rey Holiday Boat Parade",
