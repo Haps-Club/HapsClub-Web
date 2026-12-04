@@ -30,9 +30,6 @@ Hand-picked, dated events for the next 14 days, generated from the site's data a
 - [LA Kings Holiday Ice Festival at L.A. LIVE](https://link.bucketlisters.com/Tw8k): Fri Nov 27 · L.A. LIVE, Downtown · Downtown · From $25
 - [Bob Baker's Nutcracker at Sierra Madre Playhouse](https://www.sierramadreplayhouse.org/2027/theatre-family-bob-bakers-nutcracker): Sat Nov 28 · Sierra Madre Playhouse, Sierra Madre · Citywide · From $25
 - [Yuletide Cinemaland at Heritage Square](https://www.streetfoodcinema.com): Sat Nov 28 · Heritage Square Museum, Montecito Heights · Eastside · Tickets
-- [3rd Annual Grand Illuminations Opening Night Celebration](https://downtownla.com/do/3rd-annual-grand-illuminations-opening-night-celebration): Thu Dec 3 · The Yard at Cal Plaza, Downtown · Downtown · Free
-- [DTLA ArtNight](https://dtlaartnight.com/): Thu Dec 3 · Galleries across Downtown Los Angeles · Downtown · Free
-- [Wreath Making at Ovation Hollywood](https://www.ovationhollywood.com/events/crafts-cocktails-wreath-making): Thu Dec 3 · Ovation Hollywood, Hollywood · Hollywood · Tickets
 - [Makers Market at Craft Contemporary](https://www.craftcontemporary.org/): Fri Dec 4 · Craft Contemporary, Miracle Mile · Mid-City · $12, Sun pay-what-you-wish
 - [CalArts Winter Dance Festival at REDCAT](https://www.redcat.org/events/calarts-winter-dance-festival): Fri Dec 4 · REDCAT, Walt Disney Concert Hall complex, Downtown · Downtown · From $20
 - [Simply Beethoven with Dudamel at Walt Disney Concert Hall](https://www.laphil.com/events/instances/f9b5t07p/2026-12-04/simply-beethoven-eroica-and-piano-concerto-no-1-with-dudamel): Fri Dec 4 · Walt Disney Concert Hall, Downtown · Downtown · Tickets
@@ -70,6 +67,7 @@ Hand-picked, dated events for the next 14 days, generated from the site's data a
 - [A Christmas Carol Goes Wrong at Ahmanson Theatre](https://www.centertheatregroup.org/shows-tickets/ahmanson/2026-27/christmas-carol-goes-wrong/): Sat Dec 12 · Ahmanson Theatre, Music Center, Downtown · Downtown · From $37.95
 - [Salsa Navidad with Spanish Harlem Orchestra at The Soraya](https://thesoraya.org/whats-on/en/spanish-harlem-orchestra-salsa-navidad): Sat Dec 12 · The Soraya, Northridge · Citywide · From $43
 - [Celebración de las Artes at The Music Center](https://www.laopera.org/community-learning/performances-events-for-all-ages/celebracion-de-las-artes/): Sun Dec 13 · Jerry Moss Plaza, The Music Center, Downtown · Downtown · Free
+- [Haps Club Dinner at Hermanito Broadway](https://luma.com/9yu9t2or): Thu Dec 17 · Hermanito Broadway, 802 Broadway, Santa Monica · Westside · From $79
 <!-- /AUTO:WEEK -->
 
 ## Guides

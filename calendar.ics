@@ -196,46 +196,6 @@ DESCRIPTION:Runs Nov 28 - Dec 19. Outdoor holiday movies on select nights\
 URL:https://www.streetfoodcinema.com
 END:VEVENT
 BEGIN:VEVENT
-UID:d966b56408e9404a50e4@haps.club
-DTSTAMP:20261130T000000Z
-DTSTART:20261203T200000Z
-DTEND:20261204T050000Z
-SUMMARY:3rd Annual Grand Illuminations Opening Night Celebration
-LOCATION:The Yard at Cal Plaza\, Downtown\, 350 S Grand Ave\, Los Angeles\
- , CA 90071
-DESCRIPTION:Holiday market from noon\, stage show at 5 and the tree lighti
- ng at 5:30 PM\, with a live band after. Free with RSVP. Price: Free.\nhtt
- ps://downtownla.com/do/3rd-annual-grand-illuminations-opening-night-celeb
- ration
-URL:https://downtownla.com/do/3rd-annual-grand-illuminations-opening-night
- -celebration
-END:VEVENT
-BEGIN:VEVENT
-UID:2cc1665e8d7b0f2ff142@haps.club
-DTSTAMP:20261130T000000Z
-DTSTART:20261204T020000Z
-DTEND:20261204T060000Z
-SUMMARY:DTLA ArtNight
-LOCATION:Galleries across Downtown Los Angeles\, 125 W 4th St\, Los Angele
- s\, CA 90013
-DESCRIPTION:First-Thursday art night: about fifty galleries\, studios and 
- museums open late across three neighborhoods\, with a free trolley. Price
- : Free.\nhttps://dtlaartnight.com/
-URL:https://dtlaartnight.com/
-END:VEVENT
-BEGIN:VEVENT
-UID:dde168a961f18ab2622b@haps.club
-DTSTAMP:20261130T000000Z
-DTSTART:20261204T023000Z
-DTEND:20261204T043000Z
-SUMMARY:Wreath Making at Ovation Hollywood
-LOCATION:Ovation Hollywood\, Hollywood\, 6801 Hollywood Blvd
-DESCRIPTION:Build a 10-inch wreath with a local floral artist\, cocktails 
- and snacks included. Space is limited. Price: Tickets.\nhttps://www.ovati
- onhollywood.com/events/crafts-cocktails-wreath-making
-URL:https://www.ovationhollywood.com/events/crafts-cocktails-wreath-making
-END:VEVENT
-BEGIN:VEVENT
 UID:bb8ffd68f80eac9c8e0d@haps.club
 DTSTAMP:20261130T000000Z
 DTSTART:20261204T190000Z
