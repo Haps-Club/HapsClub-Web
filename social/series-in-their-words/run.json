@@ -1,0 +1,122 @@
+{
+  "posts": [
+    {
+      "slug": "banham",
+      "headline": "&ldquo;I learned to drive in order to read Los Angeles in the original.&rdquo;",
+      "sub": "Reyner Banham, Los Angeles: The Architecture of Four Ecologies, 1971",
+      "layout": "B",
+      "pill": [
+        "I &hearts; LA &middot; In their words",
+        "Haps"
+      ],
+      "meta": [
+        [
+          "No. 01",
+          "In their words"
+        ],
+        [
+          "Send it to",
+          "whoever drives"
+        ]
+      ],
+      "link": "https://haps.club",
+      "hook": "",
+      "body": "",
+      "question": "",
+      "hashtags": "",
+      "post_at": "2026-12-06T10:00",
+      "photo": "src/banham.jpg",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:San_Diego-Santa_Monica_Freeway_interchange_construction.jpg",
+      "credit": "Los Angeles Times, CC BY 4.0, via Wikimedia Commons"
+    },
+    {
+      "slug": "didion",
+      "headline": "&ldquo;There is something uneasy in the Los Angeles air this afternoon.&rdquo;",
+      "sub": "Joan Didion, Los Angeles Notebook, in Slouching Towards Bethlehem, 1968",
+      "layout": "B",
+      "pill": [
+        "I &hearts; LA &middot; In their words",
+        "Haps"
+      ],
+      "meta": [
+        [
+          "No. 02",
+          "In their words"
+        ],
+        [
+          "Send it to",
+          "your Santa Ana person"
+        ]
+      ],
+      "link": "https://haps.club",
+      "hook": "",
+      "body": "",
+      "question": "",
+      "hashtags": "",
+      "post_at": "2026-12-13T10:00",
+      "photo": "src/didion.jpg",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Palm_Trees,_Los_Angeles_(33068944195).jpg",
+      "credit": "Sharon Mollerus, CC BY 2.0, via Wikimedia Commons"
+    },
+    {
+      "slug": "chandler",
+      "headline": "&ldquo;It seemed like a nice neighborhood to have bad habits in.&rdquo;",
+      "sub": "Raymond Chandler, The Big Sleep, 1939",
+      "layout": "B",
+      "pill": [
+        "I &hearts; LA &middot; In their words",
+        "Haps"
+      ],
+      "meta": [
+        [
+          "No. 03",
+          "In their words"
+        ],
+        [
+          "Send it to",
+          "your night-out friend"
+        ]
+      ],
+      "link": "https://haps.club",
+      "hook": "",
+      "body": "",
+      "question": "",
+      "hashtags": "",
+      "post_at": "2026-12-20T10:00",
+      "photo": "src/chandler.jpg",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Hollywood_Hills,_CA_02.JPG",
+      "credit": null
+    },
+    {
+      "slug": "bukowski",
+      "headline": "&ldquo;Now in those days the L.A. River was a fake &mdash; there was no water, just a wide, flat, dry cement runway.&rdquo;",
+      "sub": "Charles Bukowski, Factotum, 1975",
+      "layout": "B",
+      "pill": [
+        "I &hearts; LA &middot; In their words",
+        "Haps"
+      ],
+      "meta": [
+        [
+          "No. 04",
+          "In their words"
+        ],
+        [
+          "Send it to",
+          "someone who rides the river path"
+        ]
+      ],
+      "link": "https://haps.club",
+      "hook": "",
+      "body": "",
+      "question": "",
+      "hashtags": "",
+      "post_at": "2026-12-27T10:00",
+      "photo": "src/bukowski.jpg",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Los_Angeles_River_channelized.jpg",
+      "credit": "Downtowngal, CC BY-SA 3.0, via Wikimedia Commons"
+    }
+  ],
+  "carousels": [],
+  "cut": []
+}

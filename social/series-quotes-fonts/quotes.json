@@ -1,0 +1,76 @@
+{
+ "quotes": [
+  {
+   "slug": "1-pacifico",
+   "quote": "L.A. reminds me of that friend who just breaks into your house without knocking and eats all your food.",
+   "who": "John Mayer",
+   "where": "Rolling Stone, 2002",
+   "send": "your food thief",
+   "theme": "cream",
+   "font": "pacifico"
+  },
+  {
+   "slug": "2-caveat",
+   "quote": "L.A. reminds me of that friend who just breaks into your house without knocking and eats all your food.",
+   "who": "John Mayer",
+   "where": "Rolling Stone, 2002",
+   "send": "your food thief",
+   "theme": "orange",
+   "font": "caveat"
+  },
+  {
+   "slug": "3-shrikhand",
+   "quote": "L.A. reminds me of that friend who just breaks into your house without knocking and eats all your food.",
+   "who": "John Mayer",
+   "where": "Rolling Stone, 2002",
+   "send": "your food thief",
+   "theme": "pink",
+   "font": "shrikhand"
+  },
+  {
+   "slug": "4-marker",
+   "quote": "L.A. reminds me of that friend who just breaks into your house without knocking and eats all your food.",
+   "who": "John Mayer",
+   "where": "Rolling Stone, 2002",
+   "send": "your food thief",
+   "theme": "navy",
+   "font": "marker"
+  },
+  {
+   "slug": "5-greatvibes",
+   "quote": "L.A. reminds me of that friend who just breaks into your house without knocking and eats all your food.",
+   "who": "John Mayer",
+   "where": "Rolling Stone, 2002",
+   "send": "your food thief",
+   "theme": "cream",
+   "font": "greatvibes"
+  },
+  {
+   "slug": "6-dmserif",
+   "quote": "L.A. reminds me of that friend who just breaks into your house without knocking and eats all your food.",
+   "who": "John Mayer",
+   "where": "Rolling Stone, 2002",
+   "send": "your food thief",
+   "theme": "orange",
+   "font": "dmserif"
+  },
+  {
+   "slug": "7-lobster",
+   "quote": "L.A. reminds me of that friend who just breaks into your house without knocking and eats all your food.",
+   "who": "John Mayer",
+   "where": "Rolling Stone, 2002",
+   "send": "your food thief",
+   "theme": "navy",
+   "font": "lobster"
+  },
+  {
+   "slug": "8-yellowtail",
+   "quote": "L.A. reminds me of that friend who just breaks into your house without knocking and eats all your food.",
+   "who": "John Mayer",
+   "where": "Rolling Stone, 2002",
+   "send": "your food thief",
+   "theme": "pink",
+   "font": "yellowtail"
+  }
+ ]
+}

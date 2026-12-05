@@ -1,0 +1,114 @@
+{
+ "posts": [
+  {
+   "slug": "ilovela-01",
+   "headline": "When it's 75 degrees the week of Thanksgiving and nobody brings it up.",
+   "sub": "Los Angeles, seen by people who go out in it.",
+   "layout": "B",
+   "cls": "",
+   "pill": [
+    "I &hearts; LA &middot; No. 01",
+    "Haps"
+   ],
+   "meta": [
+    [
+     "No. 01",
+     "A weekly series"
+    ],
+    [
+     "Send it to",
+     "someone who gets it"
+    ]
+   ],
+   "link": "https://haps.club",
+   "hook": "",
+   "body": "",
+   "question": "",
+   "hashtags": "",
+   "post_at": "2026-11-29T10:00"
+  },
+  {
+   "slug": "ilovela-02",
+   "headline": "When the Bowl lets out and the whole hill walks down Highland together.",
+   "sub": "Los Angeles, seen by people who go out in it.",
+   "layout": "B",
+   "cls": "lead",
+   "pill": [
+    "I &hearts; LA &middot; No. 02",
+    "Haps"
+   ],
+   "meta": [
+    [
+     "No. 02",
+     "A weekly series"
+    ],
+    [
+     "Send it to",
+     "your Bowl person"
+    ]
+   ],
+   "link": "https://haps.club",
+   "hook": "",
+   "body": "",
+   "question": "",
+   "hashtags": "",
+   "post_at": "2026-12-06T10:00"
+  },
+  {
+   "slug": "ilovela-03",
+   "headline": "When one Tuesday has a 35mm print in Eagle Rock and a jazz set in Leimert Park.",
+   "sub": "Los Angeles, seen by people who go out in it.",
+   "layout": "B",
+   "cls": "orange",
+   "pill": [
+    "I &hearts; LA &middot; No. 03",
+    "#1a1f4d"
+   ],
+   "meta": [
+    [
+     "No. 03",
+     "A weekly series"
+    ],
+    [
+     "Send it to",
+     "whoever drives"
+    ]
+   ],
+   "link": "https://haps.club",
+   "hook": "",
+   "body": "",
+   "question": "",
+   "hashtags": "",
+   "post_at": "2026-12-13T10:00"
+  },
+  {
+   "slug": "ilovela-04",
+   "headline": "When the marine layer burns off by noon and the whole Westside exhales.",
+   "sub": "Los Angeles, seen by people who go out in it.",
+   "layout": "B",
+   "cls": "",
+   "pill": [
+    "I &hearts; LA &middot; No. 04",
+    "Haps"
+   ],
+   "meta": [
+    [
+     "No. 04",
+     "A weekly series"
+    ],
+    [
+     "Send it to",
+     "your beach friend"
+    ]
+   ],
+   "link": "https://haps.club",
+   "hook": "",
+   "body": "",
+   "question": "",
+   "hashtags": "",
+   "post_at": "2026-12-20T10:00"
+  }
+ ],
+ "carousels": [],
+ "cut": []
+}

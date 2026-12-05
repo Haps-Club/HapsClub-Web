@@ -1,0 +1,125 @@
+{
+ "posts": [
+  {
+   "slug": "opt1-photo",
+   "headline": "&ldquo;I learned to drive in order to read Los Angeles in the original.&rdquo;",
+   "sub": "Reyner Banham, Los Angeles: The Architecture of Four Ecologies, 1971",
+   "layout": "B",
+   "pill": [
+    "I &hearts; LA &middot; In their words",
+    "Haps"
+   ],
+   "meta": [
+    [
+     "No. 01",
+     "In their words"
+    ],
+    [
+     "Send it to",
+     "whoever drives"
+    ]
+   ],
+   "link": "https://haps.club",
+   "hook": "",
+   "body": "",
+   "question": "",
+   "hashtags": "",
+   "post_at": "2026-12-06T10:00",
+   "photo": "src/banham.jpg",
+   "photo_source": "https://commons.wikimedia.org/wiki/File:San_Diego-Santa_Monica_Freeway_interchange_construction.jpg",
+   "credit": "Los Angeles Times, CC BY 4.0, via Wikimedia Commons"
+  },
+  {
+   "slug": "opt2-cream",
+   "headline": "&ldquo;I learned to drive in order to read Los Angeles in the original.&rdquo;",
+   "sub": "Reyner Banham, Los Angeles: The Architecture of Four Ecologies, 1971",
+   "layout": "A",
+   "pill": [
+    "I &hearts; LA &middot; In their words",
+    "Haps"
+   ],
+   "meta": [
+    [
+     "No. 01",
+     "In their words"
+    ],
+    [
+     "Send it to",
+     "whoever drives"
+    ]
+   ],
+   "link": "https://haps.club",
+   "hook": "",
+   "body": "",
+   "question": "",
+   "hashtags": "",
+   "post_at": "2026-12-06T10:00",
+   "photo": null,
+   "photo_source": "https://commons.wikimedia.org/wiki/File:San_Diego-Santa_Monica_Freeway_interchange_construction.jpg",
+   "credit": "Los Angeles Times, CC BY 4.0, via Wikimedia Commons",
+   "cls": ""
+  },
+  {
+   "slug": "opt3-orange",
+   "headline": "&ldquo;I learned to drive in order to read Los Angeles in the original.&rdquo;",
+   "sub": "Reyner Banham, Los Angeles: The Architecture of Four Ecologies, 1971",
+   "layout": "B",
+   "pill": [
+    "I &hearts; LA &middot; In their words",
+    "#1a1f4d"
+   ],
+   "meta": [
+    [
+     "No. 01",
+     "In their words"
+    ],
+    [
+     "Send it to",
+     "whoever drives"
+    ]
+   ],
+   "link": "https://haps.club",
+   "hook": "",
+   "body": "",
+   "question": "",
+   "hashtags": "",
+   "post_at": "2026-12-06T10:00",
+   "photo": null,
+   "photo_source": "https://commons.wikimedia.org/wiki/File:San_Diego-Santa_Monica_Freeway_interchange_construction.jpg",
+   "credit": "Los Angeles Times, CC BY 4.0, via Wikimedia Commons",
+   "cls": "orange"
+  },
+  {
+   "slug": "opt4-statement",
+   "headline": "&ldquo;I learned to drive in order to read Los Angeles in the original.&rdquo;",
+   "sub": "Reyner Banham, Los Angeles: The Architecture of Four Ecologies, 1971",
+   "layout": "C",
+   "pill": [
+    "I &hearts; LA &middot; In their words",
+    "Haps"
+   ],
+   "meta": [
+    [
+     "No. 01",
+     "In their words"
+    ],
+    [
+     "Send it to",
+     "whoever drives"
+    ]
+   ],
+   "link": "https://haps.club",
+   "hook": "",
+   "body": "",
+   "question": "",
+   "hashtags": "",
+   "post_at": "2026-12-06T10:00",
+   "photo": "src/banham.jpg",
+   "photo_source": "https://commons.wikimedia.org/wiki/File:San_Diego-Santa_Monica_Freeway_interchange_construction.jpg",
+   "credit": "Los Angeles Times, CC BY 4.0, via Wikimedia Commons",
+   "statement": "&ldquo;I learned to drive in order to read Los Angeles in the original.&rdquo;"
+  }
+ ],
+ "carousels": [],
+ "cut": []
+}

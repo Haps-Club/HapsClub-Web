@@ -1,0 +1,89 @@
+{
+  "posts": [
+    {
+      "slug": "picasso",
+      "title": "Last weekend: Pablo Picasso: Portraits in Disguise at LACMA",
+      "headline": "Last day for Picasso",
+      "sub": "LACMA’s Picasso portrait show closes today.",
+      "layout": "B",
+      "photo": null,
+      "hook": "Today is the last day for Picasso at LACMA.",
+      "body": "Pablo Picasso: Portraits in Disguise closes Sunday on BCAM, Level 3. LACMA is open 10 AM to 7 PM, so there’s time for a slow lap and a late lunch on Wilshire.",
+      "question": "Who are you bringing?",
+      "hashtags": "#LosAngeles #LACMA #Picasso #MiracleMile #museums",
+      "linkword": "Tickets",
+      "post_at": "2026-12-06T09:00",
+      "threads": true,
+      "details": "Sun Dec 6 · 10 AM–7 PM · LACMA, Miracle Mile"
+    },
+    {
+      "slug": "largo",
+      "title": "Judd Apatow and Fred Armisen at Largo",
+      "headline": "Judd Apatow and Fred Armisen",
+      "sub": "A comedy night at Largo for Food on Foot.",
+      "layout": "C",
+      "statement": "Two comedy lifers, one small room on La Cienega.",
+      "photo": null,
+      "hook": "Judd Apatow and Fred Armisen are at Largo tomorrow night.",
+      "body": "It’s a benefit for Food on Foot at Largo at the Coronet on La Cienega. Doors 7, show 8. Tickets are $100.",
+      "question": "Who’s the best live comic you’ve seen in Los Angeles?",
+      "hashtags": "#LosAngeles #Largo #comedy #standup #WeHo",
+      "linkword": "Tickets",
+      "post_at": "2026-12-07T09:00",
+      "threads": true,
+      "details": "Tue Dec 8 · Doors 7, show 8 · Largo at the Coronet · $100"
+    },
+    {
+      "slug": "openstate",
+      "title": "OPENSTATE_ Open Air 004 in Echo Park",
+      "headline": "Music in the park at golden hour",
+      "sub": "A free open-air set in Echo Park. No stage.",
+      "layout": "A",
+      "hook": "A free live set in Echo Park tomorrow afternoon.",
+      "body": "OPENSTATE_ plays an open-air set timed to golden hour, from 3 to 5 PM No stage, just music and the park. It’s free with an RSVP, and you bring your own blanket.",
+      "question": "Who are you bringing?",
+      "hashtags": "#LosAngeles #EchoPark #livemusic #freeinLA #sundayplans",
+      "linkword": "RSVP",
+      "post_at": "2026-12-12T09:00",
+      "story_at": "2026-12-13T10:00",
+      "threads": true,
+      "details": "Sun Dec 13 · 3–5 PM · Echo Park · Free with RSVP",
+      "photo": "src/openstate.jpg",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:20190616154621!Echo_Park_Lake_with_Downtown_Los_Angeles_Skyline.jpg",
+      "credit": "Adoramassey, CC BY-SA 4.0, via Wikimedia Commons"
+    },
+    {
+      "slug": "paulwilliams",
+      "title": "Paul R. Williams: Architecture Across the Color Line at the Getty",
+      "headline": "Paul R. Williams at the Getty",
+      "sub": "His archive goes on view Tuesday. Free.",
+      "layout": "C",
+      "statement": "Los Angeles, as Paul R. Williams drew it.",
+      "hook": "Paul R. Williams’s archive goes on public view at the Getty on Tuesday.",
+      "body": "Williams was the first Black architect licensed to practice in the western US. The show follows the churches and community buildings he designed across Los Angeles from the 1910s to the early 1970s, from his own archive. Free with a timed reservation; parking is extra.",
+      "question": "Which Paul R. Williams building do you drive past most?",
+      "hashtags": "#LosAngeles #Getty #PaulRWilliams #architecture #LAhistory",
+      "linkword": "Details",
+      "post_at": "2026-12-13T12:30",
+      "threads": true,
+      "details": "Dec 15 – Mar 14 · Getty Center, Brentwood · Free",
+      "photo": "src/paulwilliams.jpg",
+      "photo_source": "venue page"
+    }
+  ],
+  "carousels": [],
+  "cut": [
+    {
+      "title": "Canadian Brass at Zipper Hall, Huguette Caland talk, Kate Flannery at Book Soup, Cocktails with a Curator",
+      "reason": "Site cards only: Dec 5 to 11 already has 13 Haps feed posts queued (10 Buffer, 3 Post for Me) plus the 2 drafted here."
+    },
+    {
+      "title": "Holiday Tree Lighting and Snow at Re/creation Cafe",
+      "reason": "Site card only: Dec 5 already has 3 feed posts."
+    },
+    {
+      "title": "KCRW Trivia Night at Re/creation Cafe",
+      "reason": "Site card only: weekly series, keeps the week under the cap."
+    }
+  ]
+}

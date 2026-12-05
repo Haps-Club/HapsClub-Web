@@ -16,7 +16,7 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Details: https://nhm.org/calendar/nighttales-museum-experience
 - About: Glowing nature installations and projections after dark, select nights through January.
 
-### Tinker Bell's Neverland: An Illuminated Adventure at South Coast Botanic Garden
+### Tinker Bell’s Neverland: An Illuminated Adventure at South Coast Botanic Garden
 - When: Friday, November 13 to Jan 3, 5:30 PM
 - Where: South Coast Botanic Garden, Palos Verdes Estates, 26300 Crenshaw Blvd, Palos Verdes Estates, CA 90274 (Citywide)
 - Price: Tickets
@@ -46,7 +46,7 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Price: Free
 - Category: Outdoors
 - Details: https://www.theblocla.com/event/44603-sparkle-dtla-nightly-light-show
-- About: Free light show synced to music at the top of every hour from 5 to 9 PM. Runs through December 31.
+- About: Free light show synced to music at the top of every hour from 5 to 9 PM Runs through December 31.
 
 ### Swiss Winter Village
 - When: Wednesday, November 18 to Jan 3, 5:00 PM
@@ -54,7 +54,7 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Price: From $18.90
 - Category: Outdoors
 - Details: https://swisswintervillage.com/santa-monica/
-- About: A Swiss-style holiday market with 60+ chalets and an oceanfront ice rink. Opening night is Nov 18 at 5 PM.
+- About: A Swiss-style holiday market with 60+ chalets and an oceanfront ice rink. Opening night is Nov 18 at 5 PM
 
 ### Harbor Glow at West Harbor
 - When: Friday, November 20 to Jan 3, 5:00 PM
@@ -86,7 +86,7 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Price: Free
 - Category: Culture
 - Details: https://hammer.ucla.edu/exhibitions/2026/felipe-baeza-anima
-- About: Over 40 works in Baeza's first museum survey in Los Angeles, rooted in printmaking. Free, Tuesday to Sunday.
+- About: Over 40 works in Baeza’s first museum survey in Los Angeles, rooted in printmaking. Free, Tuesday to Sunday.
 
 ### California Collectives: Asian American Moderns at the Vincent Price Art Museum
 - When: Saturday, November 21 to Mar 6, 11:00 AM
@@ -94,7 +94,7 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Price: Varies
 - Category: Culture
 - Details: https://www.lacma.org/art/exhibition/california-collectives-asian-american-moderns-1924-1965-vincent-price-gallery
-- About: LACMA's collection on the Asian American artist circles that thrived in California from 1924 to 1965. At East Los Angeles College.
+- About: LACMA’s collection on the Asian American artist circles that thrived in California from 1924 to 1965. At East Los Angeles College.
 
 ### LA Kings Holiday Ice Festival at L.A. LIVE
 - When: Friday, November 27 to Jan 3, 12:00 PM
@@ -104,13 +104,13 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Details: https://link.bucketlisters.com/Tw8k
 - About: Skate under the lights, browse the holiday village, see the giant tree. Daily through Jan 3.
 
-### Bob Baker's Nutcracker at Sierra Madre Playhouse
+### Bob Baker’s Nutcracker at Sierra Madre Playhouse
 - When: Saturday, November 28 to Jan 3, 10:30 AM
 - Where: Sierra Madre Playhouse, Sierra Madre, 87 W Sierra Madre Blvd, Sierra Madre, CA 91024 (Citywide)
 - Price: From $25
 - Category: Culture
 - Details: https://www.sierramadreplayhouse.org/2027/theatre-family-bob-bakers-nutcracker
-- About: Bob Baker marionettes dance through the Nutcracker to Tchaikovsky's score. 65 minutes, no intermission.
+- About: Bob Baker marionettes dance through the Nutcracker to Tchaikovsky’s score. 65 minutes, no intermission.
 
 ### Yuletide Cinemaland at Heritage Square
 - When: Saturday, November 28 to Dec 19, 5:30 PM
@@ -142,7 +142,7 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Price: Tickets
 - Category: Music
 - Details: https://www.laphil.com/events/instances/f9b5t07p/2026-12-04/simply-beethoven-eroica-and-piano-concerto-no-1-with-dudamel
-- About: Dudamel conducts the Eroica; Rudolf Buchbinder plays a different piano concerto each day. Fri and Sat 8 PM, Sun 2 PM.
+- About: Dudamel conducts the Eroica; Rudolf Buchbinder plays a different piano concerto each day. Fri and Sat 8 PM, Sun 2 PM
 
 ### Artur Zakiyan: The Sound of Armenia at Catalina Jazz Club
 - When: Friday, December 4 to Dec 5, 8:30 PM
@@ -182,7 +182,7 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Price: From $20
 - Category: Food
 - Details: https://www.twentiethstreetgarden.com/upcomingevents/p/december-5-focaccia-pop-up
-- About: Rosemary and flaky salt or apple fritter focaccia. Order online by noon Dec 4, then pick up 12 to 4 PM.
+- About: Rosemary and flaky salt or apple fritter focaccia. Order online by noon Dec 4, then pick up 12 to 4 PM
 
 ### Winterfest Arts & Crafts Festival and Tree Lighting at Christmas Tree Lane
 - When: Saturday, December 5, 3:00 PM
@@ -194,11 +194,11 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 
 ### Drawing in the Dark at the Getty
 - When: Saturday, December 5, 5:00 PM
-- Where: Getty Center, Brentwood (Westside)
+- Where: Getty Center, Brentwood, 1200 Getty Center Dr, Los Angeles, CA 90049 (Westside)
 - Price: Free
-- Category: 
+- Category: Culture
 - Details: https://www.getty.edu/calendar/drawing-in-the-dark/
-- About: Sketch costumed models under candle-style light, inspired by Joseph Wright of Derby. Any skill level.
+- About: Drop in and sketch costumed models under candle-style lighting inspired by Joseph Wright of Derby. All skill levels, no ticket needed.
 
 ### Music in the Time of Manet at the Norton Simon
 - When: Saturday, December 5, 5:00 PM
@@ -206,7 +206,7 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Price: With admission
 - Category: Music
 - Details: https://www.nortonsimon.org/calendar/2026/fall-2026/Music-in-the-Time-of-Manet-12-5-2026-500PM
-- About: Chamber ensemble Salastina plays French composers from Manet's era. Walk-up tickets are released at 4 PM; concert at 5.
+- About: Chamber ensemble Salastina plays French composers from Manet’s era. Walk-up tickets are released at 4 PM; concert at 5.
 
 ### Venice Holiday Sign Lighting
 - When: Saturday, December 5, 6:00 PM
@@ -214,7 +214,15 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Price: Details
 - Category: Outdoors
 - Details: https://venicechamber.net/
-- About: The Venice Chamber's 15th annual changing of the Venice Sign for the holidays. Saturday, 6 to 9 PM.
+- About: The Venice Chamber’s 15th annual changing of the Venice Sign for the holidays. Saturday, 6 to 9 PM
+
+### Holiday Tree Lighting and Snow at Re/creation Cafe
+- When: Saturday, December 5, 7:00 PM
+- Where: Re/creation Cafe, Mid City, 4500 W Washington Blvd, Los Angeles, CA 90016 (Mid-City)
+- Price: Free RSVP
+- Category: Outdoors
+- Details: https://www.recreation.cafe/our-events
+- About: West Washington Village lights its trees with falling snow and live holiday music. Saturday, 7 to 8 PM
 
 ### A Page of Madness with live benshi at the Hammer
 - When: Saturday, December 5, 7:30 PM
@@ -230,7 +238,7 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Price: Details
 - Category: Outdoors
 - Details: https://www.abbotkinneyblvd.com/blog/2026-holiday-stroll
-- About: Santa, carolers, in-store events and sales along the boulevard, plus kids' crafts in The Brig lot. Sunday, 11 AM to 7 PM.
+- About: Santa, carolers, in-store events and sales along the boulevard, plus kids’ crafts in The Brig lot. Sunday, 11 AM to 7 PM
 
 ### Hanukkah Festival at the Skirball
 - When: Sunday, December 6, 12:00 PM
@@ -238,7 +246,7 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Price: $23 adults
 - Category: Culture
 - Details: https://www.skirball.org/programs/hanukkah-festival
-- About: The Skirball's annual Hanukkah festival runs noon to 5 PM on a Sunday. Parking on site is free.
+- About: The Skirball’s annual Hanukkah festival runs noon to 5 PM on a Sunday. Parking on site is free.
 
 ### Call It Evil: Susan Neiman and Paul Holdengräber at the Wende
 - When: Sunday, December 6, 2:00 PM
@@ -248,6 +256,14 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Details: https://wendemuseum.org/event/call-it-evil-susan-neiman-and-paul-holdengraber-in-conversation/
 - About: The philosopher talks about her new book with Paul Holdengräber, then a reception. RSVP; seats are first come.
 
+### Huguette Caland: A Life in a Few Lines at the Hammer
+- When: Sunday, December 6, 2:00 PM
+- Where: Hammer Museum, Westwood, 10899 Wilshire Blvd, Los Angeles, CA 90024 (Westside)
+- Price: Free
+- Category: Culture
+- Details: https://hammer.ucla.edu/programs-events/2026/huguette-caland-life-few-lines-and-other-twists-and-turns
+- About: Curator Hannah Feldman on the line in Huguette Caland's work, then walk the retrospective. 2 PM, free, seats at the box office.
+
 ### Joseph Wright of Derby: Painter and Draftsman at the Getty
 - When: Sunday, December 6, 4:00 PM
 - Where: Getty Center, Brentwood, 1200 Getty Center Dr, Los Angeles, CA 90049 (Westside)
@@ -256,9 +272,9 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Details: https://www.getty.edu/calendar/derby-painter-draftsman/
 - About: A Sunday talk on the painter of candlelit scenes. Free, but book a ticket; it doubles as your Getty entry.
 
-### Corre Larkin: Season to Taste at Zibby's Bookshop
+### Corre Larkin: Season to Taste at Zibby’s Bookshop
 - When: Sunday, December 6, 4:00 PM
-- Where: Zibby's Bookshop, Santa Monica, 1113 Montana Ave, Santa Monica, CA 90403 (Westside)
+- Where: Zibby’s Bookshop, Santa Monica, 1113 Montana Ave, Santa Monica, CA 90403 (Westside)
 - Price: RSVP
 - Category: Food
 - Details: https://www.eventbrite.com/e/corre-larkin-celebrates-instant-1-nyt-bestseller-season-to-taste-tickets-2004316008135
@@ -270,7 +286,23 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Price: Tickets
 - Category: Music
 - Details: https://www.mondayeveningconcerts.org/canto-ostinato
-- About: Monday Evening Concerts: ECHOI plays Simeon ten Holt's Canto Ostinato with Tacita Dean's film FILM. Mondays Dec 7 and 14, 7 PM.
+- About: Monday Evening Concerts: ECHOI plays Simeon ten Holt’s Canto Ostinato with Tacita Dean’s film FILM. Mondays Dec 7 and 14, 7 PM
+
+### Canadian Brass Holiday Extravaganza at Zipper Hall
+- When: Monday, December 7, 7:00 PM
+- Where: Zipper Hall, Colburn School, Downtown, 200 S Grand Ave, Los Angeles, CA 90012 (Downtown)
+- Price: From $60
+- Category: Music
+- Details: https://colburnschool.edu/calendar/events/canadian-brass-holiday-extravaganza-2/
+- About: The Grammy-winning brass quintet's holiday show, joined this year by Colburn Conservatory students. Monday at 7.
+
+### Kate Flannery at Book Soup
+- When: Monday, December 7, 7:00 PM
+- Where: Book Soup, West Hollywood, 8818 Sunset Blvd, West Hollywood, CA 90069 (Hollywood)
+- Price: Tickets
+- Category: Culture
+- Details: https://booksoup.com/event/2026-12-07/kate-flannery
+- About: Meredith from The Office signs her comedy memoir about getting her big break at forty. Ticketed, 7 PM.
 
 ### Once Upon a Time in Harlem at the Hammer
 - When: Monday, December 7, 7:30 PM
@@ -278,7 +310,15 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Price: $20
 - Category: Culture
 - Details: https://hammer.ucla.edu/programs-events/2026/once-upon-time-harlem
-- About: William Greaves's footage of a 1972 gathering of Harlem Renaissance figures. Director David Greaves talks after. 7:30 PM.
+- About: William Greaves’s footage of a 1972 gathering of Harlem Renaissance figures. Director David Greaves talks after. 7:30 PM
+
+### KCRW Trivia Night at Re/creation Cafe
+- When: Tuesday, December 8, 6:00 PM
+- Where: Re/creation Cafe, Mid City, 4500 W Washington Blvd, Los Angeles, CA 90016 (Mid-City)
+- Price: RSVP
+- Category: Culture
+- Details: https://www.recreation.cafe/our-events
+- About: KCRW runs trivia night at the Mid City cafe. Bring a team or join one. Tuesday, 6 to 8 PM
 
 ### Kamasi Washington at Walt Disney Concert Hall
 - When: Tuesday, December 8, 8:00 PM
@@ -286,7 +326,23 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Price: From $101
 - Category: Music
 - Details: https://www.laphil.com/events/performances/4404/2026-12-08/kamasi-washington
-- About: The saxophonist premieres new arrangements of Coltrane, Miles Davis and Sonny Rollins. 8 PM.
+- About: The saxophonist premieres new arrangements of Coltrane, Miles Davis and Sonny Rollins. 8 PM
+
+### Judd Apatow and Fred Armisen at Largo
+- When: Tuesday, December 8, 8:00 PM
+- Where: Largo at the Coronet, La Cienega, 366 N La Cienega Blvd, Los Angeles, CA 90046 (Mid-City)
+- Price: $100
+- Category: Culture
+- Details: https://www.largo-la.com/
+- About: Judd Apatow and Fred Armisen host a comedy night benefiting Food on Foot. Doors 7, show 8.
+
+### Judd Apatow and Fred Armisen at Largo
+- When: Tuesday, December 8, 8:00 PM
+- Where: Largo at the Coronet, Beverly Grove, 366 N La Cienega Blvd, Los Angeles, CA 90048 (Mid-City)
+- Price: $100
+- Category: Culture
+- Details: https://largo-la.com/
+- About: A one-night benefit for Food on Foot. Doors 7, show 8.
 
 ### Hopscotch opens at West Harbor
 - When: Friday, December 11 to Jan 3, 11:00 AM
@@ -310,15 +366,15 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Price: $12
 - Category: Culture
 - Details: https://www.moca.org/events/figuring-space
-- About: Four Los Angeles artists make new dance and performance for MOCA's warehouse. Fri and Sat at 6:30.
+- About: Four Los Angeles artists make new dance and performance for MOCA’s warehouse. Fri and Sat at 6:30.
 
-### Chick's Tunes: The Music of Chick Corea at Sam First
+### Chick’s Tunes: The Music of Chick Corea at Sam First
 - When: Friday, December 11 to Dec 12, 7:30 PM
 - Where: Sam First, Westchester, 6171 W Century Blvd #180, Los Angeles, CA 90045 (Westside)
 - Price: From $39.20
 - Category: Music
 - Details: https://www.samfirstbar.com/events/chicks-tunes-the-music-of-chick-corea-with-eric-scott-reed-ralph-moore-luca-alemanno-marcello-carelli
-- About: Pianist Eric Scott Reed's quartet with tenor saxophonist Ralph Moore plays Chick Corea. Friday and Saturday, from 7:30 PM.
+- About: Pianist Eric Scott Reed’s quartet with tenor saxophonist Ralph Moore plays Chick Corea. Friday and Saturday, from 7:30 PM
 
 ### Mindy Seu: A Recital of Citations at REDCAT
 - When: Friday, December 11 to Dec 12, 8:00 PM
@@ -358,7 +414,7 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Price: Pay what you wish
 - Category: Culture
 - Details: https://www.craftcontemporary.org/programs/fistful-of-love-film-screening-and-conversation-with-reynaldo-rivera/
-- About: Rivera's debut feature, built from his 1990s Hi8 footage, then a talk with the artist. RSVP required.
+- About: Rivera’s debut feature, built from his 1990s Hi8 footage, then a talk with the artist. RSVP required.
 
 ### Gala Porras-Kim: Non-Consenting Collaborators at the Getty
 - When: Saturday, December 12, 3:00 PM
@@ -374,7 +430,7 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Price: With admission
 - Category: Culture
 - Details: https://marcianoartfoundation.org/event/ana-prvacki-applied-honey-proverbs-in-mafs/
-- About: A lecture-performance in the garden: bee and honey proverbs from oral traditions around the world. 3 PM.
+- About: A lecture-performance in the garden: bee and honey proverbs from oral traditions around the world. 3 PM
 
 ### Marina del Rey Holiday Boat Parade
 - When: Saturday, December 12, 5:45 PM
@@ -384,13 +440,21 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Details: https://mdrboatparade.org/parade-schedule
 - About: The 64th parade of lit-up boats, themed Hollywood Under the Stars. Get to Burton Chace Park early.
 
+### Marina del Rey Holiday Boat Parade
+- When: Saturday, December 12, 5:45 PM
+- Where: Burton Chace Park, Marina del Rey, 13650 Mindanao Way, Marina del Rey, CA 90292 (Westside)
+- Price: Details
+- Category: Outdoors
+- Details: https://mdrboatparade.org/parade-schedule
+- About: The 64th parade of lit-up boats, themed Hollywood Under the Stars. Light show 5:45, parade 6 to 8.
+
 ### Sumi X: American Dream Album Release Party
 - When: Saturday, December 12, 7:00 PM
 - Where: Santa Monica (address with ticket) (Westside)
 - Price: From $25
 - Category: Music
 - Details: https://tour.xosumix.com/
-- About: An album release show and mixer with complimentary drinks and professional photographers. Doors 7 PM.
+- About: An album release show and mixer with complimentary drinks and professional photographers. Doors 7 PM
 
 ### A Christmas Carol Goes Wrong at Ahmanson Theatre
 - When: Saturday, December 12 to Jan 10, 8:00 PM
@@ -406,7 +470,15 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Price: From $43
 - Category: Music
 - Details: https://thesoraya.org/whats-on/en/spanish-harlem-orchestra-salsa-navidad
-- About: The salsa band's holiday show with special guest Arturo Sandoval. 8 PM, limited seats left.
+- About: The salsa band’s holiday show with special guest Arturo Sandoval. 8 PM, limited seats left.
+
+### OPENSTATE_ Open Air 004 in Echo Park
+- When: Sunday, December 13, 3:00 PM
+- Where: Echo Park (Eastside)
+- Price: Free
+- Category: 
+- Details: https://luma.com/OPEN_AIR_004
+- About: A live open-air set timed to golden hour, no stage. Bring your own blanket.
 
 ### Celebración de las Artes at The Music Center
 - When: Sunday, December 13, 4:30 PM
@@ -414,13 +486,21 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Price: Free
 - Category: Music
 - Details: https://www.laopera.org/community-learning/performances-events-for-all-ages/celebracion-de-las-artes/
-- About: LA Opera's free plaza party: live music, a holiday mercado of local vendors, and food and drinks to buy.
+- About: LA Opera’s free plaza party: live music, a holiday mercado of local vendors, and food and drinks to buy.
 
 ### Haps Club Dinner at Hermanito Broadway
 - When: Thursday, December 17, 6:00 PM
 - Where: Hermanito Broadway, 802 Broadway, Santa Monica (Westside)
 - Price: From $79
 - Category: 
+- Details: https://luma.com/9yu9t2or
+- About: A family-style dinner with one drink included. Everyone who’s been is a fan.
+
+### Haps Club Dinner at Hermanito Broadway
+- When: Thursday, December 17, 6:00 PM
+- Where: Hermanito Broadway, 802 Broadway, Santa Monica (Westside)
+- Price: From $79
+- Category: Food
 - Details: https://luma.com/9yu9t2or
 - About: A family-style dinner with one drink included. Everyone who’s been is a fan.
 
@@ -438,7 +518,7 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Price: $10
 - Category: Culture
 - Details: https://www.lacma.org/event/2001-space-odyssey
-- About: Kubrick on a big screen for Third Weekends, paired with the Home of the Future show. 6 PM.
+- About: Kubrick on a big screen for Third Weekends, paired with the Home of the Future show. 6 PM
 
 ### The Hot Sardines: Holiday Stomp
 - When: Saturday, December 19, 7:30 PM
@@ -454,7 +534,7 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Price: Free with reservation
 - Category: Music
 - Details: https://www.musiccenter.org/tickets-free-events/tmc-arts/l-a-county-holiday-celebration/
-- About: Twelve local choirs, ensembles and dance companies in a free holiday show, with two performances at 11 AM and 3 PM.
+- About: Twelve local choirs, ensembles and dance companies in a free holiday show, with two performances at 11 AM and 3 PM
 
 ### Solstice Sound Bath at LACMA
 - When: Monday, December 21, 6:00 PM
@@ -462,15 +542,23 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Price: $20
 - Category: Culture
 - Details: https://www.lacma.org/event/solstice-sound-bath
-- About: An outdoor sound bath on the longest night. Bring a mat or blanket and dress warm. 6 PM.
+- About: An outdoor sound bath on the longest night. Bring a mat or blanket and dress warm. 6 PM
 
-### Poncho Sanchez New Year's Eve
+### Poncho Sanchez New Year’s Eve
 - When: Thursday, December 31, 8:30 PM
 - Where: Catalina Jazz Club, 6725 W Sunset Blvd (Hollywood)
 - Price: From $78
 - Category: Music
 - Details: https://www.catalinajazzclub.com/
-- About: Latin jazz to close the year. Early show 8:30, late show 11pm.
+- About: Latin jazz to close the year. Early show 8:30, late show 11 PM
+
+### Cocktails with a Curator: Building Los Angeles at the Getty
+- When: Saturday, January 9, 4:00 PM
+- Where: Getty Center, Brentwood, 1200 Getty Center Dr, Los Angeles, CA 90049 (Westside)
+- Price: $10
+- Category: Culture
+- Details: https://www.getty.edu/calendar/cocktails-with-a-curator-building-los-angeles/
+- About: A curator talk and gallery tour of the Paul R. Williams show, with themed cocktails and appetizers. Tickets on sale Dec 7.
 
 ## Always worth knowing (no fixed date)
 
@@ -481,10 +569,12 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - [Cookie Queens](https://www.ticketingcookiequeens.com/): In theaters · Citywide · new
 - [Skylight Books](https://www.skylightbooks.com/): Los Feliz · Eastside
 - [Evergreen at Sabbatikal](https://sabbatikal.com): Sabbatikal, 1224 25th St, Santa Monica · Westside · new
+- [Last weekend: Pablo Picasso: Portraits in Disguise at LACMA](https://www.lacma.org/art/exhibition/pablo-picasso-portraits-disguise): LACMA, Miracle Mile, 5905 Wilshire Blvd, Los Angeles, CA 90036 · Mid-City
+- [Paul R. Williams: Architecture Across the Color Line at the Getty](https://www.getty.edu/exhibitions/paul-r-williams/): Getty Center, Brentwood, 1200 Getty Center Dr, Los Angeles, CA 90049 · Westside
 
 ### Food
 - [Holly Jolly Christmas Bar at 3rd Base](https://3rdbasehollywood.com/): 3rd Base, Hollywood, 1562 N Cahuenga Blvd, Hollywood, CA 90028 · Hollywood
-- [Matilda's](https://matildasbakery.com/): 3200 Airport Ave, Santa Monica · Westside · new
+- [Matilda’s](https://matildasbakery.com/): 3200 Airport Ave, Santa Monica · Westside · new
 - [Ueki at Blue Ribbon Sushi](https://palisadesvillageca.com/dining/ueki-at-blue-ribbon-sushi/): Palisades Village, Pacific Palisades · Westside · new
 - [The Hart and the Hunter](https://www.palisociety.com/hotels/melrose/dining): Palihotel Melrose, 7950 Melrose Ave · Hollywood · new
 - [Marina del Rey Farmers’ Market](https://beaches.lacounty.gov/mdrfarmersmarket/): Marina del Rey · Westside
@@ -504,7 +594,7 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - [Bavel](https://baveldtla.com/): Arts District · Downtown
 - [Phorage](https://www.phoragela.com/): Palms · Westside
 - [Twentieth Street Garden](https://www.twentiethstreetgarden.com/): 2267 W 20th St, West Adams · Mid-City
-- [Teddy's Hot House](https://www.teddyshothouse.com/): 1915 Lincoln Blvd, Venice · Westside
+- [Teddy’s Hot House](https://www.teddyshothouse.com/): 1915 Lincoln Blvd, Venice · Westside
 - [Bodega + Palms](https://bodegaandpalms.com/): 1915 Penmar Ave, Venice · Westside · new
 - [Bar Fortuna](https://lamag.com/food/bar-fortuna-california-italian-wine-bar-opens-main-street-santa-monica/): 2917 Main St, Santa Monica · Westside · new
 - [Spacca Tutto](https://www.spaccatutto.com/): Palisades Village, Pacific Palisades, 15255 Palisades Village Ln, Pacific Palisades, CA 90272 · Westside
@@ -512,7 +602,7 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - [KYU](https://kyurestaurants.com/la-opening): Century Plaza Promenade, Century City, 10200 Constellation Blvd, Suite 225, Los Angeles, CA 90067 · Westside
 - [Little Luck](https://www.littleluckla.com/): Sunset Strip, West Hollywood, 9229 W Sunset Blvd, West Hollywood, CA 90069 · Hollywood
 - [Gilbert Perez Bar](https://www.gilbertperezbar.com/): Ventura Blvd, Sherman Oaks, 14633 Ventura Blvd, Sherman Oaks, CA 91403 · Citywide
-- [Birdie G's](https://www.fairmont.com/en/hotels/los-angeles/fairmont-century-plaza/dining/birdie-gs-la.restaurant.html): Fairmont Century Plaza, Century City, 2025 Avenue of the Stars, Los Angeles, CA 90067 · Westside
+- [Birdie G’s](https://www.fairmont.com/en/hotels/los-angeles/fairmont-century-plaza/dining/birdie-gs-la.restaurant.html): Fairmont Century Plaza, Century City, 2025 Avenue of the Stars, Los Angeles, CA 90067 · Westside
 - [The Win~Dow, West Adams](https://www.thewin-dow.la/location/west-adams/): 3701 W Jefferson Blvd, West Adams, 3701 W Jefferson Blvd, Los Angeles, CA 90016 · Mid-City · new
 
 ### More
@@ -521,7 +611,7 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 ### Music
 - [Mic Drop karaoke lounge](https://micdropkaraoke.com/): 8811 Santa Monica Blvd, West Hollywood · Hollywood · new
 - [Sunday Jazz at The World Stage](https://www.leimertparkjazzfestival.org/sunday-jazz): Leimert Park · Mid-City
-- [Alana's Open Mic](https://www.handstamp.com/e/alanas-open-mic-mar-vista-6b8yr5oj): Mar Vista · Westside
+- [Alana’s Open Mic](https://www.handstamp.com/e/alanas-open-mic-mar-vista-6b8yr5oj): Mar Vista · Westside
 - [Live jazz at Sam First](https://samfirstbar.com/): 6171 W Century Blvd, Westchester · Westside
 - [The World Stage: Thursday Jam](https://theworldstage.org): The World Stage, Leimert Park · Mid-City
 
