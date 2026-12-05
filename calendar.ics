@@ -68,8 +68,8 @@ DTEND:20261116T053000Z
 SUMMARY:Sparkle DTLA at The Bloc
 LOCATION:The Bloc\, Downtown\, 700 Flower St\, Los Angeles\, CA 90017
 DESCRIPTION:Runs Nov 15 - Dec 31. Free light show synced to music at the t
- op of every hour from 5 to 9 PM Runs through December 31. Price: Free.\nh
- ttps://www.theblocla.com/event/44603-sparkle-dtla-nightly-light-show
+ op of every hour from 5 to 9 PM. Runs through December 31. Price: Free.\n
+ https://www.theblocla.com/event/44603-sparkle-dtla-nightly-light-show
 URL:https://www.theblocla.com/event/44603-sparkle-dtla-nightly-light-show
 END:VEVENT
 BEGIN:VEVENT
@@ -81,8 +81,8 @@ SUMMARY:Swiss Winter Village
 LOCATION:Event Deck\, Santa Monica Pier\, 200 Santa Monica Pier\, Santa Mo
  nica\, CA 90401
 DESCRIPTION:Runs Nov 18 - Jan 3. A Swiss-style holiday market with 60+ cha
- lets and an oceanfront ice rink. Opening night is Nov 18 at 5 PM Price: F
- rom $18.90.\nhttps://swisswintervillage.com/santa-monica/
+ lets and an oceanfront ice rink. Opening night is Nov 18 at 5 PM. Price: 
+ From $18.90.\nhttps://swisswintervillage.com/santa-monica/
 URL:https://swisswintervillage.com/santa-monica/
 END:VEVENT
 BEGIN:VEVENT
@@ -168,7 +168,7 @@ DESCRIPTION:Runs Nov 27 - Jan 3. Skate under the lights\, browse the holid
 URL:https://link.bucketlisters.com/Tw8k
 END:VEVENT
 BEGIN:VEVENT
-UID:df7dd638aa07f6e23145@haps.club
+UID:795740cf4a4c6ee3064f@haps.club
 DTSTAMP:20261130T000000Z
 DTSTART:20261128T183000Z
 DTEND:20261128T223500Z
@@ -196,7 +196,7 @@ DESCRIPTION:Runs Nov 28 - Dec 19. Outdoor holiday movies on select nights\
 URL:https://www.streetfoodcinema.com
 END:VEVENT
 BEGIN:VEVENT
-UID:6064e7a2c185b0295289@haps.club
+UID:bb8ffd68f80eac9c8e0d@haps.club
 DTSTAMP:20261130T000000Z
 DTSTART:20261204T190000Z
 DTEND:20261205T010000Z
@@ -231,8 +231,8 @@ LOCATION:Walt Disney Concert Hall\, Downtown\, 111 S Grand Ave\, Los Angel
  es\, CA 90012
 DESCRIPTION:Runs Dec 4 - Dec 6. Dudamel conducts the Eroica\; Rudolf Buchb
  inder plays a different piano concerto each day. Fri and Sat 8 PM\, Sun 2
-  PM Price: Tickets.\nhttps://www.laphil.com/events/instances/f9b5t07p/202
- 6-12-04/simply-beethoven-eroica-and-piano-concerto-no-1-with-dudamel
+  PM. Price: Tickets.\nhttps://www.laphil.com/events/instances/f9b5t07p/20
+ 26-12-04/simply-beethoven-eroica-and-piano-concerto-no-1-with-dudamel
 URL:https://www.laphil.com/events/instances/f9b5t07p/2026-12-04/simply-bee
  thoven-eroica-and-piano-concerto-no-1-with-dudamel
 END:VEVENT
@@ -246,19 +246,6 @@ LOCATION:Catalina Jazz Club\, 6725 W Sunset Blvd
 DESCRIPTION:Runs Dec 4 - Dec 5. Two nights of Armenian music in a jazz roo
  m. Doors 7\, show 8:30. Price: Tickets.\nhttps://catalinajazzclub.com/
 URL:https://catalinajazzclub.com/
-END:VEVENT
-BEGIN:VEVENT
-UID:97cb7ef77677213dcd49@haps.club
-DTSTAMP:20261130T000000Z
-DTSTART:20261205T043000Z
-DTEND:20261205T073000Z
-SUMMARY:Azar Lawrence at The World Stage
-LOCATION:The World Stage\, Leimert Park\, 4321 Degnan Blvd\, Los Angeles\,
-  CA 90008
-DESCRIPTION:The saxophonist and his band\, The Azar Lawrence Experience. D
- oors 8\, show 8:30. $20 at the door\, cash only. Price: $20.\nhttps://www
- .theworldstage.org/events.html
-URL:https://www.theworldstage.org/events.html
 END:VEVENT
 BEGIN:VEVENT
 UID:c0c7ed84d9ce95ea69c1@haps.club
@@ -296,8 +283,8 @@ SUMMARY:Focaccia Pop-Up at Twentieth Street Garden
 LOCATION:Twentieth Street Garden\, West Adams\, 2267 W 20th St\, Los Angel
  es\, CA 90018
 DESCRIPTION:Rosemary and flaky salt or apple fritter focaccia. Order onlin
- e by noon Dec 4\, then pick up 12 to 4 PM Price: From $20.\nhttps://www.t
- wentiethstreetgarden.com/upcomingevents/p/december-5-focaccia-pop-up
+ e by noon Dec 4\, then pick up 12 to 4 PM. Price: From $20.\nhttps://www.
+ twentiethstreetgarden.com/upcomingevents/p/december-5-focaccia-pop-up
 URL:https://www.twentiethstreetgarden.com/upcomingevents/p/december-5-foca
  ccia-pop-up
 END:VEVENT
@@ -352,12 +339,12 @@ SUMMARY:Venice Holiday Sign Lighting
 LOCATION:Venice Sign\, Venice\, Windward Ave & Pacific Ave\, Venice\, CA 9
  0291
 DESCRIPTION:The Venice Chamber’s 15th annual changing of the Venice Sign
-  for the holidays. Saturday\, 6 to 9 PM Price: Details.\nhttps://venicech
- amber.net/
+  for the holidays. Saturday\, 6 to 9 PM. Price: Details.\nhttps://venicec
+ hamber.net/
 URL:https://venicechamber.net/
 END:VEVENT
 BEGIN:VEVENT
-UID:b475799cd3107270a14a@haps.club
+UID:d1b34421b6c6206ea6ab@haps.club
 DTSTAMP:20261130T000000Z
 DTSTART:20261206T030000Z
 DTEND:20261206T040000Z
@@ -391,8 +378,8 @@ SUMMARY:Abbot Kinney Holiday Stroll
 LOCATION:Abbot Kinney Blvd\, Venice\, Abbot Kinney Blvd\, Venice\, CA 9029
  1
 DESCRIPTION:Santa\, carolers\, in-store events and sales along the bouleva
- rd\, plus kids’ crafts in The Brig lot. Sunday\, 11 AM to 7 PM Price: D
- etails.\nhttps://www.abbotkinneyblvd.com/blog/2026-holiday-stroll
+ rd\, plus kids’ crafts in The Brig lot. Sunday\, 11 AM to 7 PM. Price: 
+ Details.\nhttps://www.abbotkinneyblvd.com/blog/2026-holiday-stroll
 URL:https://www.abbotkinneyblvd.com/blog/2026-holiday-stroll
 END:VEVENT
 BEGIN:VEVENT
@@ -424,17 +411,17 @@ URL:https://wendemuseum.org/event/call-it-evil-susan-neiman-and-paul-holde
  ngraber-in-conversation/
 END:VEVENT
 BEGIN:VEVENT
-UID:a2399eeb105fc93c36cb@haps.club
+UID:d8fa92d679d857d446e8@haps.club
 DTSTAMP:20261130T000000Z
 DTSTART:20261206T220000Z
 DTEND:20261206T233000Z
 SUMMARY:Huguette Caland: A Life in a Few Lines at the Hammer
 LOCATION:Hammer Museum\, Westwood\, 10899 Wilshire Blvd\, Los Angeles\, CA
   90024
-DESCRIPTION:Curator Hannah Feldman on the line in Huguette Caland's work\,
-  then walk the retrospective. 2 PM\, free\, seats at the box office. Pric
- e: Free.\nhttps://hammer.ucla.edu/programs-events/2026/huguette-caland-li
- fe-few-lines-and-other-twists-and-turns
+DESCRIPTION:Curator Hannah Feldman on the line in Huguette Caland’s work
+ \, then walk the retrospective. 2 PM\, free\, seats at the box office. Pr
+ ice: Free.\nhttps://hammer.ucla.edu/programs-events/2026/huguette-caland-
+ life-few-lines-and-other-twists-and-turns
 URL:https://hammer.ucla.edu/programs-events/2026/huguette-caland-life-few-
  lines-and-other-twists-and-turns
 END:VEVENT
@@ -452,7 +439,7 @@ DESCRIPTION:A Sunday talk on the painter of candlelit scenes. Free\, but b
 URL:https://www.getty.edu/calendar/derby-painter-draftsman/
 END:VEVENT
 BEGIN:VEVENT
-UID:a00b72f877449fe6ec9d@haps.club
+UID:cf32db4c62e3c2c94e9c@haps.club
 DTSTAMP:20261130T000000Z
 DTSTART:20261207T000000Z
 DTEND:20261207T010000Z
@@ -476,27 +463,27 @@ LOCATION:Marciano Art Foundation\, Mid-Wilshire\, 4357 Wilshire Blvd\, Los
   Angeles\, CA 90010
 DESCRIPTION:Runs Dec 7 - Dec 14. Monday Evening Concerts: ECHOI plays Sime
  on ten Holt’s Canto Ostinato with Tacita Dean’s film FILM. Mondays De
- c 7 and 14\, 7 PM Price: Tickets.\nhttps://www.mondayeveningconcerts.org/
- canto-ostinato
+ c 7 and 14\, 7 PM. Price: Tickets.\nhttps://www.mondayeveningconcerts.org
+ /canto-ostinato
 URL:https://www.mondayeveningconcerts.org/canto-ostinato
 END:VEVENT
 BEGIN:VEVENT
-UID:d0082e78bd9d2eb4fe29@haps.club
+UID:a253e8549816edf9c48e@haps.club
 DTSTAMP:20261130T000000Z
 DTSTART:20261208T030000Z
 DTEND:20261208T050000Z
 SUMMARY:Canadian Brass Holiday Extravaganza at Zipper Hall
 LOCATION:Zipper Hall\, Colburn School\, Downtown\, 200 S Grand Ave\, Los A
  ngeles\, CA 90012
-DESCRIPTION:The Grammy-winning brass quintet's holiday show\, joined this 
- year by Colburn Conservatory students. Monday at 7. Price: From $60.\nhtt
- ps://colburnschool.edu/calendar/events/canadian-brass-holiday-extravaganz
- a-2/
+DESCRIPTION:The Grammy-winning brass quintet’s holiday show\, joined thi
+ s year by Colburn Conservatory students. Monday at 7. Price: From $60.\nh
+ ttps://colburnschool.edu/calendar/events/canadian-brass-holiday-extravaga
+ nza-2/
 URL:https://colburnschool.edu/calendar/events/canadian-brass-holiday-extra
  vaganza-2/
 END:VEVENT
 BEGIN:VEVENT
-UID:3445245c123217e98de8@haps.club
+UID:0dee12e295b6c4141f33@haps.club
 DTSTAMP:20261130T000000Z
 DTSTART:20261208T030000Z
 DTEND:20261208T050000Z
@@ -504,8 +491,8 @@ SUMMARY:Kate Flannery at Book Soup
 LOCATION:Book Soup\, West Hollywood\, 8818 Sunset Blvd\, West Hollywood\, 
  CA 90069
 DESCRIPTION:Meredith from The Office signs her comedy memoir about getting
-  her big break at forty. Ticketed\, 7 PM. Price: Tickets.\nhttps://bookso
- up.com/event/2026-12-07/kate-flannery
+  her big break at forty. Ticketed\, 7 PM Price: Tickets.\nhttps://booksou
+ p.com/event/2026-12-07/kate-flannery
 URL:https://booksoup.com/event/2026-12-07/kate-flannery
 END:VEVENT
 BEGIN:VEVENT
@@ -517,12 +504,12 @@ SUMMARY:Once Upon a Time in Harlem at the Hammer
 LOCATION:Hammer Museum\, Westwood\, 10899 Wilshire Blvd\, Los Angeles\, CA
   90024
 DESCRIPTION:William Greaves’s footage of a 1972 gathering of Harlem Rena
- issance figures. Director David Greaves talks after. 7:30 PM Price: $20.\
- nhttps://hammer.ucla.edu/programs-events/2026/once-upon-time-harlem
+ issance figures. Director David Greaves talks after. 7:30 PM. Price: $20.
+ \nhttps://hammer.ucla.edu/programs-events/2026/once-upon-time-harlem
 URL:https://hammer.ucla.edu/programs-events/2026/once-upon-time-harlem
 END:VEVENT
 BEGIN:VEVENT
-UID:8737c6cc84a2a1ec16f4@haps.club
+UID:3a9d851b0e8ab02f625d@haps.club
 DTSTAMP:20261130T000000Z
 DTSTART:20261209T020000Z
 DTEND:20261209T040000Z
@@ -543,8 +530,8 @@ SUMMARY:Kamasi Washington at Walt Disney Concert Hall
 LOCATION:Walt Disney Concert Hall\, Downtown\, 111 S Grand Ave\, Los Angel
  es\, CA 90012
 DESCRIPTION:The saxophonist premieres new arrangements of Coltrane\, Miles
-  Davis and Sonny Rollins. 8 PM Price: From $101.\nhttps://www.laphil.com/
- events/performances/4404/2026-12-08/kamasi-washington
+  Davis and Sonny Rollins. 8 PM. Price: From $101.\nhttps://www.laphil.com
+ /events/performances/4404/2026-12-08/kamasi-washington
 URL:https://www.laphil.com/events/performances/4404/2026-12-08/kamasi-wash
  ington
 END:VEVENT
@@ -559,18 +546,6 @@ LOCATION:Largo at the Coronet\, La Cienega\, 366 N La Cienega Blvd\, Los A
 DESCRIPTION:Judd Apatow and Fred Armisen host a comedy night benefiting Fo
  od on Foot. Doors 7\, show 8. Price: $100.\nhttps://www.largo-la.com/
 URL:https://www.largo-la.com/
-END:VEVENT
-BEGIN:VEVENT
-UID:0db5882db244d0b59ea8@haps.club
-DTSTAMP:20261130T000000Z
-DTSTART:20261209T040000Z
-DTEND:20261209T063000Z
-SUMMARY:Judd Apatow and Fred Armisen at Largo
-LOCATION:Largo at the Coronet\, Beverly Grove\, 366 N La Cienega Blvd\, Lo
- s Angeles\, CA 90048
-DESCRIPTION:A one-night benefit for Food on Foot. Doors 7\, show 8. Price:
-  $100.\nhttps://largo-la.com/
-URL:https://largo-la.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:7bd92e164a138d02f73f@haps.club
@@ -621,9 +596,9 @@ LOCATION:Sam First\, Westchester\, 6171 W Century Blvd #180\, Los Angeles\
  , CA 90045
 DESCRIPTION:Runs Dec 11 - Dec 12. Pianist Eric Scott Reed’s quartet with
   tenor saxophonist Ralph Moore plays Chick Corea. Friday and Saturday\, f
- rom 7:30 PM Price: From $39.20.\nhttps://www.samfirstbar.com/events/chick
- s-tunes-the-music-of-chick-corea-with-eric-scott-reed-ralph-moore-luca-al
- emanno-marcello-carelli
+ rom 7:30 PM. Price: From $39.20.\nhttps://www.samfirstbar.com/events/chic
+ ks-tunes-the-music-of-chick-corea-with-eric-scott-reed-ralph-moore-luca-a
+ lemanno-marcello-carelli
 URL:https://www.samfirstbar.com/events/chicks-tunes-the-music-of-chick-cor
  ea-with-eric-scott-reed-ralph-moore-luca-alemanno-marcello-carelli
 END:VEVENT
@@ -679,7 +654,7 @@ DESCRIPTION:Runs Dec 12 - Jan 3. Walk through the Stars Hollow sets dresse
 URL:https://www.wbstudiotour.com/tour/gilmore-girls-holidays/
 END:VEVENT
 BEGIN:VEVENT
-UID:ca1c243041cd4f727d5e@haps.club
+UID:2821619e23bcd5ecdec0@haps.club
 DTSTAMP:20261130T000000Z
 DTSTART:20261212T223000Z
 DTEND:20261213T010000Z
@@ -717,14 +692,14 @@ SUMMARY:Ana Prvački: Applied Honey Proverbs at the Marciano
 LOCATION:Marciano Art Foundation\, Mid-Wilshire\, 4357 Wilshire Blvd\, Los
   Angeles\, CA 90010
 DESCRIPTION:A lecture-performance in the garden: bee and honey proverbs fr
- om oral traditions around the world. 3 PM Price: With admission.\nhttps:/
- /marcianoartfoundation.org/event/ana-prvacki-applied-honey-proverbs-in-ma
- fs/
+ om oral traditions around the world. 3 PM. Price: With admission.\nhttps:
+ //marcianoartfoundation.org/event/ana-prvacki-applied-honey-proverbs-in-m
+ afs/
 URL:https://marcianoartfoundation.org/event/ana-prvacki-applied-honey-prov
  erbs-in-mafs/
 END:VEVENT
 BEGIN:VEVENT
-UID:9db88467ba7c66a51b97@haps.club
+UID:2c4cfd218cc8b6461627@haps.club
 DTSTAMP:20261130T000000Z
 DTSTART:20261213T014500Z
 DTEND:20261213T040000Z
@@ -736,19 +711,6 @@ DESCRIPTION:The 64th parade of lit-up boats\, themed Hollywood Under the S
 URL:https://mdrboatparade.org/parade-schedule
 END:VEVENT
 BEGIN:VEVENT
-UID:f0cab7e11d9fddd57c4a@haps.club
-DTSTAMP:20261130T000000Z
-DTSTART:20261213T014500Z
-DTEND:20261213T040000Z
-SUMMARY:Marina del Rey Holiday Boat Parade
-LOCATION:Burton Chace Park\, Marina del Rey\, 13650 Mindanao Way\, Marina 
- del Rey\, CA 90292
-DESCRIPTION:The 64th parade of lit-up boats\, themed Hollywood Under the S
- tars. Light show 5:45\, parade 6 to 8. Price: Details.\nhttps://mdrboatpa
- rade.org/parade-schedule
-URL:https://mdrboatparade.org/parade-schedule
-END:VEVENT
-BEGIN:VEVENT
 UID:a11af2d3cad0685abb16@haps.club
 DTSTAMP:20261130T000000Z
 DTSTART:20261213T030000Z
@@ -756,12 +718,12 @@ DTEND:20261213T075900Z
 SUMMARY:Sumi X: American Dream Album Release Party
 LOCATION:Santa Monica (address with ticket)
 DESCRIPTION:An album release show and mixer with complimentary drinks and 
- professional photographers. Doors 7 PM Price: From $25.\nhttps://tour.xos
- umix.com/
+ professional photographers. Doors 7 PM. Price: From $25.\nhttps://tour.xo
+ sumix.com/
 URL:https://tour.xosumix.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:47b601c6ce3f47ed870d@haps.club
+UID:3309da7072fee29c04d1@haps.club
 DTSTAMP:20261130T000000Z
 DTSTART:20261213T040000Z
 DTEND:20261213T051000Z
@@ -790,7 +752,7 @@ URL:https://thesoraya.org/whats-on/en/spanish-harlem-orchestra-salsa-navid
  ad
 END:VEVENT
 BEGIN:VEVENT
-UID:4bea6d303b3726597ec9@haps.club
+UID:8553d1d7ff08ef844fce@haps.club
 DTSTAMP:20261130T000000Z
 DTSTART:20261213T230000Z
 DTEND:20261214T010000Z
@@ -816,18 +778,7 @@ URL:https://www.laopera.org/community-learning/performances-events-for-all
  -ages/celebracion-de-las-artes/
 END:VEVENT
 BEGIN:VEVENT
-UID:1e59e2a3378f9075b618@haps.club
-DTSTAMP:20261130T000000Z
-DTSTART:20261218T020000Z
-DTEND:20261218T050000Z
-SUMMARY:Haps Club Dinner at Hermanito Broadway
-LOCATION:Hermanito Broadway\, 802 Broadway\, Santa Monica
-DESCRIPTION:A family-style dinner with one drink included. Everyone who’
- s been is a fan. Price: From $79.\nhttps://luma.com/9yu9t2or
-URL:https://luma.com/9yu9t2or
-END:VEVENT
-BEGIN:VEVENT
-UID:36f280756e758da1995b@haps.club
+UID:16b61819d60942ddf57c@haps.club
 DTSTAMP:20261130T000000Z
 DTSTART:20261218T020000Z
 DTEND:20261218T050000Z
@@ -857,8 +808,8 @@ SUMMARY:2001: A Space Odyssey at LACMA
 LOCATION:LACMA\, Miracle Mile\, 5905 Wilshire Blvd\, Los Angeles\, CA 9003
  6
 DESCRIPTION:Kubrick on a big screen for Third Weekends\, paired with the H
- ome of the Future show. 6 PM Price: $10.\nhttps://www.lacma.org/event/200
- 1-space-odyssey
+ ome of the Future show. 6 PM. Price: $10.\nhttps://www.lacma.org/event/20
+ 01-space-odyssey
 URL:https://www.lacma.org/event/2001-space-odyssey
 END:VEVENT
 BEGIN:VEVENT
@@ -875,7 +826,7 @@ URL:https://www.broadstage.org/tickets-shows/calendar/the-hot-sardines-hol
  iday-stomp/
 END:VEVENT
 BEGIN:VEVENT
-UID:3730631486df3a79b530@haps.club
+UID:d6b3cec9f468618a6486@haps.club
 DTSTAMP:20261130T000000Z
 DTSTART:20261220T190000Z
 DTEND:20261221T003000Z
@@ -884,9 +835,9 @@ SUMMARY:67th Annual LA County Holiday Celebration at Dorothy Chandler Pavi
 LOCATION:Dorothy Chandler Pavilion\, The Music Center\, Downtown\, 135 N G
  rand Ave\, Los Angeles\, CA 90012
 DESCRIPTION:Twelve local choirs\, ensembles and dance companies in a free 
- holiday show\, with two performances at 11 AM and 3 PM Price: Free with r
- eservation.\nhttps://www.musiccenter.org/tickets-free-events/tmc-arts/l-a
- -county-holiday-celebration/
+ holiday show\, with two performances at 11 AM and 3 PM. Price: Free with 
+ reservation.\nhttps://www.musiccenter.org/tickets-free-events/tmc-arts/l-
+ a-county-holiday-celebration/
 URL:https://www.musiccenter.org/tickets-free-events/tmc-arts/l-a-county-ho
  liday-celebration/
 END:VEVENT
@@ -899,8 +850,8 @@ SUMMARY:Solstice Sound Bath at LACMA
 LOCATION:East West Bank Commons\, LACMA\, 5905 Wilshire Blvd\, Los Angeles
  \, CA 90036
 DESCRIPTION:An outdoor sound bath on the longest night. Bring a mat or bla
- nket and dress warm. 6 PM Price: $20.\nhttps://www.lacma.org/event/solsti
- ce-sound-bath
+ nket and dress warm. 6 PM. Price: $20.\nhttps://www.lacma.org/event/solst
+ ice-sound-bath
 URL:https://www.lacma.org/event/solstice-sound-bath
 END:VEVENT
 BEGIN:VEVENT
@@ -911,11 +862,11 @@ DTEND:20270101T075900Z
 SUMMARY:Poncho Sanchez New Year’s Eve
 LOCATION:Catalina Jazz Club\, 6725 W Sunset Blvd
 DESCRIPTION:Latin jazz to close the year. Early show 8:30\, late show 11 P
- M Price: From $78.\nhttps://www.catalinajazzclub.com/
+ M. Price: From $78.\nhttps://www.catalinajazzclub.com/
 URL:https://www.catalinajazzclub.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:58d70c0515183b10edcc@haps.club
+UID:fd8f7ac6547d81f135f4@haps.club
 DTSTAMP:20261130T000000Z
 DTSTART:20270110T000000Z
 DTEND:20270110T030000Z

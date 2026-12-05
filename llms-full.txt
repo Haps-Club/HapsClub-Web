@@ -46,7 +46,7 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Price: Free
 - Category: Outdoors
 - Details: https://www.theblocla.com/event/44603-sparkle-dtla-nightly-light-show
-- About: Free light show synced to music at the top of every hour from 5 to 9 PM Runs through December 31.
+- About: Free light show synced to music at the top of every hour from 5 to 9 PM. Runs through December 31.
 
 ### Swiss Winter Village
 - When: Wednesday, November 18 to Jan 3, 5:00 PM
@@ -54,7 +54,7 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Price: From $18.90
 - Category: Outdoors
 - Details: https://swisswintervillage.com/santa-monica/
-- About: A Swiss-style holiday market with 60+ chalets and an oceanfront ice rink. Opening night is Nov 18 at 5 PM
+- About: A Swiss-style holiday market with 60+ chalets and an oceanfront ice rink. Opening night is Nov 18 at 5 PM.
 
 ### Harbor Glow at West Harbor
 - When: Friday, November 20 to Jan 3, 5:00 PM
@@ -142,7 +142,7 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Price: Tickets
 - Category: Music
 - Details: https://www.laphil.com/events/instances/f9b5t07p/2026-12-04/simply-beethoven-eroica-and-piano-concerto-no-1-with-dudamel
-- About: Dudamel conducts the Eroica; Rudolf Buchbinder plays a different piano concerto each day. Fri and Sat 8 PM, Sun 2 PM
+- About: Dudamel conducts the Eroica; Rudolf Buchbinder plays a different piano concerto each day. Fri and Sat 8 PM, Sun 2 PM.
 
 ### Artur Zakiyan: The Sound of Armenia at Catalina Jazz Club
 - When: Friday, December 4 to Dec 5, 8:30 PM
@@ -151,14 +151,6 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Category: Music
 - Details: https://catalinajazzclub.com/
 - About: Two nights of Armenian music in a jazz room. Doors 7, show 8:30.
-
-### Azar Lawrence at The World Stage
-- When: Friday, December 4, 8:30 PM
-- Where: The World Stage, Leimert Park, 4321 Degnan Blvd, Los Angeles, CA 90008 (Mid-City)
-- Price: $20
-- Category: Music
-- Details: https://www.theworldstage.org/events.html
-- About: The saxophonist and his band, The Azar Lawrence Experience. Doors 8, show 8:30. $20 at the door, cash only.
 
 ### Palisades Village Tree Lighting and Holiday Stroll
 - When: Saturday, December 5, 11:00 AM
@@ -182,7 +174,7 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Price: From $20
 - Category: Food
 - Details: https://www.twentiethstreetgarden.com/upcomingevents/p/december-5-focaccia-pop-up
-- About: Rosemary and flaky salt or apple fritter focaccia. Order online by noon Dec 4, then pick up 12 to 4 PM
+- About: Rosemary and flaky salt or apple fritter focaccia. Order online by noon Dec 4, then pick up 12 to 4 PM.
 
 ### Winterfest Arts & Crafts Festival and Tree Lighting at Christmas Tree Lane
 - When: Saturday, December 5, 3:00 PM
@@ -214,7 +206,7 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Price: Details
 - Category: Outdoors
 - Details: https://venicechamber.net/
-- About: The Venice Chamber’s 15th annual changing of the Venice Sign for the holidays. Saturday, 6 to 9 PM
+- About: The Venice Chamber’s 15th annual changing of the Venice Sign for the holidays. Saturday, 6 to 9 PM.
 
 ### Holiday Tree Lighting and Snow at Re/creation Cafe
 - When: Saturday, December 5, 7:00 PM
@@ -238,7 +230,7 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Price: Details
 - Category: Outdoors
 - Details: https://www.abbotkinneyblvd.com/blog/2026-holiday-stroll
-- About: Santa, carolers, in-store events and sales along the boulevard, plus kids’ crafts in The Brig lot. Sunday, 11 AM to 7 PM
+- About: Santa, carolers, in-store events and sales along the boulevard, plus kids’ crafts in The Brig lot. Sunday, 11 AM to 7 PM.
 
 ### Hanukkah Festival at the Skirball
 - When: Sunday, December 6, 12:00 PM
@@ -262,7 +254,7 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Price: Free
 - Category: Culture
 - Details: https://hammer.ucla.edu/programs-events/2026/huguette-caland-life-few-lines-and-other-twists-and-turns
-- About: Curator Hannah Feldman on the line in Huguette Caland's work, then walk the retrospective. 2 PM, free, seats at the box office.
+- About: Curator Hannah Feldman on the line in Huguette Caland’s work, then walk the retrospective. 2 PM, free, seats at the box office.
 
 ### Joseph Wright of Derby: Painter and Draftsman at the Getty
 - When: Sunday, December 6, 4:00 PM
@@ -286,7 +278,7 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Price: Tickets
 - Category: Music
 - Details: https://www.mondayeveningconcerts.org/canto-ostinato
-- About: Monday Evening Concerts: ECHOI plays Simeon ten Holt’s Canto Ostinato with Tacita Dean’s film FILM. Mondays Dec 7 and 14, 7 PM
+- About: Monday Evening Concerts: ECHOI plays Simeon ten Holt’s Canto Ostinato with Tacita Dean’s film FILM. Mondays Dec 7 and 14, 7 PM.
 
 ### Canadian Brass Holiday Extravaganza at Zipper Hall
 - When: Monday, December 7, 7:00 PM
@@ -294,7 +286,7 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Price: From $60
 - Category: Music
 - Details: https://colburnschool.edu/calendar/events/canadian-brass-holiday-extravaganza-2/
-- About: The Grammy-winning brass quintet's holiday show, joined this year by Colburn Conservatory students. Monday at 7.
+- About: The Grammy-winning brass quintet’s holiday show, joined this year by Colburn Conservatory students. Monday at 7.
 
 ### Kate Flannery at Book Soup
 - When: Monday, December 7, 7:00 PM
@@ -302,7 +294,7 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Price: Tickets
 - Category: Culture
 - Details: https://booksoup.com/event/2026-12-07/kate-flannery
-- About: Meredith from The Office signs her comedy memoir about getting her big break at forty. Ticketed, 7 PM.
+- About: Meredith from The Office signs her comedy memoir about getting her big break at forty. Ticketed, 7 PM
 
 ### Once Upon a Time in Harlem at the Hammer
 - When: Monday, December 7, 7:30 PM
@@ -310,7 +302,7 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Price: $20
 - Category: Culture
 - Details: https://hammer.ucla.edu/programs-events/2026/once-upon-time-harlem
-- About: William Greaves’s footage of a 1972 gathering of Harlem Renaissance figures. Director David Greaves talks after. 7:30 PM
+- About: William Greaves’s footage of a 1972 gathering of Harlem Renaissance figures. Director David Greaves talks after. 7:30 PM.
 
 ### KCRW Trivia Night at Re/creation Cafe
 - When: Tuesday, December 8, 6:00 PM
@@ -326,7 +318,7 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Price: From $101
 - Category: Music
 - Details: https://www.laphil.com/events/performances/4404/2026-12-08/kamasi-washington
-- About: The saxophonist premieres new arrangements of Coltrane, Miles Davis and Sonny Rollins. 8 PM
+- About: The saxophonist premieres new arrangements of Coltrane, Miles Davis and Sonny Rollins. 8 PM.
 
 ### Judd Apatow and Fred Armisen at Largo
 - When: Tuesday, December 8, 8:00 PM
@@ -335,14 +327,6 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Category: Culture
 - Details: https://www.largo-la.com/
 - About: Judd Apatow and Fred Armisen host a comedy night benefiting Food on Foot. Doors 7, show 8.
-
-### Judd Apatow and Fred Armisen at Largo
-- When: Tuesday, December 8, 8:00 PM
-- Where: Largo at the Coronet, Beverly Grove, 366 N La Cienega Blvd, Los Angeles, CA 90048 (Mid-City)
-- Price: $100
-- Category: Culture
-- Details: https://largo-la.com/
-- About: A one-night benefit for Food on Foot. Doors 7, show 8.
 
 ### Hopscotch opens at West Harbor
 - When: Friday, December 11 to Jan 3, 11:00 AM
@@ -374,7 +358,7 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Price: From $39.20
 - Category: Music
 - Details: https://www.samfirstbar.com/events/chicks-tunes-the-music-of-chick-corea-with-eric-scott-reed-ralph-moore-luca-alemanno-marcello-carelli
-- About: Pianist Eric Scott Reed’s quartet with tenor saxophonist Ralph Moore plays Chick Corea. Friday and Saturday, from 7:30 PM
+- About: Pianist Eric Scott Reed’s quartet with tenor saxophonist Ralph Moore plays Chick Corea. Friday and Saturday, from 7:30 PM.
 
 ### Mindy Seu: A Recital of Citations at REDCAT
 - When: Friday, December 11 to Dec 12, 8:00 PM
@@ -430,7 +414,7 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Price: With admission
 - Category: Culture
 - Details: https://marcianoartfoundation.org/event/ana-prvacki-applied-honey-proverbs-in-mafs/
-- About: A lecture-performance in the garden: bee and honey proverbs from oral traditions around the world. 3 PM
+- About: A lecture-performance in the garden: bee and honey proverbs from oral traditions around the world. 3 PM.
 
 ### Marina del Rey Holiday Boat Parade
 - When: Saturday, December 12, 5:45 PM
@@ -440,21 +424,13 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Details: https://mdrboatparade.org/parade-schedule
 - About: The 64th parade of lit-up boats, themed Hollywood Under the Stars. Get to Burton Chace Park early.
 
-### Marina del Rey Holiday Boat Parade
-- When: Saturday, December 12, 5:45 PM
-- Where: Burton Chace Park, Marina del Rey, 13650 Mindanao Way, Marina del Rey, CA 90292 (Westside)
-- Price: Details
-- Category: Outdoors
-- Details: https://mdrboatparade.org/parade-schedule
-- About: The 64th parade of lit-up boats, themed Hollywood Under the Stars. Light show 5:45, parade 6 to 8.
-
 ### Sumi X: American Dream Album Release Party
 - When: Saturday, December 12, 7:00 PM
 - Where: Santa Monica (address with ticket) (Westside)
 - Price: From $25
 - Category: Music
 - Details: https://tour.xosumix.com/
-- About: An album release show and mixer with complimentary drinks and professional photographers. Doors 7 PM
+- About: An album release show and mixer with complimentary drinks and professional photographers. Doors 7 PM.
 
 ### A Christmas Carol Goes Wrong at Ahmanson Theatre
 - When: Saturday, December 12 to Jan 10, 8:00 PM
@@ -496,14 +472,6 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Details: https://luma.com/9yu9t2or
 - About: A family-style dinner with one drink included. Everyone who’s been is a fan.
 
-### Haps Club Dinner at Hermanito Broadway
-- When: Thursday, December 17, 6:00 PM
-- Where: Hermanito Broadway, 802 Broadway, Santa Monica (Westside)
-- Price: From $79
-- Category: Food
-- Details: https://luma.com/9yu9t2or
-- About: A family-style dinner with one drink included. Everyone who’s been is a fan.
-
 ### Veronica Swift at Catalina Jazz Club
 - When: Friday, December 18 to Dec 19, 8:30 PM
 - Where: Catalina Jazz Club, 6725 W Sunset Blvd (Hollywood)
@@ -518,7 +486,7 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Price: $10
 - Category: Culture
 - Details: https://www.lacma.org/event/2001-space-odyssey
-- About: Kubrick on a big screen for Third Weekends, paired with the Home of the Future show. 6 PM
+- About: Kubrick on a big screen for Third Weekends, paired with the Home of the Future show. 6 PM.
 
 ### The Hot Sardines: Holiday Stomp
 - When: Saturday, December 19, 7:30 PM
@@ -534,7 +502,7 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Price: Free with reservation
 - Category: Music
 - Details: https://www.musiccenter.org/tickets-free-events/tmc-arts/l-a-county-holiday-celebration/
-- About: Twelve local choirs, ensembles and dance companies in a free holiday show, with two performances at 11 AM and 3 PM
+- About: Twelve local choirs, ensembles and dance companies in a free holiday show, with two performances at 11 AM and 3 PM.
 
 ### Solstice Sound Bath at LACMA
 - When: Monday, December 21, 6:00 PM
@@ -542,7 +510,7 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Price: $20
 - Category: Culture
 - Details: https://www.lacma.org/event/solstice-sound-bath
-- About: An outdoor sound bath on the longest night. Bring a mat or blanket and dress warm. 6 PM
+- About: An outdoor sound bath on the longest night. Bring a mat or blanket and dress warm. 6 PM.
 
 ### Poncho Sanchez New Year’s Eve
 - When: Thursday, December 31, 8:30 PM
@@ -550,7 +518,7 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Price: From $78
 - Category: Music
 - Details: https://www.catalinajazzclub.com/
-- About: Latin jazz to close the year. Early show 8:30, late show 11 PM
+- About: Latin jazz to close the year. Early show 8:30, late show 11 PM.
 
 ### Cocktails with a Curator: Building Los Angeles at the Getty
 - When: Saturday, January 9, 4:00 PM

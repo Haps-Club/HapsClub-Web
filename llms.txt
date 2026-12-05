@@ -34,7 +34,6 @@ Hand-picked, dated events for the next 14 days, generated from the site's data a
 - [CalArts Winter Dance Festival at REDCAT](https://www.redcat.org/events/calarts-winter-dance-festival): Fri Dec 4 · REDCAT, Walt Disney Concert Hall complex, Downtown · Downtown · From $20
 - [Simply Beethoven with Dudamel at Walt Disney Concert Hall](https://www.laphil.com/events/instances/f9b5t07p/2026-12-04/simply-beethoven-eroica-and-piano-concerto-no-1-with-dudamel): Fri Dec 4 · Walt Disney Concert Hall, Downtown · Downtown · Tickets
 - [Artur Zakiyan: The Sound of Armenia at Catalina Jazz Club](https://catalinajazzclub.com/): Fri Dec 4 · Catalina Jazz Club, 6725 W Sunset Blvd · Hollywood · Tickets
-- [Azar Lawrence at The World Stage](https://www.theworldstage.org/events.html): Fri Dec 4 · The World Stage, Leimert Park · Mid-City · $20
 - [Palisades Village Tree Lighting and Holiday Stroll](https://palisadesvillageca.com/events/christmas-tree-lighting-and-holiday-stroll/): Sat Dec 5 · Palisades Village, Pacific Palisades · Westside · RSVP
 - [Nutcracker Brunch at ORLA](https://www.sevenrooms.com/experiences/orlabymichaelmina/nutcracker-brunch-at-orla-santa-monica-5591308148523008): Sat Dec 5 · ORLA, Regent Santa Monica Beach · Westside · Tickets
 - [Focaccia Pop-Up at Twentieth Street Garden](https://www.twentiethstreetgarden.com/upcomingevents/p/december-5-focaccia-pop-up): Sat Dec 5 · Twentieth Street Garden, West Adams · Mid-City · From $20
@@ -57,7 +56,6 @@ Hand-picked, dated events for the next 14 days, generated from the site's data a
 - [KCRW Trivia Night at Re/creation Cafe](https://www.recreation.cafe/our-events): Tue Dec 8 · Re/creation Cafe, Mid City · Mid-City · RSVP
 - [Kamasi Washington at Walt Disney Concert Hall](https://www.laphil.com/events/performances/4404/2026-12-08/kamasi-washington): Tue Dec 8 · Walt Disney Concert Hall, Downtown · Downtown · From $101
 - [Judd Apatow and Fred Armisen at Largo](https://www.largo-la.com/): Tue Dec 8 · Largo at the Coronet, La Cienega · Mid-City · $100
-- [Judd Apatow and Fred Armisen at Largo](https://largo-la.com/): Tue Dec 8 · Largo at the Coronet, Beverly Grove · Mid-City · $100
 - [Hopscotch opens at West Harbor](https://letshopscotch.com/losangeles): Fri Dec 11 · West Harbor, San Pedro · Citywide · Tickets
 - [WeHo Winter Ice Rink](https://wehoicerink.com/unlock): Fri Dec 11 · West Hollywood Park, West Hollywood · Hollywood · From $15
 - [Figuring Space at The Geffen Contemporary at MOCA](https://www.moca.org/events/figuring-space): Fri Dec 11 · The Geffen Contemporary at MOCA, Little Tokyo · Downtown · $12
@@ -70,14 +68,13 @@ Hand-picked, dated events for the next 14 days, generated from the site's data a
 - [Gala Porras-Kim: Non-Consenting Collaborators at the Getty](https://www.getty.edu/calendar/non-consenting-collaborators-gala-porras-kim/): Sat Dec 12 · Getty Center, Brentwood · Westside · Free, reserve
 - [Ana Prvački: Applied Honey Proverbs at the Marciano](https://marcianoartfoundation.org/event/ana-prvacki-applied-honey-proverbs-in-mafs/): Sat Dec 12 · Marciano Art Foundation, Mid-Wilshire · Mid-City · With admission
 - [Marina del Rey Holiday Boat Parade](https://mdrboatparade.org/parade-schedule): Sat Dec 12 · Burton Chace Park, Marina del Rey · Westside · Details
-- [Marina del Rey Holiday Boat Parade](https://mdrboatparade.org/parade-schedule): Sat Dec 12 · Burton Chace Park, Marina del Rey · Westside · Details
 - [Sumi X: American Dream Album Release Party](https://tour.xosumix.com/): Sat Dec 12 · Santa Monica (address with ticket) · Westside · From $25
 - [A Christmas Carol Goes Wrong at Ahmanson Theatre](https://www.centertheatregroup.org/shows-tickets/ahmanson/2026-27/christmas-carol-goes-wrong/): Sat Dec 12 · Ahmanson Theatre, Music Center, Downtown · Downtown · From $37.95
 - [Salsa Navidad with Spanish Harlem Orchestra at The Soraya](https://thesoraya.org/whats-on/en/spanish-harlem-orchestra-salsa-navidad): Sat Dec 12 · The Soraya, Northridge · Citywide · From $43
 - [OPENSTATE_ Open Air 004 in Echo Park](https://luma.com/OPEN_AIR_004): Sun Dec 13 · Echo Park · Eastside · Free
 - [Celebración de las Artes at The Music Center](https://www.laopera.org/community-learning/performances-events-for-all-ages/celebracion-de-las-artes/): Sun Dec 13 · Jerry Moss Plaza, The Music Center, Downtown · Downtown · Free
 - [Haps Club Dinner at Hermanito Broadway](https://luma.com/9yu9t2or): Thu Dec 17 · Hermanito Broadway, 802 Broadway, Santa Monica · Westside · From $79
-- [Haps Club Dinner at Hermanito Broadway](https://luma.com/9yu9t2or): Thu Dec 17 · Hermanito Broadway, 802 Broadway, Santa Monica · Westside · From $79
+- [Veronica Swift at Catalina Jazz Club](https://www.catalinajazzclub.com/): Fri Dec 18 · Catalina Jazz Club, 6725 W Sunset Blvd · Hollywood · Tickets
 <!-- /AUTO:WEEK -->
 
 ## Guides
