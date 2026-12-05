@@ -89,10 +89,20 @@ def e(s):
 
 
 def nb(s):
-    """Escape, then glue the last two words so a single word never sits alone."""
+    """Escape, then glue the last two words so a single word never sits alone.
+
+    Skipped when the data already carries a no-break space at the end (typo.mjs
+    fixer), or when the pair is long: a long unbreakable pair runs off a phone
+    screen at headline sizes (same limits as Shared/typography/typo.mjs)."""
     s = e(s)
     i = s.rfind(" ")
-    return s if i < 0 else s[:i] + "&nbsp;" + s[i + 1:]
+    if i < 0:
+        return s
+    last = s[i + 1:]
+    prev = s[:i].replace(" ", " ").split(" ")[-1]
+    if " " in last or len(last) > 10 or len(prev) + len(last) > 14:
+        return s
+    return s[:i] + "&nbsp;" + last
 
 
 def first_tag(item):
@@ -162,7 +172,7 @@ def lead_card(x):
     <a class="lead-ev rv" href="{e(x.get('link'))}" target="_blank" rel="noopener">
       <div class="l">
         <span class="pill mono">&#9829; Hosted by Haps&nbsp;Club</span>
-        <h3>{nb(x.get('title','').replace('Haps Club ',''))}</h3>
+        <h3>{nb(re.sub(r'^Haps[  ]Club ', '', x.get('title','')))}</h3>
         <p class="tl">{nb(x.get('long') or x.get('tagline'))}</p>
         <dl class="mono">{dl}</dl>
         <div class="go"><span class="btn or">{e(x.get('cta') or 'Get your ticket')} &rarr;</span><span class="mono mute">Limited tickets</span></div>
