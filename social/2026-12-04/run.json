@@ -14,7 +14,7 @@
       "linkword": "Tickets",
       "post_at": "2026-12-06T09:00",
       "threads": true,
-      "details": "Sun Dec 6 · 10 AM–7 PM · LACMA, Miracle Mile"
+      "details": "Sun Dec 6 · 10 AM–7 PM · LACMA, Miracle Mile"
     },
     {
       "slug": "largo",
@@ -37,7 +37,7 @@
       "slug": "openstate",
       "title": "OPENSTATE_ Open Air 004 in Echo Park",
       "headline": "Music in the park at golden hour",
-      "sub": "A free open-air set in Echo Park. No stage.",
+      "sub": "A free open-air set in Echo Park. No stage.",
       "layout": "A",
       "hook": "A free live set in Echo Park tomorrow afternoon.",
       "body": "OPENSTATE_ plays an open-air set timed to golden hour, from 3 to 5 PM No stage, just music and the park. It’s free with an RSVP, and you bring your own blanket.",
@@ -47,7 +47,7 @@
       "post_at": "2026-12-12T09:00",
       "story_at": "2026-12-13T10:00",
       "threads": true,
-      "details": "Sun Dec 13 · 3–5 PM · Echo Park · Free with RSVP",
+      "details": "Sun Dec 13 · 3–5 PM · Echo Park · Free with RSVP",
       "photo": "src/openstate.jpg",
       "photo_source": "https://commons.wikimedia.org/wiki/File:20190616154621!Echo_Park_Lake_with_Downtown_Los_Angeles_Skyline.jpg",
       "credit": "Adoramassey, CC BY-SA 4.0, via Wikimedia Commons"
@@ -78,11 +78,11 @@
       "reason": "Site cards only: Dec 5 to 11 already has 13 Haps feed posts queued (10 Buffer, 3 Post for Me) plus the 2 drafted here."
     },
     {
-      "title": "Holiday Tree Lighting and Snow at Re/creation Cafe",
+      "title": "Holiday Tree Lighting and Snow at Re/creation Cafe",
       "reason": "Site card only: Dec 5 already has 3 feed posts."
     },
     {
-      "title": "KCRW Trivia Night at Re/creation Cafe",
+      "title": "KCRW Trivia Night at Re/creation Cafe",
       "reason": "Site card only: weekly series, keeps the week under the cap."
     }
   ]

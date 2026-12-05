@@ -232,3 +232,12 @@ section.blk{padding:64px 0 0}
 .join.done input{display:none}
 @media (max-width:560px){.iss{grid-template-columns:1fr auto}.iss .mono{grid-column:1/-1}}
 .btn.more{margin-top:22px}
+
+/* Typography: balanced headlines, no lone last word in body text (2026-12-04) */
+h1,h2,h3,h4,h5,h6,blockquote,figcaption{text-wrap:balance}
+p,li,dd{text-wrap:pretty}
+/* Lead card: let the columns shrink so a long venue line wraps instead of widening the card past the screen */
+.lead-ev>*{min-width:0}
+.lead-ev dl{grid-template-columns:auto minmax(0,1fr)}
+.lead-ev dd{min-width:0;overflow-wrap:break-word}
+@media (max-width:900px){.lead-ev{grid-template-columns:minmax(0,1fr)}}
