@@ -31,18 +31,7 @@ Hand-picked, dated events for the next 14 days, generated from the site's data a
 - [Bob Baker’s Nutcracker at Sierra Madre Playhouse](https://www.sierramadreplayhouse.org/2027/theatre-family-bob-bakers-nutcracker): Sat Nov 28 · Sierra Madre Playhouse, Sierra Madre · Citywide · From $25
 - [Yuletide Cinemaland at Heritage Square](https://www.streetfoodcinema.com): Sat Nov 28 · Heritage Square Museum, Montecito Heights · Eastside · Tickets
 - [Makers Market at Craft Contemporary](https://www.craftcontemporary.org/): Fri Dec 4 · Craft Contemporary, Miracle Mile · Mid-City · $12, Sun pay-what-you-wish
-- [CalArts Winter Dance Festival at REDCAT](https://www.redcat.org/events/calarts-winter-dance-festival): Fri Dec 4 · REDCAT, Walt Disney Concert Hall complex, Downtown · Downtown · From $20
 - [Simply Beethoven with Dudamel at Walt Disney Concert Hall](https://www.laphil.com/events/instances/f9b5t07p/2026-12-04/simply-beethoven-eroica-and-piano-concerto-no-1-with-dudamel): Fri Dec 4 · Walt Disney Concert Hall, Downtown · Downtown · Tickets
-- [Artur Zakiyan: The Sound of Armenia at Catalina Jazz Club](https://catalinajazzclub.com/): Fri Dec 4 · Catalina Jazz Club, 6725 W Sunset Blvd · Hollywood · Tickets
-- [Palisades Village Tree Lighting and Holiday Stroll](https://palisadesvillageca.com/events/christmas-tree-lighting-and-holiday-stroll/): Sat Dec 5 · Palisades Village, Pacific Palisades · Westside · RSVP
-- [Nutcracker Brunch at ORLA](https://www.sevenrooms.com/experiences/orlabymichaelmina/nutcracker-brunch-at-orla-santa-monica-5591308148523008): Sat Dec 5 · ORLA, Regent Santa Monica Beach · Westside · Tickets
-- [Focaccia Pop-Up at Twentieth Street Garden](https://www.twentiethstreetgarden.com/upcomingevents/p/december-5-focaccia-pop-up): Sat Dec 5 · Twentieth Street Garden, West Adams · Mid-City · From $20
-- [Winterfest Arts & Crafts Festival and Tree Lighting at Christmas Tree Lane](https://christmastreelane.net/events): Sat Dec 5 · Christmas Tree Lane, Altadena · Citywide · Free
-- [Drawing in the Dark at the Getty](https://www.getty.edu/calendar/drawing-in-the-dark/): Sat Dec 5 · Getty Center, Brentwood · Westside · Free
-- [Music in the Time of Manet at the Norton Simon](https://www.nortonsimon.org/calendar/2026/fall-2026/Music-in-the-Time-of-Manet-12-5-2026-500PM): Sat Dec 5 · Norton Simon Museum, Pasadena · Citywide · With admission
-- [Venice Holiday Sign Lighting](https://venicechamber.net/): Sat Dec 5 · Venice Sign, Venice · Westside · Details
-- [Holiday Tree Lighting and Snow at Re/creation Cafe](https://www.recreation.cafe/our-events): Sat Dec 5 · Re/creation Cafe, Mid City · Mid-City · Free RSVP
-- [A Page of Madness with live benshi at the Hammer](https://hammer.ucla.edu/programs-events/2026/page-madness): Sat Dec 5 · Billy Wilder Theater, Hammer Museum, Westwood · Westside · Free
 - [Abbot Kinney Holiday Stroll](https://www.abbotkinneyblvd.com/blog/2026-holiday-stroll): Sun Dec 6 · Abbot Kinney Blvd, Venice · Westside · Details
 - [Hanukkah Festival at the Skirball](https://www.skirball.org/programs/hanukkah-festival): Sun Dec 6 · Skirball Cultural Center, Sepulveda Pass · Westside · $23 adults
 - [Call It Evil: Susan Neiman and Paul Holdengräber at the Wende](https://wendemuseum.org/event/call-it-evil-susan-neiman-and-paul-holdengraber-in-conversation/): Sun Dec 6 · Wende Museum Community Center, Culver City · Westside · RSVP
@@ -75,6 +64,9 @@ Hand-picked, dated events for the next 14 days, generated from the site's data a
 - [Celebración de las Artes at The Music Center](https://www.laopera.org/community-learning/performances-events-for-all-ages/celebracion-de-las-artes/): Sun Dec 13 · Jerry Moss Plaza, The Music Center, Downtown · Downtown · Free
 - [Haps Club Dinner at Hermanito Broadway](https://luma.com/9yu9t2or): Thu Dec 17 · Hermanito Broadway, 802 Broadway, Santa Monica · Westside · From $79
 - [Veronica Swift at Catalina Jazz Club](https://www.catalinajazzclub.com/): Fri Dec 18 · Catalina Jazz Club, 6725 W Sunset Blvd · Hollywood · Tickets
+- [2001: A Space Odyssey at LACMA](https://www.lacma.org/event/2001-space-odyssey): Sat Dec 19 · LACMA, Miracle Mile · Mid-City · $10
+- [The Hot Sardines: Holiday Stomp](https://www.broadstage.org/tickets-shows/calendar/the-hot-sardines-holiday-stomp/): Sat Dec 19 · BroadStage, Santa Monica · Westside · Tickets
+- [67th Annual LA County Holiday Celebration at Dorothy Chandler Pavilion](https://www.musiccenter.org/tickets-free-events/tmc-arts/l-a-county-holiday-celebration/): Sun Dec 20 · Dorothy Chandler Pavilion, The Music Center, Downtown · Downtown · Free with reservation
 <!-- /AUTO:WEEK -->
 
 ## Guides

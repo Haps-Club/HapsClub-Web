@@ -4,7 +4,7 @@
 
 Haps Club is independent and editorial: a real person reading the city, not an algorithmic listings feed. Every pick names its LA neighborhood and links straight to the source. Coverage spans the Eastside, Westside, Hollywood, West Hollywood, Mid-City, Downtown, and beyond. Founded and written by Michael Abraham.
 
-Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Los_Angeles.
+Updated 2026-12-06. Generated from https://haps.club/ data; times are America/Los_Angeles.
 
 ## Dated picks (Week of Nov 30 onward)
 
@@ -128,14 +128,6 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Details: https://www.craftcontemporary.org/
 - About: LA makers in the courtyard: ceramics, jewelry, textiles. Preview Friday, shopping Sat–Sun.
 
-### CalArts Winter Dance Festival at REDCAT
-- When: Friday, December 4 to Dec 5, 8:00 PM
-- Where: REDCAT, Walt Disney Concert Hall complex, Downtown, 631 W 2nd St, Los Angeles, CA 90012 (Downtown)
-- Price: From $20
-- Category: Culture
-- Details: https://www.redcat.org/events/calarts-winter-dance-festival
-- About: CalArts dance students perform new works by four commissioned choreographers. About 90 minutes with one intermission.
-
 ### Simply Beethoven with Dudamel at Walt Disney Concert Hall
 - When: Friday, December 4 to Dec 6, 8:00 PM
 - Where: Walt Disney Concert Hall, Downtown, 111 S Grand Ave, Los Angeles, CA 90012 (Downtown)
@@ -143,86 +135,6 @@ Updated 2026-11-30. Generated from https://haps.club/ data; times are America/Lo
 - Category: Music
 - Details: https://www.laphil.com/events/instances/f9b5t07p/2026-12-04/simply-beethoven-eroica-and-piano-concerto-no-1-with-dudamel
 - About: Dudamel conducts the Eroica; Rudolf Buchbinder plays a different piano concerto each day. Fri and Sat 8 PM, Sun 2 PM.
-
-### Artur Zakiyan: The Sound of Armenia at Catalina Jazz Club
-- When: Friday, December 4 to Dec 5, 8:30 PM
-- Where: Catalina Jazz Club, 6725 W Sunset Blvd (Hollywood)
-- Price: Tickets
-- Category: Music
-- Details: https://catalinajazzclub.com/
-- About: Two nights of Armenian music in a jazz room. Doors 7, show 8:30.
-
-### Palisades Village Tree Lighting and Holiday Stroll
-- When: Saturday, December 5, 11:00 AM
-- Where: Palisades Village, Pacific Palisades, 15225 Palisades Village Ln, Pacific Palisades, CA 90272 (Westside)
-- Price: RSVP
-- Category: Outdoors
-- Details: https://palisadesvillageca.com/events/christmas-tree-lighting-and-holiday-stroll/
-- About: Holiday market from 11, live music all day, then Santa lights the tree at 5:30 and the snow starts.
-
-### Nutcracker Brunch at ORLA
-- When: Saturday, December 5, 11:30 AM
-- Where: ORLA, Regent Santa Monica Beach, 1700 Ocean Ave (Westside)
-- Price: Tickets
-- Category: Food
-- Details: https://www.sevenrooms.com/experiences/orlabymichaelmina/nutcracker-brunch-at-orla-santa-monica-5591308148523008
-- About: Michael Mina brunch with ballet, Santa, and a snowfall finale.
-
-### Focaccia Pop-Up at Twentieth Street Garden
-- When: Saturday, December 5, 12:00 PM
-- Where: Twentieth Street Garden, West Adams, 2267 W 20th St, Los Angeles, CA 90018 (Mid-City)
-- Price: From $20
-- Category: Food
-- Details: https://www.twentiethstreetgarden.com/upcomingevents/p/december-5-focaccia-pop-up
-- About: Rosemary and flaky salt or apple fritter focaccia. Order online by noon Dec 4, then pick up 12 to 4 PM.
-
-### Winterfest Arts & Crafts Festival and Tree Lighting at Christmas Tree Lane
-- When: Saturday, December 5, 3:00 PM
-- Where: Christmas Tree Lane, Altadena, Santa Rosa Ave & Mariposa St, Altadena, CA 91001 (Citywide)
-- Price: Free
-- Category: Culture
-- Details: https://christmastreelane.net/events
-- About: Arts and crafts booths from 3 to 9 PM, then the tree lighting at 6 PM on Santa Rosa Avenue. Free.
-
-### Drawing in the Dark at the Getty
-- When: Saturday, December 5, 5:00 PM
-- Where: Getty Center, Brentwood, 1200 Getty Center Dr, Los Angeles, CA 90049 (Westside)
-- Price: Free
-- Category: Culture
-- Details: https://www.getty.edu/calendar/drawing-in-the-dark/
-- About: Drop in and sketch costumed models under candle-style lighting inspired by Joseph Wright of Derby. All skill levels, no ticket needed.
-
-### Music in the Time of Manet at the Norton Simon
-- When: Saturday, December 5, 5:00 PM
-- Where: Norton Simon Museum, Pasadena, 411 W Colorado Blvd, Pasadena, CA 91105 (Citywide)
-- Price: With admission
-- Category: Music
-- Details: https://www.nortonsimon.org/calendar/2026/fall-2026/Music-in-the-Time-of-Manet-12-5-2026-500PM
-- About: Chamber ensemble Salastina plays French composers from Manet’s era. Walk-up tickets are released at 4 PM; concert at 5.
-
-### Venice Holiday Sign Lighting
-- When: Saturday, December 5, 6:00 PM
-- Where: Venice Sign, Venice, Windward Ave & Pacific Ave, Venice, CA 90291 (Westside)
-- Price: Details
-- Category: Outdoors
-- Details: https://venicechamber.net/
-- About: The Venice Chamber’s 15th annual changing of the Venice Sign for the holidays. Saturday, 6 to 9 PM.
-
-### Holiday Tree Lighting and Snow at Re/creation Cafe
-- When: Saturday, December 5, 7:00 PM
-- Where: Re/creation Cafe, Mid City, 4500 W Washington Blvd, Los Angeles, CA 90016 (Mid-City)
-- Price: Free RSVP
-- Category: Outdoors
-- Details: https://www.recreation.cafe/our-events
-- About: West Washington Village lights its trees with falling snow and live holiday music. Saturday, 7 to 8 PM
-
-### A Page of Madness with live benshi at the Hammer
-- When: Saturday, December 5, 7:30 PM
-- Where: Billy Wilder Theater, Hammer Museum, Westwood, 10899 Wilshire Blvd, Los Angeles, CA 90024 (Westside)
-- Price: Free
-- Category: Culture
-- Details: https://hammer.ucla.edu/programs-events/2026/page-madness
-- About: Three Japanese silent films narrated live by benshi Ichirō Kataoka, with Makia Matsumura at the piano. 7:30 PM, free.
 
 ### Abbot Kinney Holiday Stroll
 - When: Sunday, December 6, 11:00 AM

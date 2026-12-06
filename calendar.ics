@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:1821d2c369fbf1ccdc60@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261113T020000Z
 DTEND:20261113T060000Z
 SUMMARY:NightTales at the Natural History Museum
@@ -21,7 +21,7 @@ URL:https://nhm.org/calendar/nighttales-museum-experience
 END:VEVENT
 BEGIN:VEVENT
 UID:ab32326684a0713ec142@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261114T013000Z
 DTEND:20261114T043000Z
 SUMMARY:Tinker Bell’s Neverland: An Illuminated Adventure at South Coast
@@ -36,7 +36,7 @@ URL:https://tinkerbellsneverland.com/los-angeles/
 END:VEVENT
 BEGIN:VEVENT
 UID:9b3cf5c0a85efbc36f64@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261115T190000Z
 DTEND:20261116T020000Z
 SUMMARY:Paul R. Williams: Architect for Living at LACMA
@@ -48,7 +48,7 @@ URL:https://www.lacma.org/art/exhibition/paul-r-williams-architect-living
 END:VEVENT
 BEGIN:VEVENT
 UID:76a9fd2659a530e657a1@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261115T190000Z
 DTEND:20261116T020000Z
 SUMMARY:Julian Charrière: Deep End and Cecilia Vicuña: The Dream of Wate
@@ -62,7 +62,7 @@ URL:https://www.moca.org/exhibitions/julian-charriere
 END:VEVENT
 BEGIN:VEVENT
 UID:12fe295c69f161325ddc@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261116T010000Z
 DTEND:20261116T053000Z
 SUMMARY:Sparkle DTLA at The Bloc
@@ -74,7 +74,7 @@ URL:https://www.theblocla.com/event/44603-sparkle-dtla-nightly-light-show
 END:VEVENT
 BEGIN:VEVENT
 UID:00f19db73b0a9f44ce9b@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261119T010000Z
 DTEND:20261119T060000Z
 SUMMARY:Swiss Winter Village
@@ -87,7 +87,7 @@ URL:https://swisswintervillage.com/santa-monica/
 END:VEVENT
 BEGIN:VEVENT
 UID:92b6e6cd0acdd48c9749@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261121T010000Z
 DTEND:20261121T063000Z
 SUMMARY:Harbor Glow at West Harbor
@@ -100,7 +100,7 @@ URL:https://harborglownights.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:3cecbae77ae7a5938134@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261121T020000Z
 DTEND:20261121T060000Z
 SUMMARY:LA Zoo Lights
@@ -114,7 +114,7 @@ URL:https://lazoo.org/plan-your-visit/special-experiences/zoolights/
 END:VEVENT
 BEGIN:VEVENT
 UID:16e70da318fb483b64d9@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261121T190000Z
 DTEND:20261122T010000Z
 SUMMARY:Has the Myth Been Shattered at The Broad
@@ -127,7 +127,7 @@ URL:https://www.thebroad.org/art/collection-exhibitions/has-myth-been-shat
 END:VEVENT
 BEGIN:VEVENT
 UID:db033e8e574de5da706f@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261121T190000Z
 DTEND:20261122T020000Z
 SUMMARY:Felipe Baeza: Anima at the Hammer
@@ -140,7 +140,7 @@ URL:https://hammer.ucla.edu/exhibitions/2026/felipe-baeza-anima
 END:VEVENT
 BEGIN:VEVENT
 UID:26b8abc229908978367b@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261121T190000Z
 DTEND:20261122T010000Z
 SUMMARY:California Collectives: Asian American Moderns at the Vincent Pric
@@ -157,7 +157,7 @@ URL:https://www.lacma.org/art/exhibition/california-collectives-asian-amer
 END:VEVENT
 BEGIN:VEVENT
 UID:a886f74508fdca0f5b33@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261127T200000Z
 DTEND:20261128T060000Z
 SUMMARY:LA Kings Holiday Ice Festival at L.A. LIVE
@@ -169,7 +169,7 @@ URL:https://link.bucketlisters.com/Tw8k
 END:VEVENT
 BEGIN:VEVENT
 UID:795740cf4a4c6ee3064f@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261128T183000Z
 DTEND:20261128T223500Z
 SUMMARY:Bob Baker’s Nutcracker at Sierra Madre Playhouse
@@ -184,7 +184,7 @@ URL:https://www.sierramadreplayhouse.org/2027/theatre-family-bob-bakers-nu
 END:VEVENT
 BEGIN:VEVENT
 UID:ad18e10800c946f6ff55@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261129T013000Z
 DTEND:20261129T075900Z
 SUMMARY:Yuletide Cinemaland at Heritage Square
@@ -197,7 +197,7 @@ URL:https://www.streetfoodcinema.com
 END:VEVENT
 BEGIN:VEVENT
 UID:bb8ffd68f80eac9c8e0d@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261204T190000Z
 DTEND:20261205T010000Z
 SUMMARY:Makers Market at Craft Contemporary
@@ -208,22 +208,8 @@ DESCRIPTION:Runs Dec 4 - Dec 6. LA makers in the courtyard: ceramics\, jew
 URL:https://www.craftcontemporary.org/
 END:VEVENT
 BEGIN:VEVENT
-UID:78ced85916a21f1b7099@haps.club
-DTSTAMP:20261130T000000Z
-DTSTART:20261205T040000Z
-DTEND:20261205T053000Z
-SUMMARY:CalArts Winter Dance Festival at REDCAT
-LOCATION:REDCAT\, Walt Disney Concert Hall complex\, Downtown\, 631 W 2nd 
- St\, Los Angeles\, CA 90012
-DESCRIPTION:Runs Dec 4 - Dec 5. CalArts dance students perform new works b
- y four commissioned choreographers. About 90 minutes with one intermissio
- n. Price: From $20.\nhttps://www.redcat.org/events/calarts-winter-dance-f
- estival
-URL:https://www.redcat.org/events/calarts-winter-dance-festival
-END:VEVENT
-BEGIN:VEVENT
 UID:da2ff2d19b4df9de087a@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261205T040000Z
 DTEND:20261205T060000Z
 SUMMARY:Simply Beethoven with Dudamel at Walt Disney Concert Hall
@@ -237,141 +223,8 @@ URL:https://www.laphil.com/events/instances/f9b5t07p/2026-12-04/simply-bee
  thoven-eroica-and-piano-concerto-no-1-with-dudamel
 END:VEVENT
 BEGIN:VEVENT
-UID:5c6dcec831ca6e6b1168@haps.club
-DTSTAMP:20261130T000000Z
-DTSTART:20261205T043000Z
-DTEND:20261205T063000Z
-SUMMARY:Artur Zakiyan: The Sound of Armenia at Catalina Jazz Club
-LOCATION:Catalina Jazz Club\, 6725 W Sunset Blvd
-DESCRIPTION:Runs Dec 4 - Dec 5. Two nights of Armenian music in a jazz roo
- m. Doors 7\, show 8:30. Price: Tickets.\nhttps://catalinajazzclub.com/
-URL:https://catalinajazzclub.com/
-END:VEVENT
-BEGIN:VEVENT
-UID:c0c7ed84d9ce95ea69c1@haps.club
-DTSTAMP:20261130T000000Z
-DTSTART:20261205T190000Z
-DTEND:20261206T030000Z
-SUMMARY:Palisades Village Tree Lighting and Holiday Stroll
-LOCATION:Palisades Village\, Pacific Palisades\, 15225 Palisades Village L
- n\, Pacific Palisades\, CA 90272
-DESCRIPTION:Holiday market from 11\, live music all day\, then Santa light
- s the tree at 5:30 and the snow starts. Price: RSVP.\nhttps://palisadesvi
- llageca.com/events/christmas-tree-lighting-and-holiday-stroll/
-URL:https://palisadesvillageca.com/events/christmas-tree-lighting-and-holi
- day-stroll/
-END:VEVENT
-BEGIN:VEVENT
-UID:c07bcf85f8a02cde932a@haps.club
-DTSTAMP:20261130T000000Z
-DTSTART:20261205T193000Z
-DTEND:20261205T223000Z
-SUMMARY:Nutcracker Brunch at ORLA
-LOCATION:ORLA\, Regent Santa Monica Beach\, 1700 Ocean Ave
-DESCRIPTION:Michael Mina brunch with ballet\, Santa\, and a snowfall final
- e. Price: Tickets.\nhttps://www.sevenrooms.com/experiences/orlabymichaelm
- ina/nutcracker-brunch-at-orla-santa-monica-5591308148523008
-URL:https://www.sevenrooms.com/experiences/orlabymichaelmina/nutcracker-br
- unch-at-orla-santa-monica-5591308148523008
-END:VEVENT
-BEGIN:VEVENT
-UID:5a8678bcf2ef7beb009c@haps.club
-DTSTAMP:20261130T000000Z
-DTSTART:20261205T200000Z
-DTEND:20261206T000000Z
-SUMMARY:Focaccia Pop-Up at Twentieth Street Garden
-LOCATION:Twentieth Street Garden\, West Adams\, 2267 W 20th St\, Los Angel
- es\, CA 90018
-DESCRIPTION:Rosemary and flaky salt or apple fritter focaccia. Order onlin
- e by noon Dec 4\, then pick up 12 to 4 PM. Price: From $20.\nhttps://www.
- twentiethstreetgarden.com/upcomingevents/p/december-5-focaccia-pop-up
-URL:https://www.twentiethstreetgarden.com/upcomingevents/p/december-5-foca
- ccia-pop-up
-END:VEVENT
-BEGIN:VEVENT
-UID:8d665abf7ae0f1bc93e0@haps.club
-DTSTAMP:20261130T000000Z
-DTSTART:20261205T230000Z
-DTEND:20261206T050000Z
-SUMMARY:Winterfest Arts & Crafts Festival and Tree Lighting at Christmas T
- ree Lane
-LOCATION:Christmas Tree Lane\, Altadena\, Santa Rosa Ave & Mariposa St\, A
- ltadena\, CA 91001
-DESCRIPTION:Arts and crafts booths from 3 to 9 PM\, then the tree lighting
-  at 6 PM on Santa Rosa Avenue. Free. Price: Free.\nhttps://christmastreel
- ane.net/events
-URL:https://christmastreelane.net/events
-END:VEVENT
-BEGIN:VEVENT
-UID:79a1511f3447c8bcf9b6@haps.club
-DTSTAMP:20261130T000000Z
-DTSTART:20261206T010000Z
-DTEND:20261206T050000Z
-SUMMARY:Drawing in the Dark at the Getty
-LOCATION:Getty Center\, Brentwood\, 1200 Getty Center Dr\, Los Angeles\, C
- A 90049
-DESCRIPTION:Drop in and sketch costumed models under candle-style lighting
-  inspired by Joseph Wright of Derby. All skill levels\, no ticket needed.
-  Price: Free.\nhttps://www.getty.edu/calendar/drawing-in-the-dark/
-URL:https://www.getty.edu/calendar/drawing-in-the-dark/
-END:VEVENT
-BEGIN:VEVENT
-UID:1005b85429bb5160c097@haps.club
-DTSTAMP:20261130T000000Z
-DTSTART:20261206T010000Z
-DTEND:20261206T020000Z
-SUMMARY:Music in the Time of Manet at the Norton Simon
-LOCATION:Norton Simon Museum\, Pasadena\, 411 W Colorado Blvd\, Pasadena\,
-  CA 91105
-DESCRIPTION:Chamber ensemble Salastina plays French composers from Manet
- ’s era. Walk-up tickets are released at 4 PM\; concert at 5. Price: Wit
- h admission.\nhttps://www.nortonsimon.org/calendar/2026/fall-2026/Music-i
- n-the-Time-of-Manet-12-5-2026-500PM
-URL:https://www.nortonsimon.org/calendar/2026/fall-2026/Music-in-the-Time-
- of-Manet-12-5-2026-500PM
-END:VEVENT
-BEGIN:VEVENT
-UID:487a0e2ca6ca6f21f491@haps.club
-DTSTAMP:20261130T000000Z
-DTSTART:20261206T020000Z
-DTEND:20261206T050000Z
-SUMMARY:Venice Holiday Sign Lighting
-LOCATION:Venice Sign\, Venice\, Windward Ave & Pacific Ave\, Venice\, CA 9
- 0291
-DESCRIPTION:The Venice Chamber’s 15th annual changing of the Venice Sign
-  for the holidays. Saturday\, 6 to 9 PM. Price: Details.\nhttps://venicec
- hamber.net/
-URL:https://venicechamber.net/
-END:VEVENT
-BEGIN:VEVENT
-UID:d1b34421b6c6206ea6ab@haps.club
-DTSTAMP:20261130T000000Z
-DTSTART:20261206T030000Z
-DTEND:20261206T040000Z
-SUMMARY:Holiday Tree Lighting and Snow at Re/creation Cafe
-LOCATION:Re/creation Cafe\, Mid City\, 4500 W Washington Blvd\, Los Angele
- s\, CA 90016
-DESCRIPTION:West Washington Village lights its trees with falling snow and
-  live holiday music. Saturday\, 7 to 8 PM Price: Free RSVP.\nhttps://www.
- recreation.cafe/our-events
-URL:https://www.recreation.cafe/our-events
-END:VEVENT
-BEGIN:VEVENT
-UID:e0e926c7b16ee264b10d@haps.club
-DTSTAMP:20261130T000000Z
-DTSTART:20261206T033000Z
-DTEND:20261206T053000Z
-SUMMARY:A Page of Madness with live benshi at the Hammer
-LOCATION:Billy Wilder Theater\, Hammer Museum\, Westwood\, 10899 Wilshire 
- Blvd\, Los Angeles\, CA 90024
-DESCRIPTION:Three Japanese silent films narrated live by benshi Ichirō Ka
- taoka\, with Makia Matsumura at the piano. 7:30 PM\, free. Price: Free.\n
- https://hammer.ucla.edu/programs-events/2026/page-madness
-URL:https://hammer.ucla.edu/programs-events/2026/page-madness
-END:VEVENT
-BEGIN:VEVENT
 UID:723fcb66d4dbbcc82972@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261206T190000Z
 DTEND:20261207T030000Z
 SUMMARY:Abbot Kinney Holiday Stroll
@@ -384,7 +237,7 @@ URL:https://www.abbotkinneyblvd.com/blog/2026-holiday-stroll
 END:VEVENT
 BEGIN:VEVENT
 UID:ce2cd4d11143b11cc82e@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261206T200000Z
 DTEND:20261207T010000Z
 SUMMARY:Hanukkah Festival at the Skirball
@@ -397,7 +250,7 @@ URL:https://www.skirball.org/programs/hanukkah-festival
 END:VEVENT
 BEGIN:VEVENT
 UID:ac306bbf6f0e258a83e4@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261206T220000Z
 DTEND:20261207T000000Z
 SUMMARY:Call It Evil: Susan Neiman and Paul Holdengräber at the Wende
@@ -412,7 +265,7 @@ URL:https://wendemuseum.org/event/call-it-evil-susan-neiman-and-paul-holde
 END:VEVENT
 BEGIN:VEVENT
 UID:d8fa92d679d857d446e8@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261206T220000Z
 DTEND:20261206T233000Z
 SUMMARY:Huguette Caland: A Life in a Few Lines at the Hammer
@@ -427,7 +280,7 @@ URL:https://hammer.ucla.edu/programs-events/2026/huguette-caland-life-few-
 END:VEVENT
 BEGIN:VEVENT
 UID:ff024e85d9fe1773caaa@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261207T000000Z
 DTEND:20261207T013000Z
 SUMMARY:Joseph Wright of Derby: Painter and Draftsman at the Getty
@@ -440,7 +293,7 @@ URL:https://www.getty.edu/calendar/derby-painter-draftsman/
 END:VEVENT
 BEGIN:VEVENT
 UID:cf32db4c62e3c2c94e9c@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261207T000000Z
 DTEND:20261207T010000Z
 SUMMARY:Corre Larkin: Season to Taste at Zibby’s Bookshop
@@ -455,7 +308,7 @@ URL:https://www.eventbrite.com/e/corre-larkin-celebrates-instant-1-nyt-bes
 END:VEVENT
 BEGIN:VEVENT
 UID:b67211918aafc900afa0@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261208T030000Z
 DTEND:20261208T075900Z
 SUMMARY:Canto Ostinato at the Marciano Art Foundation
@@ -469,7 +322,7 @@ URL:https://www.mondayeveningconcerts.org/canto-ostinato
 END:VEVENT
 BEGIN:VEVENT
 UID:a253e8549816edf9c48e@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261208T030000Z
 DTEND:20261208T050000Z
 SUMMARY:Canadian Brass Holiday Extravaganza at Zipper Hall
@@ -484,7 +337,7 @@ URL:https://colburnschool.edu/calendar/events/canadian-brass-holiday-extra
 END:VEVENT
 BEGIN:VEVENT
 UID:0dee12e295b6c4141f33@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261208T030000Z
 DTEND:20261208T050000Z
 SUMMARY:Kate Flannery at Book Soup
@@ -497,7 +350,7 @@ URL:https://booksoup.com/event/2026-12-07/kate-flannery
 END:VEVENT
 BEGIN:VEVENT
 UID:0892d05a73dc8811b7f4@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261208T033000Z
 DTEND:20261208T060000Z
 SUMMARY:Once Upon a Time in Harlem at the Hammer
@@ -510,7 +363,7 @@ URL:https://hammer.ucla.edu/programs-events/2026/once-upon-time-harlem
 END:VEVENT
 BEGIN:VEVENT
 UID:3a9d851b0e8ab02f625d@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261209T020000Z
 DTEND:20261209T040000Z
 SUMMARY:KCRW Trivia Night at Re/creation Cafe
@@ -523,7 +376,7 @@ URL:https://www.recreation.cafe/our-events
 END:VEVENT
 BEGIN:VEVENT
 UID:3414ad5e63500d830a87@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261209T040000Z
 DTEND:20261209T063000Z
 SUMMARY:Kamasi Washington at Walt Disney Concert Hall
@@ -537,7 +390,7 @@ URL:https://www.laphil.com/events/performances/4404/2026-12-08/kamasi-wash
 END:VEVENT
 BEGIN:VEVENT
 UID:f517b7ffeca1f1c07835@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261209T040000Z
 DTEND:20261209T063000Z
 SUMMARY:Judd Apatow and Fred Armisen at Largo
@@ -549,7 +402,7 @@ URL:https://www.largo-la.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:7bd92e164a138d02f73f@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261211T190000Z
 DTEND:20261212T040000Z
 SUMMARY:Hopscotch opens at West Harbor
@@ -562,7 +415,7 @@ URL:https://letshopscotch.com/losangeles
 END:VEVENT
 BEGIN:VEVENT
 UID:cf7ed3bee1589322fcba@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261212T000000Z
 DTEND:20261212T053000Z
 SUMMARY:WeHo Winter Ice Rink
@@ -575,7 +428,7 @@ URL:https://wehoicerink.com/unlock
 END:VEVENT
 BEGIN:VEVENT
 UID:af02cb7319d2661c003f@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261212T023000Z
 DTEND:20261212T043000Z
 SUMMARY:Figuring Space at The Geffen Contemporary at MOCA
@@ -588,7 +441,7 @@ URL:https://www.moca.org/events/figuring-space
 END:VEVENT
 BEGIN:VEVENT
 UID:a7cc8bfe08eb4a36165a@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261212T033000Z
 DTEND:20261212T063000Z
 SUMMARY:Chick’s Tunes: The Music of Chick Corea at Sam First
@@ -604,7 +457,7 @@ URL:https://www.samfirstbar.com/events/chicks-tunes-the-music-of-chick-cor
 END:VEVENT
 BEGIN:VEVENT
 UID:e579889a38bedd50553b@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261212T040000Z
 DTEND:20261212T051500Z
 SUMMARY:Mindy Seu: A Recital of Citations at REDCAT
@@ -616,7 +469,7 @@ URL:https://www.redcat.org/events/recital-citations
 END:VEVENT
 BEGIN:VEVENT
 UID:6ead02037cf64cd64319@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261212T043000Z
 DTEND:20261212T063000Z
 SUMMARY:New Orleans Legends with Andy Garcia
@@ -628,7 +481,7 @@ URL:https://www.catalinajazzclub.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:b1099298fbe15d387aa6@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261212T050000Z
 DTEND:20261212T075900Z
 SUMMARY:Notte Italiana at Eataly
@@ -641,7 +494,7 @@ URL:https://www.eventbrite.com/e/notte-italiana-holidays-at-eataly-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:efbdc78de0d637478533@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261212T180000Z
 DTEND:20261213T040000Z
 SUMMARY:Gilmore Girls Holidays at Warner Bros. Studio Tour Hollywood
@@ -655,7 +508,7 @@ URL:https://www.wbstudiotour.com/tour/gilmore-girls-holidays/
 END:VEVENT
 BEGIN:VEVENT
 UID:2821619e23bcd5ecdec0@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261212T223000Z
 DTEND:20261213T010000Z
 SUMMARY:Fistful of Love screening with Reynaldo Rivera at Craft Contempora
@@ -671,7 +524,7 @@ URL:https://www.craftcontemporary.org/programs/fistful-of-love-film-screen
 END:VEVENT
 BEGIN:VEVENT
 UID:d77cd17be1e97a1a5e83@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261212T230000Z
 DTEND:20261213T003000Z
 SUMMARY:Gala Porras-Kim: Non-Consenting Collaborators at the Getty
@@ -685,7 +538,7 @@ URL:https://www.getty.edu/calendar/non-consenting-collaborators-gala-porra
 END:VEVENT
 BEGIN:VEVENT
 UID:ca1338c06df8ad1398e0@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261212T230000Z
 DTEND:20261213T003000Z
 SUMMARY:Ana Prvački: Applied Honey Proverbs at the Marciano
@@ -700,7 +553,7 @@ URL:https://marcianoartfoundation.org/event/ana-prvacki-applied-honey-prov
 END:VEVENT
 BEGIN:VEVENT
 UID:2c4cfd218cc8b6461627@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261213T014500Z
 DTEND:20261213T040000Z
 SUMMARY:Marina del Rey Holiday Boat Parade
@@ -712,7 +565,7 @@ URL:https://mdrboatparade.org/parade-schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:a11af2d3cad0685abb16@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261213T030000Z
 DTEND:20261213T075900Z
 SUMMARY:Sumi X: American Dream Album Release Party
@@ -724,7 +577,7 @@ URL:https://tour.xosumix.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:3309da7072fee29c04d1@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261213T040000Z
 DTEND:20261213T051000Z
 SUMMARY:A Christmas Carol Goes Wrong at Ahmanson Theatre
@@ -739,7 +592,7 @@ URL:https://www.centertheatregroup.org/shows-tickets/ahmanson/2026-27/chri
 END:VEVENT
 BEGIN:VEVENT
 UID:a15e3eebe9938706125b@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261213T040000Z
 DTEND:20261213T063000Z
 SUMMARY:Salsa Navidad with Spanish Harlem Orchestra at The Soraya
@@ -753,7 +606,7 @@ URL:https://thesoraya.org/whats-on/en/spanish-harlem-orchestra-salsa-navid
 END:VEVENT
 BEGIN:VEVENT
 UID:8553d1d7ff08ef844fce@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261213T230000Z
 DTEND:20261214T010000Z
 SUMMARY:OPENSTATE_ Open Air 004 in Echo Park
@@ -764,7 +617,7 @@ URL:https://luma.com/OPEN_AIR_004
 END:VEVENT
 BEGIN:VEVENT
 UID:54d5f64c52e2a417f330@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261214T003000Z
 DTEND:20261214T023000Z
 SUMMARY:Celebración de las Artes at The Music Center
@@ -779,7 +632,7 @@ URL:https://www.laopera.org/community-learning/performances-events-for-all
 END:VEVENT
 BEGIN:VEVENT
 UID:16b61819d60942ddf57c@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261218T020000Z
 DTEND:20261218T050000Z
 SUMMARY:Haps Club Dinner at Hermanito Broadway
@@ -790,7 +643,7 @@ URL:https://luma.com/9yu9t2or
 END:VEVENT
 BEGIN:VEVENT
 UID:9f98620cb20abfae12cc@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261219T043000Z
 DTEND:20261219T063000Z
 SUMMARY:Veronica Swift at Catalina Jazz Club
@@ -801,7 +654,7 @@ URL:https://www.catalinajazzclub.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:64a47d787b2bbddd6a5c@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261220T020000Z
 DTEND:20261220T040000Z
 SUMMARY:2001: A Space Odyssey at LACMA
@@ -814,7 +667,7 @@ URL:https://www.lacma.org/event/2001-space-odyssey
 END:VEVENT
 BEGIN:VEVENT
 UID:2a28339758b857be3a5e@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261220T033000Z
 DTEND:20261220T051000Z
 SUMMARY:The Hot Sardines: Holiday Stomp
@@ -827,7 +680,7 @@ URL:https://www.broadstage.org/tickets-shows/calendar/the-hot-sardines-hol
 END:VEVENT
 BEGIN:VEVENT
 UID:d6b3cec9f468618a6486@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261220T190000Z
 DTEND:20261221T003000Z
 SUMMARY:67th Annual LA County Holiday Celebration at Dorothy Chandler Pavi
@@ -843,7 +696,7 @@ URL:https://www.musiccenter.org/tickets-free-events/tmc-arts/l-a-county-ho
 END:VEVENT
 BEGIN:VEVENT
 UID:50f0da1e659f48cb9018@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20261222T020000Z
 DTEND:20261222T030000Z
 SUMMARY:Solstice Sound Bath at LACMA
@@ -856,7 +709,7 @@ URL:https://www.lacma.org/event/solstice-sound-bath
 END:VEVENT
 BEGIN:VEVENT
 UID:de3321d5b2022e847c6a@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20270101T043000Z
 DTEND:20270101T075900Z
 SUMMARY:Poncho Sanchez New Year’s Eve
@@ -867,7 +720,7 @@ URL:https://www.catalinajazzclub.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:fd8f7ac6547d81f135f4@haps.club
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART:20270110T000000Z
 DTEND:20270110T030000Z
 SUMMARY:Cocktails with a Curator: Building Los Angeles at the Getty
