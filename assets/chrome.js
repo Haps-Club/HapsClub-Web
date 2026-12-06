@@ -1,6 +1,38 @@
 /* Footer + pop-up signup for every page that uses the shared chrome.
    Both post to the MailerLite embedded form (double opt-in) without leaving
    the page. The pop-up stays away for 7 days once closed. */
+
+/* Signup attribution: every MailerLite form on the site sends the page it was
+   on (Signup Page) and where the visit came from (Signup Source: utm_source /
+   utm_campaign, else the referring site, else "direct"). The source is kept
+   for the visit, so it survives a click from a guide to /subscribe. */
+(function () {
+  var src = '';
+  try {
+    src = sessionStorage.getItem('haps_src') || '';
+    if (!src) {
+      var q = new URLSearchParams(location.search), u = q.get('utm_source');
+      if (u) src = u + (q.get('utm_campaign') ? ' / ' + q.get('utm_campaign') : '');
+      else if (document.referrer && document.referrer.indexOf(location.host) < 0) src = new URL(document.referrer).hostname.replace(/^www\./, '');
+      else src = 'direct';
+      src = src.slice(0, 120);
+      sessionStorage.setItem('haps_src', src);
+    }
+  } catch (e) { src = src || 'unknown'; }
+  function put(form, name, value) {
+    var el = form.querySelector('input[name="' + name + '"]');
+    if (!el) { el = document.createElement('input'); el.type = 'hidden'; el.name = name; form.appendChild(el); }
+    el.value = value;
+  }
+  // Capture phase: runs before each form's own submit handler builds its FormData.
+  document.addEventListener('submit', function (ev) {
+    var f = ev.target;
+    if (!f || !f.action || f.action.indexOf('mailerlite.com') < 0) return;
+    put(f, 'fields[signup_page]', location.pathname);
+    put(f, 'fields[signup_source]', src);
+  }, true);
+})();
+
 (function () {
   var DAY = 864e5, KEY = 'haps_pop_until';
 

@@ -106,7 +106,7 @@ def rows_for(group):
 
 def build_halloween():
     url = "https://haps.club/guides/halloween-events-los-angeles/"
-    title = "Halloween Events in Los Angeles 2026: Pumpkins, Haunts and Día de los Muertos"
+    title = "Halloween Events in Los Angeles 2026: Pumpkins and Haunts"
     desc = ("Every Halloween and Día de los Muertos event in LA worth your October — pumpkin nights, "
             "cemetery screenings, haunts and the free ones — with 2026 dates checked on each official site.")
     nodes = [webpage(title, url, desc, PUB, TODAY), breadcrumb("Halloween in LA", url)]
@@ -256,7 +256,7 @@ def build_skeptic():
     url = "https://haps.club/guides/la-for-skeptics/"
     title = "Where to Take Someone Who Says They Don't Like LA"
     desc = ("Ten places that change a visitor's mind about Los Angeles — the Getty, the canals, "
-            "a Malibu farm stand, the Bowl — with the timing and parking that make them work.")
+            "a Malibu farm stand, the Bowl — with timing and parking that make them work.")
     from build_guides import stop, route
     nodes = [webpage(title, url, desc, PUB, TODAY), breadcrumb("LA for skeptics", url),
              itemlist("Where to take an LA skeptic", url,
@@ -285,7 +285,7 @@ NEW_GUIDES = [
  ("/guides/supper-clubs-los-angeles/","food","Westside &amp; citywide · dinner","Supper Clubs &amp; Chef's Tables in LA",
   "Long tables, matched dinners and eight-seat counters — how each one books and which are worth it."),
  ("/guides/la-for-skeptics/","beach","Westside first · ten stops","Where to Take Someone Who Says They Don't Like LA",
-  "Ten places that change a visitor's mind, with the timing and parking that make them work."),
+  "Ten places that change a visitor's mind, with timing and parking that make them work."),
 ]
 
 if __name__ == "__main__":
