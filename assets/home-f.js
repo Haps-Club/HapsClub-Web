@@ -5,6 +5,16 @@
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return [].slice.call((r || document).querySelectorAll(s)); };
 
+  // Ended events leave the page right away (data-e = end time, Pacific), without waiting for the next rebuild
+  try {
+    var pt = {};
+    new Intl.DateTimeFormat('en-US', { timeZone: 'America/Los_Angeles', hourCycle: 'h23', year: 'numeric',
+      month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', second: '2-digit' })
+      .formatToParts(new Date()).forEach(function (x) { pt[x.type] = x.value; });
+    var nowPT = pt.year + pt.month + pt.day + 'T' + pt.hour + pt.minute + pt.second;
+    $$('[data-e]').forEach(function (el) { if (el.dataset.e < nowPT) el.parentNode.removeChild(el); });
+  } catch (err) {}
+
   // Filters: category + neighborhood
   var cat = 'All', area = 'all';
   var rows = $$('.row'), cchips = $$('.chip[data-f]'), achips = $$('.chip[data-area]');

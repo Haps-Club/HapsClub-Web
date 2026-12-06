@@ -150,6 +150,13 @@ def sort_key(x):
 
 
 # ---------- components ----------
+def end_attr(x):
+    """data-e="YYYYMMDDTHHMMSS" (Pacific): home-f.js hides the item once this passes,
+    so an ended event never waits for the next rebuild."""
+    end = x.get("ends") or (x["starts"][:8] + "T235959" if x.get("starts") else "")
+    return f' data-e="{e(end)}"' if end else ""
+
+
 def lead_card(x):
     when = x.get("when") or x.get("meta", "").split(" · ")[0]
     rows = []
@@ -169,7 +176,7 @@ def lead_card(x):
         big = f"{int(s[4:6])}.{int(s[6:8])}"
     going = f'<span class="going mono">&#9679; {e(x["going"])}</span>' if x.get("going") else ""
     return f'''
-    <a class="lead-ev rv" href="{e(x.get('link'))}" target="_blank" rel="noopener">
+    <a class="lead-ev rv"{end_attr(x)} href="{e(x.get('link'))}" target="_blank" rel="noopener">
       <div class="l">
         <span class="pill mono">&#9829; Hosted by Haps&nbsp;Club</span>
         <h3>{nb(re.sub(r'^Haps[  ]Club ', '', x.get('title','')))}</h3>
@@ -191,7 +198,7 @@ def card(x, n):
     price_html = f'<b class="free">{e(price)}</b>' if is_free(x) else f"<b>{e(price)}</b>"
     num = f'<div class="n">{n:02d}</div>' if n else ""
     return f'''
-      <a class="card {cls} rv" href="{e(x.get('link'))}" target="_blank" rel="noopener">
+      <a class="card {cls} rv"{end_attr(x)} href="{e(x.get('link'))}" target="_blank" rel="noopener">
         {num}
         <div class="mono k">{e(when) if not n else kicker}</div>
         <h3>{nb(x.get('title'))}</h3>
@@ -218,7 +225,7 @@ def row(x):
     ours = is_ours(x)
     p = e(x.get("price"))
     pcls = "p free" if is_free(x) else "p"
-    return (f'<a class="row {cls}{" ours" if ours else ""} rv" data-c="{" ".join(cats)}" data-a="{e(x.get("area") or "citywide")}" '
+    return (f'<a class="row {cls}{" ours" if ours else ""} rv" data-c="{" ".join(cats)}" data-a="{e(x.get("area") or "citywide")}"{end_attr(x)} '
             f'href="{e(x.get("link"))}" target="_blank" rel="noopener">'
             f'<div class="d">{d}<small>{e(small)}</small></div>'
             f'<div><h4>{e(x.get("title"))}</h4><div class="w">{e(x.get("where"))}</div></div>'
