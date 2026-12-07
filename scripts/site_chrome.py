@@ -161,6 +161,8 @@ def header(active="", absolute=True):
         f'width="{LOGO_W}" height="{LOGO_H}"></a>'
         f'<input class="navtog" type="checkbox" id="navtog" aria-hidden="true" tabindex="-1">'
         f'<nav>{links}</nav>'
+        f'<a class="navig" href="https://instagram.com/thehapsclub/" target="_blank" rel="noopener" aria-label="Haps Club on Instagram">'
+        f'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>'
         f'<a class="navcta" href="{sub}">Subscribe</a>'
         f'<label class="burger" for="navtog" aria-label="Open menu">'
         f'<span></span><span></span><span></span></label>'
