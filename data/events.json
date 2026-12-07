@@ -1,22 +1,7 @@
 {
-  "updated": "2026-12-06",
-  "weekLabel": "Week of Nov 30",
+  "updated": "2026-12-07",
+  "weekLabel": "Week of Dec 7",
   "featured": [
-    {
-      "title": "Haps Club Dinner at Hermanito Broadway",
-      "pill": "From $79 · Thu 12/17",
-      "tagline": "A family-style dinner with one drink included. Everyone who’s been is a fan.",
-      "meta": "Thu Dec 17 · 6–9 PM · From $79",
-      "cta": "Get tickets",
-      "link": "https://luma.com/9yu9t2or",
-      "tags": "food date",
-      "area": "westside",
-      "where": "Hermanito Broadway, 802 Broadway, Santa Monica",
-      "price": "From $79",
-      "starts": "20261217T180000",
-      "ends": "20261217T210000",
-      "lead": true
-    },
     {
       "title": "Marina del Rey Holiday Boat Parade",
       "pill": "Sat 12/12",
@@ -44,6 +29,21 @@
       "price": "Free",
       "starts": "20261213T150000",
       "ends": "20261213T170000"
+    },
+    {
+      "title": "Haps Club Dinner at Hermanito Broadway",
+      "pill": "From $79 · Thu 12/17",
+      "tagline": "A family-style dinner with one drink included. Everyone who’s been is a fan.",
+      "meta": "Thu Dec 17 · 6–9 PM · From $79",
+      "cta": "Get tickets",
+      "link": "https://luma.com/9yu9t2or",
+      "tags": "food date",
+      "area": "westside",
+      "where": "Hermanito Broadway, 802 Broadway, Santa Monica",
+      "price": "From $79",
+      "starts": "20261217T180000",
+      "ends": "20261217T210000",
+      "lead": true
     }
   ],
   "events": [
@@ -256,126 +256,6 @@
       "starts": "20261128T173000",
       "ends": "20261219T235900",
       "addr": "3800 Homer St, Los Angeles, CA 90031"
-    },
-    {
-      "title": "Makers Market at Craft Contemporary",
-      "month": "DEC",
-      "day": "4",
-      "cat": "Culture",
-      "tags": "culture",
-      "area": "midcity",
-      "where": "Craft Contemporary, Miracle Mile",
-      "price": "$12, Sun pay-what-you-wish",
-      "link": "https://www.craftcontemporary.org/",
-      "tagline": "LA makers in the courtyard: ceramics, jewelry, textiles. Preview Friday, shopping Sat–Sun.",
-      "starts": "20261204T110000",
-      "ends": "20261206T170000",
-      "addr": "5814 Wilshire Blvd"
-    },
-    {
-      "title": "Simply Beethoven with Dudamel at Walt Disney Concert Hall",
-      "month": "DEC",
-      "day": "4",
-      "cat": "Music",
-      "tags": "music culture date",
-      "area": "dtla",
-      "where": "Walt Disney Concert Hall, Downtown",
-      "price": "Tickets",
-      "link": "https://www.laphil.com/events/instances/f9b5t07p/2026-12-04/simply-beethoven-eroica-and-piano-concerto-no-1-with-dudamel",
-      "tagline": "Dudamel conducts the Eroica; Rudolf Buchbinder plays a different piano concerto each day. Fri and Sat 8 PM, Sun 2 PM.",
-      "starts": "20261204T200000",
-      "ends": "20261206T160000",
-      "addr": "111 S Grand Ave, Los Angeles, CA 90012"
-    },
-    {
-      "title": "Abbot Kinney Holiday Stroll",
-      "month": "DEC",
-      "day": "6",
-      "cat": "Outdoors",
-      "tags": "outdoors date",
-      "area": "westside",
-      "where": "Abbot Kinney Blvd, Venice",
-      "price": "Details",
-      "link": "https://www.abbotkinneyblvd.com/blog/2026-holiday-stroll",
-      "tagline": "Santa, carolers, in-store events and sales along the boulevard, plus kids’ crafts in The Brig lot. Sunday, 11 AM to 7 PM.",
-      "starts": "20261206T110000",
-      "ends": "20261206T190000",
-      "addr": "Abbot Kinney Blvd, Venice, CA 90291"
-    },
-    {
-      "title": "Hanukkah Festival at the Skirball",
-      "month": "DEC",
-      "day": "6",
-      "cat": "Culture",
-      "tags": "culture",
-      "area": "westside",
-      "where": "Skirball Cultural Center, Sepulveda Pass",
-      "price": "$23 adults",
-      "link": "https://www.skirball.org/programs/hanukkah-festival",
-      "tagline": "The Skirball’s annual Hanukkah festival runs noon to 5 PM on a Sunday. Parking on site is free.",
-      "starts": "20261206T120000",
-      "ends": "20261206T170000",
-      "addr": "2701 N Sepulveda Blvd, Los Angeles, CA 90049"
-    },
-    {
-      "title": "Call It Evil: Susan Neiman and Paul Holdengräber at the Wende",
-      "month": "DEC",
-      "day": "6",
-      "cat": "Culture",
-      "tags": "culture free",
-      "area": "westside",
-      "where": "Wende Museum Community Center, Culver City",
-      "price": "RSVP",
-      "link": "https://wendemuseum.org/event/call-it-evil-susan-neiman-and-paul-holdengraber-in-conversation/",
-      "tagline": "The philosopher talks about her new book with Paul Holdengräber, then a reception. RSVP; seats are first come.",
-      "starts": "20261206T140000",
-      "ends": "20261206T160000",
-      "addr": "10858 Culver Blvd, Culver City, CA 90230"
-    },
-    {
-      "title": "Huguette Caland: A Life in a Few Lines at the Hammer",
-      "month": "DEC",
-      "day": "6",
-      "cat": "Culture",
-      "tags": "culture free date",
-      "area": "westside",
-      "where": "Hammer Museum, Westwood",
-      "price": "Free",
-      "link": "https://hammer.ucla.edu/programs-events/2026/huguette-caland-life-few-lines-and-other-twists-and-turns",
-      "tagline": "Curator Hannah Feldman on the line in Huguette Caland’s work, then walk the retrospective. 2 PM, free, seats at the box office.",
-      "starts": "20261206T140000",
-      "ends": "20261206T153000",
-      "addr": "10899 Wilshire Blvd, Los Angeles, CA 90024"
-    },
-    {
-      "title": "Joseph Wright of Derby: Painter and Draftsman at the Getty",
-      "month": "DEC",
-      "day": "6",
-      "cat": "Culture",
-      "tags": "culture free",
-      "area": "westside",
-      "where": "Getty Center, Brentwood",
-      "price": "Free, reserve",
-      "link": "https://www.getty.edu/calendar/derby-painter-draftsman/",
-      "tagline": "A Sunday talk on the painter of candlelit scenes. Free, but book a ticket; it doubles as your Getty entry.",
-      "starts": "20261206T160000",
-      "ends": "20261206T173000",
-      "addr": "1200 Getty Center Dr, Los Angeles, CA 90049"
-    },
-    {
-      "title": "Corre Larkin: Season to Taste at Zibby’s Bookshop",
-      "month": "DEC",
-      "day": "6",
-      "cat": "Food",
-      "tags": "food culture free",
-      "area": "westside",
-      "where": "Zibby’s Bookshop, Santa Monica",
-      "price": "RSVP",
-      "link": "https://www.eventbrite.com/e/corre-larkin-celebrates-instant-1-nyt-bestseller-season-to-taste-tickets-2004316008135",
-      "tagline": "The cookbook author in conversation with Kristen James, with bites from the book by O&V California.",
-      "starts": "20261206T160000",
-      "ends": "20261206T170000",
-      "addr": "1113 Montana Ave, Santa Monica, CA 90403"
     },
     {
       "title": "Canto Ostinato at the Marciano Art Foundation",
@@ -808,6 +688,20 @@
       "addr": "135 N Grand Ave, Los Angeles, CA 90012"
     },
     {
+      "title": "Purpose at Geffen Playhouse",
+      "month": "DEC",
+      "day": "20",
+      "cat": "Culture",
+      "tags": "culture date",
+      "area": "westside",
+      "where": "Geffen Playhouse, Westwood",
+      "price": "Tickets",
+      "link": "https://www.geffenplayhouse.org/shows/purpose/",
+      "tagline": "The original Broadway cast in Branden Jacobs-Jenkins’ Pulitzer and Tony winner. Los Angeles premiere, through Dec 20.",
+      "ends": "20261220T235900",
+      "addr": "10886 Le Conte Ave, Los Angeles, CA 90024"
+    },
+    {
       "title": "Solstice Sound Bath at LACMA",
       "month": "DEC",
       "day": "21",
@@ -821,6 +715,20 @@
       "starts": "20261221T180000",
       "ends": "20261221T190000",
       "addr": "5905 Wilshire Blvd, Los Angeles, CA 90036"
+    },
+    {
+      "title": "Holly Jolly Christmas Bar at 3rd Base",
+      "month": "DEC",
+      "day": "27",
+      "cat": "Food",
+      "tags": "food date",
+      "area": "hollywood",
+      "where": "3rd Base, Hollywood",
+      "price": "Tickets from $20.35",
+      "link": "https://3rdbasehollywood.com/",
+      "tagline": "Christmas pop-up bar at 3rd Base on Cahuenga, 21 and over, through December 27.",
+      "ends": "20261227T235900",
+      "addr": "1562 N Cahuenga Blvd, Hollywood, CA 90028"
     },
     {
       "title": "Poncho Sanchez New Year’s Eve",
@@ -852,34 +760,6 @@
       "addr": "1200 Getty Center Dr, Los Angeles, CA 90049"
     },
     {
-      "title": "Purpose at Geffen Playhouse",
-      "month": "DEC",
-      "day": "20",
-      "cat": "Culture",
-      "tags": "culture date",
-      "area": "westside",
-      "where": "Geffen Playhouse, Westwood",
-      "price": "Tickets",
-      "link": "https://www.geffenplayhouse.org/shows/purpose/",
-      "tagline": "The original Broadway cast in Branden Jacobs-Jenkins’ Pulitzer and Tony winner. Los Angeles premiere, through Dec 20.",
-      "ends": "20261220T235900",
-      "addr": "10886 Le Conte Ave, Los Angeles, CA 90024"
-    },
-    {
-      "title": "Holly Jolly Christmas Bar at 3rd Base",
-      "month": "DEC",
-      "day": "27",
-      "cat": "Food",
-      "tags": "food date",
-      "area": "hollywood",
-      "where": "3rd Base, Hollywood",
-      "price": "Tickets from $20.35",
-      "link": "https://3rdbasehollywood.com/",
-      "tagline": "Christmas pop-up bar at 3rd Base on Cahuenga, 21 and over, through December 27.",
-      "ends": "20261227T235900",
-      "addr": "1562 N Cahuenga Blvd, Hollywood, CA 90028"
-    },
-    {
       "title": "Enchanted: Forest of Light at Descanso Gardens",
       "month": "JAN",
       "day": "9",
@@ -892,6 +772,20 @@
       "tagline": "The night light walk turns 10: the Ancient Forest, a new laser show with a snowfall finale, and giant koi. Through Jan 9.",
       "ends": "20270109T235900",
       "addr": "1418 Descanso Dr, La Cañada Flintridge, CA 91011"
+    },
+    {
+      "title": "Paul R. Williams: Architecture Across the Color Line at the Getty",
+      "month": "DEC",
+      "day": "15",
+      "cat": "Culture",
+      "tags": "culture free date",
+      "area": "westside",
+      "where": "Getty Center, Brentwood",
+      "price": "Free",
+      "link": "https://www.getty.edu/exhibitions/paul-r-williams/",
+      "tagline": "The public debut of the Los Angeles architect’s archive, from Black Los Angeles churches to civic buildings. Free, parking extra.",
+      "ends": "20270314T183000",
+      "addr": "1200 Getty Center Dr, Los Angeles, CA 90049"
     },
     {
       "title": "Matilda’s",
@@ -1439,34 +1333,6 @@
       "tagline": "The smashburger counter’s West Adams location. Open daily, 11 to 9 on weekdays, 9 to 9 on weekends.",
       "addr": "3701 W Jefferson Blvd, Los Angeles, CA 90016",
       "added": "2026-11-22"
-    },
-    {
-      "title": "Last weekend: Pablo Picasso: Portraits in Disguise at LACMA",
-      "month": "DEC",
-      "day": "6",
-      "cat": "Culture",
-      "tags": "culture date",
-      "area": "midcity",
-      "where": "LACMA, Miracle Mile",
-      "price": "Tickets",
-      "link": "https://www.lacma.org/art/exhibition/pablo-picasso-portraits-disguise",
-      "tagline": "LACMA’s Picasso portrait show in BCAM closes Sunday. Last chance this weekend.",
-      "ends": "20261206T190000",
-      "addr": "5905 Wilshire Blvd, Los Angeles, CA 90036"
-    },
-    {
-      "title": "Paul R. Williams: Architecture Across the Color Line at the Getty",
-      "month": "DEC",
-      "day": "15",
-      "cat": "Culture",
-      "tags": "culture free date",
-      "area": "westside",
-      "where": "Getty Center, Brentwood",
-      "price": "Free",
-      "link": "https://www.getty.edu/exhibitions/paul-r-williams/",
-      "tagline": "The public debut of the Los Angeles architect’s archive, from Black Los Angeles churches to civic buildings. Free, parking extra.",
-      "ends": "20270314T183000",
-      "addr": "1200 Getty Center Dr, Los Angeles, CA 90049"
     }
   ],
   "archive": [
