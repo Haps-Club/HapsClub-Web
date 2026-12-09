@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-09",
   "weekLabel": "Week of Dec 7",
   "featured": [
     {
@@ -29,6 +29,21 @@
       "price": "Free",
       "starts": "20261213T150000",
       "ends": "20261213T170000"
+    },
+    {
+      "title": "Haps Club Happy Hour at STOA Marina del Rey",
+      "pill": "Free · Tonight",
+      "tagline": "Drinks, bites and new people at STOA, the wine bar and market in the Marina. Come straight from work.",
+      "meta": "Wed Dec 9 · 5–8 PM · Marina del Rey · Free with RSVP",
+      "cta": "RSVP",
+      "link": "https://luma.com/mn8psufq",
+      "tags": "food free date",
+      "area": "westside",
+      "where": "STOA, 4210 Via Marina, Marina del Rey",
+      "price": "Free",
+      "starts": "20261209T170000",
+      "ends": "20261210T070000",
+      "lead": true
     },
     {
       "title": "Haps Club Dinner at Hermanito Broadway",
@@ -568,6 +583,21 @@
       "starts": "20261213T163000",
       "ends": "20261213T183000",
       "addr": "135 N Grand Ave, Los Angeles, CA 90012"
+    },
+    {
+      "title": "Haps Club Happy Hour at STOA Marina del Rey",
+      "tags": "food free date",
+      "area": "westside",
+      "where": "STOA, 4210 Via Marina, Marina del Rey",
+      "price": "Free",
+      "link": "https://luma.com/mn8psufq",
+      "tagline": "Drinks, bites and new people at STOA, the wine bar and market in the Marina. Come straight from work.",
+      "starts": "20261209T170000",
+      "ends": "20261210T070000",
+      "month": "DEC",
+      "day": "9",
+      "cat": "Food",
+      "lead": true
     },
     {
       "title": "Haps Club Dinner at Hermanito Broadway",
