@@ -210,47 +210,6 @@ DESCRIPTION:Runs Dec 7 - Dec 14. Monday Evening Concerts: ECHOI plays Sime
 URL:https://www.mondayeveningconcerts.org/canto-ostinato
 END:VEVENT
 BEGIN:VEVENT
-UID:a253e8549816edf9c48e@haps.club
-DTSTAMP:20261207T000000Z
-DTSTART:20261208T030000Z
-DTEND:20261208T050000Z
-SUMMARY:Canadian Brass Holiday Extravaganza at Zipper Hall
-LOCATION:Zipper Hall\, Colburn School\, Downtown\, 200 S Grand Ave\, Los A
- ngeles\, CA 90012
-DESCRIPTION:The Grammy-winning brass quintet’s holiday show\, joined thi
- s year by Colburn Conservatory students. Monday at 7. Price: From $60.\nh
- ttps://colburnschool.edu/calendar/events/canadian-brass-holiday-extravaga
- nza-2/
-URL:https://colburnschool.edu/calendar/events/canadian-brass-holiday-extra
- vaganza-2/
-END:VEVENT
-BEGIN:VEVENT
-UID:0dee12e295b6c4141f33@haps.club
-DTSTAMP:20261207T000000Z
-DTSTART:20261208T030000Z
-DTEND:20261208T050000Z
-SUMMARY:Kate Flannery at Book Soup
-LOCATION:Book Soup\, West Hollywood\, 8818 Sunset Blvd\, West Hollywood\, 
- CA 90069
-DESCRIPTION:Meredith from The Office signs her comedy memoir about getting
-  her big break at forty. Ticketed\, 7 PM Price: Tickets.\nhttps://booksou
- p.com/event/2026-12-07/kate-flannery
-URL:https://booksoup.com/event/2026-12-07/kate-flannery
-END:VEVENT
-BEGIN:VEVENT
-UID:0892d05a73dc8811b7f4@haps.club
-DTSTAMP:20261207T000000Z
-DTSTART:20261208T033000Z
-DTEND:20261208T060000Z
-SUMMARY:Once Upon a Time in Harlem at the Hammer
-LOCATION:Hammer Museum\, Westwood\, 10899 Wilshire Blvd\, Los Angeles\, CA
-  90024
-DESCRIPTION:William Greaves’s footage of a 1972 gathering of Harlem Rena
- issance figures. Director David Greaves talks after. 7:30 PM. Price: $20.
- \nhttps://hammer.ucla.edu/programs-events/2026/once-upon-time-harlem
-URL:https://hammer.ucla.edu/programs-events/2026/once-upon-time-harlem
-END:VEVENT
-BEGIN:VEVENT
 UID:3a9d851b0e8ab02f625d@haps.club
 DTSTAMP:20261207T000000Z
 DTSTART:20261209T020000Z
