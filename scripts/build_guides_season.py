@@ -33,7 +33,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://haps.club"
 PUB = "2026-11-23"
 SEASON = "2026"                    # the holiday season the dates below belong to
-CHECKED_HOLIDAY = "23 November 2026"
+CHECKED_HOLIDAY = "10 December 2026"
 CHECKED_DATING = "23 November 2026"
 TODAY = datetime.date.today().isoformat()
 
@@ -75,15 +75,14 @@ LIGHTS = [
   "from $10 a person · dark Thanksgiving and Dec 24, 25 and 31 · weekends sell out.",
   "park", "https://griffithparktrainrides.com/holiday-lights-train-ride/", [("From $10", "cat")], None),
  ("ticketed", "Tinker Bell's Neverland, South Coast Botanic Garden",
-  "Palos Verdes · Nov 13, 2026 to Jan 3, 2027 · 5:30–8:30pm · closed Thanksgiving and Christmas Day · "
+  "Palos Verdes · Nov 13, 2026 to Jan 2, 2027 · 5:30–8:30pm · closed Thanksgiving and Christmas Day · "
   "timed tickets through Fever · this year's show replaces Astra Lumina.",
   "park", "https://tinkerbellsneverland.com/los-angeles/", [("New this year", "cat")],
-  ("2026-11-13", "2027-01-03", "South Coast Botanic Garden", "Palos Verdes Peninsula", False)),
+  ("2026-11-13", "2027-01-02", "South Coast Botanic Garden", "Palos Verdes Peninsula", False)),
  ("free", "Christmas Tree Lane, Altadena",
   "Santa Rosa Ave at Mariposa St · more than a hundred years of lit deodar cedars, back since the Eaton fire · "
-  "lighting ceremony Sat Dec 5, 2026 at 6pm, Winterfest craft fair 3–9pm the same day · free.",
-  "walk", "https://christmastreelane.net/events", [("Free", "free")],
-  ("2026-12-05T18:00", "2026-12-05T21:00", "Christmas Tree Lane", "Altadena", True)),
+  "lit nightly through the season since the Dec 5 lighting · free · walk it after dark.",
+  "walk", None, [("Free", "free")], None),
  ("free", "Candy Cane Lane, Woodland Hills",
   "Lubao Ave at Oxnard St, near Pierce College · about eight blocks, lit since 1952 · "
   "first Saturday in December to the first Saturday after New Year's · lights 6–10pm · free · park and walk.",
@@ -129,7 +128,7 @@ def build_lights():
              "ticketed")
     b += placelist(rows("ticketed"))
     b += sec("Free", "The streets, the harbor and the snow.",
-             ["<b>Christmas Tree Lane</b> in Altadena lost none of its cedars in the Eaton fire and the lighting on Saturday, December 5 is the best free evening of the season. Go for the craft fair in the afternoon and stay for the lights at six.",
+             ["<b>Christmas Tree Lane</b> in Altadena lost none of its cedars in the Eaton fire and it stays lit after the December 5 lighting, which makes it the best free evening walk of the season. Park on a side street and walk the length of it after six.",
               "<b>Candy Cane Lane</b> asks you to dim your headlights and drive slowly, and on a weekend you are better off parking a few blocks out and walking. The <b>Marina del Rey boat parade</b> is the Westside's one: decorated boats down the Main Channel, and Burton Chace Park fills early. The Grove's fake snow is free and it is what it is."],
              "free")
     b += placelist(rows("free"))
@@ -143,7 +142,7 @@ def build_lights():
         ["L.A. Zoo Lights", "Nov 20 – Jan 10, select nights", "From $19"],
         ["Griffith Park train", "Late Nov – Jan 3", "From $10"],
         ["Tinker Bell's Neverland", "Nov 13 – Jan 3", "Timed, via Fever"],
-        ["Christmas Tree Lane", "Lighting Sat Dec 5, 6pm", "Free"],
+        ["Christmas Tree Lane", "Nightly through the season", "Free"],
         ["Candy Cane Lane", "First Sat of Dec – first Sat after New Year's", "Free"],
         ["Marina del Rey boat parade", "Sat Dec 12, 6–8pm", "Free, parking $5–$15"]])
     b += oneline("If you only do one thing",
@@ -173,7 +172,7 @@ HOLIDAY = [
   "$22 with skates.",
   "ticket", "https://frostonfifth.com/", [("Westside", "cat")], None),
  ("stage", "The Nutcracker, Los Angeles Ballet",
-  "Royce Hall at UCLA Dec 11–13, then the Dolby Theatre in Hollywood Dec 18–27 with a live orchestra · "
+  "Royce Hall at UCLA Dec 11–13, then the Dolby Theatre in Hollywood Dec 18–27, with the live orchestra Dec 26–27 · "
   "2pm matinee on Christmas Eve · sensory-friendly show Sat Dec 26 at 2pm.",
   "music", "https://www.losangelesballet.org/2026-2027-season/the-nutcracker", [("Live orchestra", "cat")],
   ("2026-12-11", "2026-12-27", "Dolby Theatre", "Hollywood", False)),
@@ -201,7 +200,7 @@ HOLIDAY = [
   ("2026-12-12T19:00", "2026-12-13T17:30", "Saban Theatre", "Beverly Hills", False)),
  ("free", "L.A. County Holiday Celebration, Music Center",
   "Dorothy Chandler Pavilion · now Sun Dec 20, 2026, not Christmas Eve · shows at 11am and 3pm · free · "
-  "reservations open at 10am Dec 8, 9 and 10, up to four each · free parking in the Music Center garages.",
+  "the free reservations have been released, and PBS SoCal airs it on Christmas Eve · free parking in the Music Center garages.",
   "music", "https://www.pbssocal.org/press-room/the-67th-annual-l-a-county-holiday-celebration-returns-to-the-music-centers-dorothy-chandler-pavilion-on-a-new-date-and-time-plus-a-christmas-eve-broadcast-on-pbs-socal",
   [("Free", "free")],
   ("2026-12-20T11:00", "2026-12-20T16:30", "Dorothy Chandler Pavilion", "Los Angeles", True)),
@@ -288,13 +287,13 @@ NYE = [
   "beach", "https://beaches.lacounty.gov/nye/", [("Free", "free"), ("Westside", "cat")],
   ("2026-12-31T19:00", "2027-01-01T00:15", "Burton Chace Park", "Marina del Rey", True)),
  ("ticket", "A Yacht Rock NYE with Christopher Cross, LA Phil",
-  "Walt Disney Concert Hall · Thu Dec 31, 2026 from 7pm, with the Pacific Jazz Orchestra · BP Hall opens at 5:30pm · "
-  "champagne for the first 350 in · tickets from $101.",
-  "music", "https://www.laphil.com/events/a-yacht-rock-nye-with-christopher-cross", [("From $101", "cat")],
+  "Walt Disney Concert Hall · Thu Dec 31, 2026 from 7pm, with the Pacific Jazz Orchestra · Winter Wonderland in BP Hall from 6pm · "
+  "champagne for the first 350 in · tickets from $112.",
+  "music", "https://www.laphil.com/events/a-yacht-rock-nye-with-christopher-cross", [("From $112", "cat")],
   ("2026-12-31T19:00", "2026-12-31T22:30", "Walt Disney Concert Hall", "Los Angeles", False)),
  ("ticket", "New Year's Eve dinner cruise, Marina del Rey",
-  "City Cruises from Fisherman's Village, 13755 Fiji Way · board 8:30pm, sail 9pm–12:30am · buffet, DJ, a toast and the "
-  "marina fireworks from the deck · cocktail attire · from $343.97 with fees.",
+  "City Cruises from Fisherman's Village, Fiji Way · board 8:30pm, sail 9pm–12:30am · buffet, DJ, a toast and the "
+  "marina fireworks from the deck · cocktail attire · from $382.18 with fees.",
   "beach", "https://citycruises.com/tickets/marina-del-rey/marina-del-rey-new-years-eve-premier-dinner-cruise",
   [("On the water", "cat")], None),
  ("ticket", "Glitz & Glamour Masquerade, The Queen Mary",
@@ -307,14 +306,14 @@ NYE = [
   "walk", "https://tournamentofroses.com/rose-parade/", [("Free", "free")],
   ("2027-01-01T08:00", "2027-01-01T10:00", "Colorado Boulevard", "Pasadena", True)),
  ("day", "Rose Bowl Game, Pasadena",
-  "Fri Jan 1, 2027 · a College Football Playoff quarterfinal this year · teams and kickoff are set on Selection Day in early December.",
+  "Fri Jan 1, 2027 · a College Football Playoff quarterfinal: Wake Forest against a first-round winner · check the Rose Bowl's own site for kickoff.",
   "ticket", "https://rosebowlgame.com/news/2026/2/3/general-cfp-announces-2026-and-2027-playoff-sites-rose-bowl-game-to-be-quarterfinal.aspx",
   [("Quarterfinal", "cat")], None),
  ("day", "First Day Hikes, California State Parks",
   "Fri Jan 1, 2027 · free guided hikes across the state parks, park day-use or parking fees may apply · the parks taking part are on the state's map.",
   "park", "https://www.parks.ca.gov/?page_id=30737", [("Free", "free")], None),
  ("day", "New Year's Day brunch cruise, Marina del Rey",
-  "City Cruises · board 10:30am, sail 11am–1pm · brunch buffet and mimosas · from $134.94.",
+  "City Cruises · board 10:30am, sail 11am–1pm · brunch buffet and mimosas · from $98.14, fees included.",
   "beach", "https://citycruises.com/tickets/marina-del-rey/marina-del-rey-new-years-day-premier-brunch-cruise",
   [("Slow start", "cat")], None),
 ]
@@ -344,7 +343,7 @@ def build_nye():
     b += intro(["Most New Year's Eve advice in Los Angeles is a list of bars charging two hundred dollars for an open bar you will not use. The better nights are the ones where a lot of people stand in the same place at midnight, and in this city two of the best of those are free.",
                 "Times and prices were read on each organiser's own page. A lot of venues had not posted their New Year's plans when we checked, so this page gets re-checked through December."])
     b += sec("Free", "The two countdowns worth going to.",
-             ["<b>NYELA at Grand Park</b> is the city's own party: a free stage downtown, projections on City Hall at midnight, and a crowd that takes the train in. The lineup for this year was not up yet.",
+             ["<b>NYELA at Grand Park</b> is the city's own party: a free stage downtown, projections on City Hall at midnight, and a crowd that takes the train in. This year's Countdown Stage has Ceci Bastida, BARDO, Ruby Ibarra, Las Cafeteras and Quitapenas, and the countdown goes up on City Hall at 11:55pm. Rain or shine.",
               "On the Westside, <b>Marina del Rey</b> does a free glow party at Burton Chace Park and launches fireworks off the south jetty at 11:59pm. You can see them from most of the marina, so a walk along the water works as well as a spot in the park."],
              "free")
     b += placelist(rows("free"))

@@ -31,7 +31,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://haps.club"
 PUB = "2026-11-04"
 CHECKED_MUSEUMS = "4 November 2026"
-CHECKED_HIKES = "4 November 2026"
+CHECKED_HIKES = "10 December 2026"
 TODAY = datetime.date.today().isoformat()
 
 
@@ -135,7 +135,7 @@ def build_museums():
     b += live_block("tags:culture", "", 4, "Museums and culture this week",
         "Refreshed every day from the same list that runs on the homepage.", "Culture this week", cat="museum")
     b += morelinks([("Free museum days →", "/guides/free-museum-days-los-angeles/"),
-                    ("Fall hikes →", "/guides/fall-hikes-los-angeles/"),
+                    ("Hikes, open and closed →", "/guides/fall-hikes-los-angeles/"),
                     ("All guides →", "/guides/")])
     b += FOOT
     w("guides/best-museums-los-angeles/index.html", b)
@@ -156,7 +156,7 @@ HIKES = [
   "Open with some restricted services · day use $12 · Sycamore Canyon parking 8am–10pm, the beach and La Jolla Canyon lots 8am to sunset · more than 70 miles of trails in the park.",
   "park", "https://www.parks.ca.gov/?page_id=630", [("State park", "cat")]),
  ("open", "Angeles National Forest, Eaton-fire trails that reopened",
-  "Sunset Ridge, Dawn Mine, Tom Sloane and Bear Canyon trails are open again, and so is the Mount Wilson Trail out of Sierra Madre · the road up to Sunset Ridge is closed to cars until fall 2026, so check before you drive.",
+  "Sunset Ridge, Dawn Mine, Tom Sloane and Bear Canyon trails are open again, and so is the Mount Wilson Trail out of Sierra Madre · the road up to Sunset Ridge (Chaney Trail Road) was due to reopen to cars in fall 2026, but no reopening has been posted, so plan to walk in from the bottom · give these burn-scar slopes a day or two after heavy rain.",
   "park", "https://trails.lacounty.gov/Alert/4270/eaton-fire-closures-and-palisades-fire-closures", [("Reopened", "cat")]),
 ]
 
@@ -173,29 +173,29 @@ CLOSED = [
 
 def build_hikes():
     url = f"{SITE}/guides/fall-hikes-los-angeles/"
-    title = "Fall Hikes in Los Angeles: What's Open and What's Closed"
-    desc = ("Fall hikes in Los Angeles that are open right now, the popular trails still closed after "
-            "the fires, and how red flag closures work. Checked against official park notices.")
-    nodes = [webpage(title, url, desc, PUB, TODAY), breadcrumb("Fall hikes", url),
-             {"@type": "ItemList", "name": "Fall hikes in Los Angeles that are open", "url": url,
+    title = "Hikes in Los Angeles This Winter: What's Open and What's Closed"
+    desc = ("Hikes in Los Angeles that are open this winter, the popular trails still closed after "
+            "the fires, and what rain and red flag days close. Checked against official park notices.")
+    nodes = [webpage(title, url, desc, PUB, TODAY), breadcrumb("Hikes", url),
+             {"@type": "ItemList", "name": "Hikes in Los Angeles that are open", "url": url,
               "numberOfItems": len(HIKES), "itemListOrder": "https://schema.org/ItemListUnordered",
               "itemListElement": [{"@type": "ListItem", "position": i,
                                    "item": {"@type": "Park", "name": h[1], "url": h[4]}}
                                   for i, h in enumerate(HIKES, 1)]}]
     b = head(title, desc, url, ld(nodes))
-    b += ghero("Los Angeles &middot; fall", "Fall hikes in LA, <em>and which are closed</em>",
-               "Five that are open, the trails still closed, and the one rule that shuts the whole range.")
+    b += ghero("Los Angeles &middot; winter", "Hikes in LA this winter, <em>and which are closed</em>",
+               "Five that are open, the trails still closed, and what rain and red flag days shut.")
     b += facts([("Open and checked", "5 places"), ("Still closed", "Eaton Canyon to 2027"),
-                ("Biggest fall risk", "Red flag days"), ("Checked", CHECKED_HIKES)])
+                ("Biggest winter risk", "Rain, then red flags"), ("Checked", CHECKED_HIKES)])
     b += jump([("Red flag days", "redflag", "clock"), ("Open", "open", "park"),
                ("Closed", "closed", "map"), ("This week", "this-week", "ticket")])
-    b += intro(["Fall is the best hiking weather in Los Angeles and also the season the mountains close. Santa Ana winds bring red flag days, and since the fires a long list of the famous trails has stayed shut.",
+    b += intro(["Winter is good hiking weather in Los Angeles: cool, clear after a storm, and the falls in Solstice Canyon and Point Mugu run after real rain. Red flag days still happen, burn-scar slopes are risky for a day or two after heavy rain, and since the fires a long list of the famous trails has stayed shut.",
                 "A list written before the fires can send you to a trail that is shut. This page names what is open, what is not, and where to check on the morning."])
     b += sec("The rule that closes everything", "On a red flag day, the Santa Monica Mountains close.",
              ["When the National Weather Service issues a Red Flag Warning for the Los Angeles and Oxnard area, the state parks, the National Park Service, the Santa Monica Mountains Conservancy and the MRCA close their trails, backcountry and parking lots. It applies to the whole day, and decisions usually come the day before.",
               "Beaches are generally not closed. Not every closed area is signed or gated, so check the managing agency's site or the NWS fire weather forecast before you drive out. "
               + a("https://home.nps.gov/samo/learn/management/park-closures-during-red-flag-warnings.htm", "The agencies' closure page is here") + ".",
-              "The other fall catch is daylight. After the clocks change in early November the sun sets around five, and the Point Mugu beach and canyon lots close at sunset. Start by two."],
+              "The other winter catch is daylight. The sun sets around five, and the Point Mugu beach and canyon lots close at sunset. Start by two."],
              "redflag")
     b += sec("Open, and worth it", "Five that are open as of the check date.",
              ["Griffith Park is the easy answer, with trailheads you can reach without a long drive. Temescal Gateway is back after nearly a year and a half. Solstice Canyon and Point Mugu are the two to drive for."],
@@ -225,8 +225,8 @@ NEW_GUIDES = [
  ("/guides/best-museums-los-angeles/", "museum", "Citywide · checked on each museum's site", "Best Museums in Los Angeles",
   "Eleven worth the drive, sorted by mood, with what is free, which day each is closed and what it costs.",
   "monthly", "0.8"),
- ("/guides/fall-hikes-los-angeles/", "park", "Citywide · checked against park notices", "Fall Hikes in Los Angeles",
-  "What is open, what is still closed after the fires, and how red flag closures work.",
+ ("/guides/fall-hikes-los-angeles/", "park", "Citywide · checked against park notices", "Hikes in Los Angeles This Winter",
+  "What is open, what is still closed after the fires, and what rain and red flag days close.",
   "weekly", "0.8"),
 ]
 
@@ -280,8 +280,8 @@ def crosslink():
     """One-line 'Best museums' / 'Fall hikes' links on sibling guides (idempotent)."""
     adds = {"guides/free-museum-days-los-angeles/index.html": [("Best museums →", "/guides/best-museums-los-angeles/")],
             "guides/la-for-skeptics/index.html": [("Best museums →", "/guides/best-museums-los-angeles/"),
-                                                  ("Fall hikes →", "/guides/fall-hikes-los-angeles/")],
-            "guides/free-things-to-do-in-la-this-weekend/index.html": [("Fall hikes →", "/guides/fall-hikes-los-angeles/")]}
+                                                  ("Hikes, open and closed →", "/guides/fall-hikes-los-angeles/")],
+            "guides/free-things-to-do-in-la-this-weekend/index.html": [("Hikes, open and closed →", "/guides/fall-hikes-los-angeles/")]}
     for path, links in adds.items():
         if not os.path.exists(os.path.join(ROOT, path)):
             continue
