@@ -5,8 +5,22 @@
 <link>https://haps.club/archive/</link>
 <description>Hand-picked things to do in Los Angeles, one free email every Tuesday.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 24 Nov 2026 16:00:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 16:00:00 +0000</lastBuildDate>
 <atom:link href="https://haps.club/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Wine, Boats and a Big Table</title>
+<link>https://haps.club/archive/2026-12-08-wine-boats-and-a-big-table/</link>
+<guid isPermaLink="true">https://haps.club/archive/2026-12-08-wine-boats-and-a-big-table/</guid>
+<pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+<description>Happy hour at STOA tomorrow, our dinner next Thursday, and lit-up boats on Saturday.</description>
+</item>
+<item>
+<title>Christmas Time Los Angeles Style</title>
+<link>https://haps.club/archive/2026-12-01-christmas-time-los-angeles-style/</link>
+<guid isPermaLink="true">https://haps.club/archive/2026-12-01-christmas-time-los-angeles-style/</guid>
+<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
+<description>A December dinner, a night at Eataly, and the holiday plans worth leaving the house for.</description>
+</item>
 <item>
 <title>Thank you</title>
 <link>https://haps.club/archive/2026-11-24-thank-you/</link>
@@ -202,20 +216,6 @@
 <guid isPermaLink="true">https://haps.club/archive/2026-06-09-the-garden-party/</guid>
 <pubDate>Tue, 09 Jun 2026 15:00:00 +0000</pubDate>
 <description>The longest evening of the year, and five more reasons to leave the house.</description>
-</item>
-<item>
-<title>Week of June 3</title>
-<link>https://haps.club/archive/2026-06-02-week-of-june-3/</link>
-<guid isPermaLink="true">https://haps.club/archive/2026-06-02-week-of-june-3/</guid>
-<pubDate>Tue, 02 Jun 2026 15:00:00 +0000</pubDate>
-<description>June is here, and LA has no plans to slow down.</description>
-</item>
-<item>
-<title>The Back Nine</title>
-<link>https://haps.club/archive/2026-05-24-the-back-nine/</link>
-<guid isPermaLink="true">https://haps.club/archive/2026-05-24-the-back-nine/</guid>
-<pubDate>Sun, 24 May 2026 15:00:00 +0000</pubDate>
-<description>A special edition for the back half of the long weekend.</description>
 </item>
 </channel>
 </rss>

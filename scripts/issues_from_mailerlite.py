@@ -110,7 +110,17 @@ STOP = ("The full list is on the site", "SPONSORED")
 
 
 def is_heading(kind, cls, fs):
-    return kind == "p" and fs >= 20 and cls.split()[:1] != ["m"] and "stat" not in cls and "mega" not in cls
+    return (kind == "p" and fs >= 20 and cls.split()[:1] != ["m"] and "stat" not in cls
+            and not HEADLINE & set(cls.split()))
+
+
+HEADLINE = {"mega", "hl"}          # Design F used p.mega; the Dec 2026 weekly template uses p.t.hl
+SKIP_LINES = ("ADD TO GOOGLE CALENDAR",)
+
+
+def is_group(t):
+    """A plain sub-heading inside a section, like MUSIC / VENUES / MEET AND MINGLE."""
+    return bool(re.fullmatch(r"[A-Z][A-Z &’'+-]{2,30}", t))
 
 
 def split_trailing_link(inner):
@@ -128,20 +138,20 @@ def parse(doc, sent):
         doc = re.sub(pat, rep, doc)
     pre = re.search(r"<div[^>]*display:none[^>]*>(.*?)</div>", doc, re.S)
     dek = txt(pre.group(1)) if pre else ""
-    dm = re.search(r"\b(MONDAY|TUESDAY|WEDNESDAY|THURSDAY|FRIDAY|SATURDAY|SUNDAY)\s*·\s*([A-Z]{3})\s+(\d{1,2})\b", doc)
-    mega = re.search(r'<p[^>]*class="[^"]*\bmega\b[^"]*"[^>]*>(.*?)</p>', doc, re.S)
+    dm = re.search(r"\b(MON|TUE|WED|THU|FRI|SAT|SUN)[A-Z]*\s*·\s*([A-Z]{3})\s+(\d{1,2})\b", doc)
+    mega = re.search(r'<p[^>]*class="[^"]*\b(?:mega|hl)\b[^"]*"[^>]*>(.*?)</p>', doc, re.S)
     if not (dm and mega):
         return None
     sent_d = datetime.date.fromisoformat(sent)
     date = datetime.date(sent_d.year, MONTHS.index(dm.group(2).lower()) + 1, int(dm.group(3)))
     if abs((date - sent_d).days) > 7:                    # header month is Dec, sent in early Jan, etc.
         date = date.replace(year=sent_d.year + (1 if date < sent_d else -1))
-    if date.strftime("%A").upper() != dm.group(1):
+    if date.strftime("%a").upper() != dm.group(1):
         print(f"warning: header says {dm.group(1)} but {date} is a {date:%A}", file=sys.stderr)
     title = txt(mega.group(1)).replace(" .", ".").rstrip(".")
 
     bl = list(blocks(doc))
-    start = next(i for i, b in enumerate(bl) if "mega" in b[1]) + 1
+    start = next(i for i, b in enumerate(bl) if HEADLINE & set(b[1].split())) + 1
     stop = next((i for i in range(start, len(bl)) if txt(bl[i][3]).startswith(STOP)), len(bl))
     body = bl[start:stop]
 
@@ -153,10 +163,12 @@ def parse(doc, sent):
                 return body[j]
         return None
 
-    intro, stats, secs, label, cur, img = [], [], [], None, None, None
+    intro, stats, secs, label, cur, img, parent = [], [], [], None, None, None, ""
     for i, (kind, cls, fs, inner) in enumerate(body):
         t = txt(inner)
         mono = cls.split()[:1] == ["m"]
+        if t.upper().startswith(SKIP_LINES):
+            continue
         if kind == "img":
             if label is not None:
                 m = re.search(r'src="([^"]+)"', inner)
@@ -165,7 +177,7 @@ def parse(doc, sent):
                     img = {"src": html.unescape(m.group(1)), "alt": html.unescape(alt)}
             continue
         if mono and re.match(r"^\(\d+\)\s", t):             # (01) ONE OF OURS · THE HAPS PICK
-            label = title_case(re.sub(r"^\(\d+\)\s*", "", t))
+            label = parent = title_case(re.sub(r"^\(\d+\)\s*", "", t))
             cur, img = None, None
             continue
         if label is None:                                    # intro, plus the optional stats strip
@@ -173,13 +185,16 @@ def parse(doc, sent):
                 stats.append([t, ""])
             elif mono and stats and not stats[-1][1]:
                 stats[-1][1] = t.lower()
-            elif kind == "p" and fs >= 18:
+            elif kind == "p" and fs >= 15:                  # 15px: the grey "Last time" box
                 intro.append(clean(inner))
             continue
         if mono:
             if t.startswith("●"):                            # "● 30+ GOING" badge
                 continue
             nxt = next_real(i)
+            if is_group(t) and nxt is not None and nxt[1].split()[:1] == ["m"]:
+                label, cur, img = f"{parent} · {title_case(t)}", None, None  # (03) ... · Music
+                continue
             opens_pick = nxt is not None and is_heading(nxt[0], nxt[1], nxt[2])
             line = txt(re.sub(r"<br\s*/?>", " · ", inner))
             if cur and not opens_pick:                       # address / DRESS / TICKETS after the title
@@ -246,7 +261,8 @@ def parse(doc, sent):
         intro.append(" &middot; ".join(f"<b>{html.escape(v)}</b> {html.escape(l)}".strip() for v, l in stats))
 
     # sign-off after the sponsors: the first plain 18–20px paragraph
-    outro = [clean(h) for k, c, f, h in bl[stop:] if k == "p" and 18 <= f <= 20 and c.split()[:1] != ["m"]][:1]
+    outro = [clean(h) for k, c, f, h in bl[stop:] if k == "p" and 17 <= f <= 20 and c.split()[:1] != ["m"]
+             and not txt(h).startswith("Michael")][:2]
 
     iss = {"date": date.isoformat(), "slug": slugify(title), "title": title,
            "pretty": date.strftime("%A, %B ") + str(date.day) + date.strftime(", %Y"),
@@ -272,7 +288,7 @@ def missing(body, iss):
             continue
         t = txt(split_trailing_link(inner)[0])
         t = re.sub(r"^\(\d+\)\s*", "", t)                  # "(04) " section numbers aren't kept
-        if t.startswith("●") or len(_norm(t)) < 3:
+        if t.startswith("●") or len(_norm(t)) < 3 or t.upper().startswith(SKIP_LINES):
             continue
         if _norm(t) not in blob:
             lost.append(t)

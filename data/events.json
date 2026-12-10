@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "weekLabel": "Week of Dec 7",
   "featured": [
     {
@@ -29,21 +29,6 @@
       "price": "Free",
       "starts": "20261213T150000",
       "ends": "20261213T170000"
-    },
-    {
-      "title": "Haps Club Happy Hour at STOA Marina del Rey",
-      "pill": "Free · Tonight",
-      "tagline": "Drinks, bites and new people at STOA, the wine bar and market in the Marina. Come straight from work.",
-      "meta": "Wed Dec 9 · 5–8 PM · Marina del Rey · Free with RSVP",
-      "cta": "RSVP",
-      "link": "https://luma.com/mn8psufq",
-      "tags": "food free date",
-      "area": "westside",
-      "where": "STOA, 4210 Via Marina, Marina del Rey",
-      "price": "Free",
-      "starts": "20261209T170000",
-      "ends": "20261210T070000",
-      "lead": true
     },
     {
       "title": "Haps Club Dinner at Hermanito Broadway",
@@ -538,21 +523,6 @@
       "starts": "20261213T163000",
       "ends": "20261213T183000",
       "addr": "135 N Grand Ave, Los Angeles, CA 90012"
-    },
-    {
-      "title": "Haps Club Happy Hour at STOA Marina del Rey",
-      "tags": "food free date",
-      "area": "westside",
-      "where": "STOA, 4210 Via Marina, Marina del Rey",
-      "price": "Free",
-      "link": "https://luma.com/mn8psufq",
-      "tagline": "Drinks, bites and new people at STOA, the wine bar and market in the Marina. Come straight from work.",
-      "starts": "20261209T170000",
-      "ends": "20261210T070000",
-      "month": "DEC",
-      "day": "9",
-      "cat": "Food",
-      "lead": true
     },
     {
       "title": "Haps Club Dinner at Hermanito Broadway",
@@ -1277,34 +1247,34 @@
   ],
   "archive": [
     {
+      "date": "Dec 8, 2026",
+      "title": "Wine, Boats and a Big Table",
+      "url": "https://haps.club/archive/2026-12-08-wine-boats-and-a-big-table/"
+    },
+    {
+      "date": "Dec 1, 2026",
+      "title": "Christmas Time Los Angeles Style",
+      "url": "https://haps.club/archive/2026-12-01-christmas-time-los-angeles-style/"
+    },
+    {
       "date": "Nov 24, 2026",
       "title": "Thank you",
       "url": "https://haps.club/archive/2026-11-24-thank-you/"
     },
     {
       "date": "Nov 17, 2026",
-      "title": "Three nights of good times",
+      "title": "Three nights of good times",
       "url": "https://haps.club/archive/2026-11-17-three-nights-of-good-times/"
     },
     {
       "date": "Nov 10, 2026",
-      "title": "Jazz, all week",
+      "title": "Jazz, all week",
       "url": "https://haps.club/archive/2026-11-10-jazz-all-week/"
     },
     {
       "date": "Nov 3, 2026",
-      "title": "Party like it’s 1926",
+      "title": "Party like it’s 1926",
       "url": "https://haps.club/archive/2026-11-03-party-like-its-1926/"
-    },
-    {
-      "date": "Oct 27, 2026",
-      "title": "Costumes, candlelight, and one last seat",
-      "url": "https://haps.club/archive/2026-10-27-costumes-and-candlelight/"
-    },
-    {
-      "date": "Oct 19, 2026",
-      "title": "Close out the year with an intimate dinner and a Jazz Age party",
-      "url": "https://haps.club/archive/2026-10-19-close-out-the-year-with-an-intimate-dinner-and-a-jazz-age-party/"
     }
   ],
   "sponsor": {

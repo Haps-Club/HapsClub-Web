@@ -4,7 +4,7 @@
 
 Haps Club is independent and editorial: a real person reading the city, not an algorithmic listings feed. Every pick names its LA neighborhood and links straight to the source. Coverage spans the Eastside, Westside, Hollywood, West Hollywood, Mid-City, Downtown, and beyond. Founded and written by Michael Abraham.
 
-Updated 2026-12-09. Generated from https://haps.club/ data; times are America/Los_Angeles.
+Updated 2026-12-10. Generated from https://haps.club/ data; times are America/Los_Angeles.
 
 ## Dated picks (Week of Dec 7 onward)
 
@@ -127,14 +127,6 @@ Updated 2026-12-09. Generated from https://haps.club/ data; times are America/Lo
 - Category: Music
 - Details: https://www.mondayeveningconcerts.org/canto-ostinato
 - About: Monday Evening Concerts: ECHOI plays Simeon ten Holt’s Canto Ostinato with Tacita Dean’s film FILM. Mondays Dec 7 and 14, 7 PM.
-
-### Haps Club Happy Hour at STOA Marina del Rey
-- When: Wednesday, December 9 to Dec 10, 5:00 PM
-- Where: STOA, 4210 Via Marina, Marina del Rey (Westside)
-- Price: Free
-- Category: 
-- Details: https://luma.com/mn8psufq
-- About: Drinks, bites and new people at STOA, the wine bar and market in the Marina. Come straight from work.
 
 ### Hopscotch opens at West Harbor
 - When: Friday, December 11 to Jan 3, 11:00 AM
@@ -400,6 +392,8 @@ Updated 2026-12-09. Generated from https://haps.club/ data; times are America/Lo
 
 ## Newsletter archive
 
+- [Wine, Boats and a Big Table](https://haps.club/archive/2026-12-08-wine-boats-and-a-big-table/) (2026-12-08): Happy hour at STOA tomorrow, our dinner next Thursday, and lit-up boats on Saturday.
+- [Christmas Time Los Angeles Style](https://haps.club/archive/2026-12-01-christmas-time-los-angeles-style/) (2026-12-01): A December dinner, a night at Eataly, and the holiday plans worth leaving the house for.
 - [Thank you](https://haps.club/archive/2026-11-24-thank-you/) (2026-11-24): 25+ events, 1,500+ of you, and we’re just getting started. Plus a December dinner and your Thanksgiving week.
 - [Three nights of good times](https://haps.club/archive/2026-11-17-three-nights-of-good-times/) (2026-11-17): Happy hour Thursday, the Jazz Age Party Saturday, and dinner in December.
 - [Jazz, all week](https://haps.club/archive/2026-11-10-jazz-all-week/) (2026-11-10): Big bands in Bel Air, two jazzy tree lightings, holiday swing at BroadStage, and our 1926 party.
