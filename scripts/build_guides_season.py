@@ -230,7 +230,7 @@ def build_holiday():
                                   for i, h in enumerate(HOLIDAY, 1)]}] + events
     rows = lambda g: [place(n, d, c, u, t) for (gg, n, d, c, u, t, s) in HOLIDAY if gg == g]
     b = head(title, desc, url, ld(nodes))
-    b += ghero("Los Angeles &middot; the holidays", "The holidays in LA, <em>done properly</em>",
+    b += ghero("Los Angeles &middot; the holidays", "Holiday things to do in LA, <em>done properly</em>",
                "Two outdoor rinks, two Nutcrackers, a room of two thousand people singing Handel, and the free show that moved.")
     b += facts([("Outdoor ice", "Pershing Sq, Santa Monica"), ("Free and big", "Sun Dec 20"),
                 ("Christmas Eve", "Matinees until 2pm"), ("Checked", CHECKED_HOLIDAY)])

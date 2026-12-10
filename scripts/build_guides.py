@@ -143,6 +143,7 @@ def w(path, body):
 
 def head(title, desc, url, ld, og_type="article", active="/guides/", robots=None):
     rb = robots or "index,follow,max-image-preview:large,max-snippet:-1"
+    desc = desc.replace('"', "&quot;")       # a stray " would cut the description short
     return f'''<!doctype html>
 <html lang="en">
 <head>
@@ -262,7 +263,7 @@ def build_venice():
                  ("Gjelina","1429 Abbot Kinney Blvd",None),("San Damián","1025 Abbot Kinney Blvd",None),
                  ("Felix Trattoria","Abbot Kinney Blvd",None),("The KINN","150 Horizon Ave",None)])]
     b = head(title, desc, url, ld(nodes))
-    b += ghero("Los Angeles &middot; Westside", "Venice, walked <em>west of Lincoln</em>",
+    b += ghero("Los Angeles &middot; Westside", "Things to do in Venice, <em>west of Lincoln</em>",
                "One day, on foot, in the order that actually works.")
     b += facts([("Best time","Weekday morning"),("Cost","Free to $$$"),
                 ("How long","Half a day"),("Getting there","Park once, walk")])
@@ -413,7 +414,7 @@ def build_culver():
                 [("The Culver Steps","9300 Culver Blvd",None),("Ivy Station",None,None),
                  ("The Wende Museum","10808 Culver Blvd",None),("Helms Design Center","8745 Washington Blvd",None)])]
     b = head(title, desc, url, ld(nodes))
-    b += ghero("Los Angeles &middot; Westside","Culver City in <em>three</em> walkable pieces",
+    b += ghero("Los Angeles &middot; Westside","Things to do in Culver City, in <em>three</em> walks",
                "Downtown, Ivy Station, Helms — ten minutes apart, best done in that order.")
     b += facts([("Best time","Thursday evening"),("Cost","Free"),
                 ("Size","3 districts, 10 min apart"),("Transit","Metro E Line")])
@@ -488,7 +489,7 @@ CLOSED = [
 def build_museums():
     url = "https://haps.club/guides/free-museum-days-los-angeles/"
     title = "Free Museum Days in Los Angeles, Checked Monthly"
-    desc = ("Which LA museums are always free, which are free on set days, and which \"free\" "
+    desc = ("Which LA museums are always free, which are free on set days, and which “free” "
             "days still need a timed reservation. Re-checked against each museum's own site.")
     nodes = [webpage(title,url,desc,"2026-09-07",TODAY), breadcrumb("Free Museum Days",url),
              itemlist("Always-free museums in Los Angeles",url,

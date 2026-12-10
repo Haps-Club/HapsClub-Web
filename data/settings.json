@@ -8,5 +8,79 @@
   "feed_items": 30,
   "this_week_days": 14,
   "calendar_name": "Haps Club: what's on in Los Angeles",
-  "feed_description": "Hand-picked things to do in Los Angeles, one free email every Tuesday."
+  "feed_description": "Hand-picked things to do in Los Angeles, one free email every Tuesday.",
+  "home_guides_max": 6,
+  "home_guides": [
+    {
+      "slug": "christmas-lights-los-angeles",
+      "label": "Christmas lights, and which are free",
+      "kicker": "December",
+      "from": "11-15",
+      "until": "12-31"
+    },
+    {
+      "slug": "new-years-eve-los-angeles",
+      "label": "New Year’s Eve in LA",
+      "kicker": "Dec 31",
+      "from": "12-01",
+      "until": "01-01"
+    },
+    {
+      "slug": "holiday-things-to-do-los-angeles",
+      "label": "Holiday things to do",
+      "kicker": "December",
+      "from": "11-15",
+      "until": "12-26"
+    },
+    {
+      "slug": "things-to-do-los-angeles-january",
+      "label": "Things to do in January",
+      "kicker": "January",
+      "from": "12-20",
+      "until": "01-31"
+    },
+    {
+      "slug": "lunar-new-year-los-angeles",
+      "label": "Lunar New Year in LA",
+      "kicker": "February",
+      "from": "01-10",
+      "until": "02-21"
+    },
+    {
+      "slug": "whale-watching-los-angeles",
+      "label": "Whale watching from LA",
+      "kicker": "Dec to Apr",
+      "from": "12-01",
+      "until": "04-15"
+    },
+    {
+      "slug": "rainy-day-things-to-do-los-angeles",
+      "label": "Rainy day things to do",
+      "kicker": "Winter",
+      "from": "11-15",
+      "until": "03-31"
+    },
+    {
+      "slug": "date-ideas-los-angeles",
+      "label": "Date ideas in LA",
+      "kicker": "Any night"
+    },
+    {
+      "slug": "meet-people-los-angeles",
+      "label": "How to meet people in LA",
+      "kicker": "Any week"
+    },
+    {
+      "slug": "live-jazz-los-angeles",
+      "label": "Live jazz, club by club",
+      "kicker": "Any night"
+    },
+    {
+      "slug": "halloween-events-los-angeles",
+      "label": "Halloween in LA",
+      "kicker": "October",
+      "from": "09-15",
+      "until": "10-31"
+    }
+  ]
 }

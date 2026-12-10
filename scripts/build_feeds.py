@@ -168,7 +168,11 @@ def build_rss():
 
 # ---------- llms.txt / llms-full.txt ----------
 def pick_line(x):
-    when = x["_start"].strftime("%a %b ") + str(x["_start"].day)
+    now = datetime.datetime.now(TZ)
+    if x["_start"].date() < now.date() and x["_end"] and x["_end"].date() > now.date():
+        when = "Now, through " + x["_end"].strftime("%b ") + str(x["_end"].day)
+    else:
+        when = x["_start"].strftime("%a %b ") + str(x["_start"].day)
     bits = [when, clean(x.get("where") or ""), HOODS.get(x.get("area"), ""), clean(x.get("price") or "")]
     return f"- [{clean(x['title'])}]({x.get('link', SITE)}): " + " · ".join(b for b in bits if b)
 

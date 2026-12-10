@@ -150,6 +150,17 @@ def render_grid(events, now):
             f'<span class="stripe s-{first_tag(e)}"></span></div></a>')
     return "\n".join(out)
 
+def when_text(e, now=None):
+    """'Fri 11 Dec', or for something already running, 'Now, through 10 Jan' (never a past start date)."""
+    kind, val = label_of(e)
+    if kind != "dated":
+        return val
+    now = now or (datetime.datetime.now(LA) if LA else datetime.datetime.now())
+    end = parse_ts(e.get("ends"))
+    if val.date() < now.date() and end and end.date() > now.date():
+        return "Now, through " + end.strftime("%-d %b")
+    return val.strftime("%a %-d %b")
+
 def render_live(rows):
     """Guide live block — site.css .list / .link / .txt vocabulary."""
     if not rows:
@@ -159,8 +170,7 @@ def render_live(rows):
                 '</div></div>\n  </div>')
     out = ['  <div class="list">']
     for e in rows:
-        kind, val = label_of(e)
-        when = val.strftime("%a %-d %b") if kind == "dated" else val
+        when = when_text(e)
         bits = [b for b in (e.get("where"), e.get("price")) if b]
         detail = " &middot; ".join([esc(when)] + [esc(b) for b in bits])
         out.append(
@@ -307,6 +317,9 @@ def main():
 
         new = MARK.sub(fill, src)
         new = swap_heading(new, any(fallbacks))
+        prev = re.search(r'"dateModified": "([^"]+)"', src)
+        if prev and splice_ld(new, page_events, prev.group(1)) == src:
+            continue                      # nothing on the page changed: keep its real lastmod
         new = splice_ld(new, page_events, today)
         if new != src:
             rel = os.path.relpath(path, ROOT)

@@ -94,7 +94,7 @@ def build_museums():
                   for i, m in enumerate(MUSEUMS, 1)]}]
     rows = lambda g: [place(n, d, c, u, t) for (gg, n, d, c, u, t, _) in MUSEUMS if gg == g]
     b = head(title, desc, url, ld(nodes))
-    b += ghero("Los Angeles &middot; citywide", "Which museum, <em>for which mood</em>",
+    b += ghero("Los Angeles &middot; citywide", "Best museums in LA, <em>by mood</em>",
                "Eleven that are worth the drive, sorted by what you actually feel like doing.")
     b += facts([("Free every day", "Getty, Broad, MOCA, Hammer"), ("Closed Mondays", "Most of the art ones"),
                 ("Best first visit", "The Getty"), ("Checked", CHECKED_MUSEUMS)])

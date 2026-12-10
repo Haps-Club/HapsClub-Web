@@ -266,6 +266,27 @@ def jsonld(lead, items):
 
 
 # ---------- page ----------
+TITLE = "Things to Do in Los Angeles This Week | Haps Club"
+SETTINGS = os.path.join(REPO, "data", "settings.json")
+
+
+def home_guides(today=None):
+    """Guides shown on the homepage, from settings.json "home_guides". Each has an optional
+    MM-DD season window ("from"/"until", may wrap past New Year) so seasonal guides drop off by themselves."""
+    try:
+        cfg = json.load(open(SETTINGS, encoding="utf-8"))
+    except (OSError, ValueError):
+        return []
+    md = (today or datetime.now(timezone.utc) + timedelta(hours=-8)).strftime("%m-%d")
+    out = []
+    for g in cfg.get("home_guides", []):
+        lo, hi = g.get("from", "01-01"), g.get("until", "12-31")
+        live = lo <= md <= hi if lo <= hi else (md >= lo or md <= hi)
+        if live and os.path.exists(os.path.join(REPO, "guides", g["slug"], "index.html")):
+            out.append(g)
+    return out[: cfg.get("home_guides_max", 6)]
+
+
 def build(prune=True):
     d, now = load_and_prune(prune)
     featured = list(d.get("featured", []))
@@ -314,25 +335,38 @@ def build(prune=True):
             for a in arch)
         arch_html = f'''
   <section class="blk">
-    <div class="head"><div><div class="mono sig">(05) From the newsletter</div><h2>Recent&nbsp;issues</h2></div><a href="/archive/">All issues &rarr;</a></div>
+    <div class="head"><div><div class="mono sig">(06) From the newsletter</div><h2>Recent&nbsp;issues</h2></div><a href="/archive/">All issues &rarr;</a></div>
     <div class="issues">{items}</div>
   </section>'''
 
-    spons_html = "\n  " + sc.sponsors(d.get("sponsor"), label="(06) Sponsored by")
+    guides_html = ""
+    gl = home_guides()
+    if gl:
+        items = "".join(
+            f'<a class="iss rv" href="/guides/{e(g["slug"])}/"><span class="mono mute">{e(g.get("kicker") or "Guide")}</span><b>{nb(g["label"])}</b><span class="ar">&rarr;</span></a>'
+            for g in gl)
+        guides_html = f'''
+  <section class="blk" id="guides">
+    <div class="head"><div><div class="mono sig">(05) Guides</div><h2>Right now in&nbsp;LA</h2></div><a href="/guides/">All guides &rarr;</a></div>
+    <div class="issues">{items}</div>
+  </section>'''
+
+    spons_html = "\n  " + sc.sponsors(d.get("sponsor"), label="(07) Sponsored by")
 
     chips = "".join(f'<button class="chip{" on" if k=="All" else ""}" data-f="{k}" aria-pressed="{str(k=="All").lower()}">{k}</button>'
                     for k in ["All", "Food", "Music", "Culture", "Outdoors", "Free", "Date night"])
     areas = "".join(f'<button class="chip a{" on" if k=="all" else ""}" data-area="{k}" aria-pressed="{str(k=="all").lower()}">{v}</button>' for k, v in AREAS)
 
     css_v = _hash(os.path.join(REPO, "assets", "home-f.css"))
-    desc = "Everything worth leaving the house for in LA this week. Hand-picked, free weekly newsletter every Tuesday."
+    desc = ("Things to do in Los Angeles this week, hand-picked: dinners, live music, art and free events. "
+            "Plus a free newsletter every Tuesday.")
     page = f'''<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <script>document.documentElement.className+=" js"</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Haps Club — This Week in Los Angeles</title>
+<title>{TITLE}</title>
 <meta name="description" content="{desc}">
 <link rel="canonical" href="{SITE}/">
 <link rel="alternate" type="application/rss+xml" title="Haps Club: newsletter archive" href="https://haps.club/feed.xml">
@@ -341,7 +375,7 @@ def build(prune=True):
 <meta property="og:site_name" content="Haps Club">
 <meta property="og:locale" content="en_US">
 <meta property="og:url" content="{SITE}/">
-<meta property="og:title" content="Haps Club — This Week in Los Angeles">
+<meta property="og:title" content="{TITLE}">
 <meta property="og:description" content="{desc}">
 <meta property="og:image" content="{SITE}/assets/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -416,6 +450,7 @@ def build(prune=True):
     <div><h2>Get the Tuesday&nbsp;edit</h2><p>The best of LA, and first access to every Haps&nbsp;event.</p></div>
     <a class="btn wh" href="#join">Subscribe free &rarr;</a>
   </section>
+{guides_html}
 {arch_html}
 {spons_html}
 </main>

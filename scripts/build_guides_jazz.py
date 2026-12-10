@@ -76,7 +76,7 @@ def build():
                   for i, v in enumerate(VENUES, 1)]}]
     rows = lambda g: [place(n, d, "music", u, t) for (gg, n, d, u, t, _, _) in VENUES if gg == g]
     b = head(title, desc, url, ld(nodes))
-    b += ghero("Los&nbsp;Angeles &middot; citywide", "Live jazz, <em>by the night you want</em>",
+    b += ghero("Los&nbsp;Angeles &middot; citywide", "Live jazz in LA, <em>by the night you want</em>",
                "Seven rooms with music most nights, and what each one actually costs.")
     b += facts([("Cheapest night", "World Stage jam, $5"), ("Most nights", "The Baked Potato, nightly"),
                 ("Best first visit", "Sam First"), ("Checked", CHECKED)])

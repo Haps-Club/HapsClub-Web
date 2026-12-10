@@ -106,7 +106,7 @@ def rows_for(group):
 
 def build_halloween():
     url = "https://haps.club/guides/halloween-events-los-angeles/"
-    title = "Halloween Events in Los Angeles 2026: Pumpkins and Haunts"
+    title = "Halloween in Los Angeles: Pumpkins, Haunts and Día de los Muertos"
     desc = ("Every Halloween and Día de los Muertos event in LA worth your October — pumpkin nights, "
             "cemetery screenings, haunts and the free ones — with 2026 dates checked on each official site.")
     nodes = [webpage(title, url, desc, PUB, TODAY), breadcrumb("Halloween in LA", url)]
@@ -115,7 +115,7 @@ def build_halloween():
     season = [ev_node(n, dsc, s, e, v, loc, u, pr) for (g, n, d, c, u, t, s, e, v, loc, pr, dsc) in SPOOKY]
     b = head(title, desc, url, ld(nodes))
     b += '<script type="application/ld+json">' + ld(season) + '</script>\n'
-    b += ghero("Los Angeles &middot; October 2026", "Spooky season in LA, <em>sorted</em>",
+    b += ghero("Los Angeles &middot; October 2026", "Halloween in LA, <em>sorted</em>",
                "Pumpkins, cemetery movies, the proper haunts and Día de los Muertos. Every 2026 date checked on the official site.")
     b += facts([("Season", "Oct 2 – Nov 2"), ("Book first", "Carrie &amp; Delusion"),
                 ("Best free", "WeHo Carnaval"), ("Westside", "Mr. Bones, the Marina")])
@@ -174,7 +174,7 @@ def build_supper():
                 ("Loreto", "1991 Blake Ave", "https://www.loreto.la/omakase"),
                 ("Hayato", "1320 E 7th St", "https://www.exploretock.com/hayato")], ordered=False)]
     b = head(title, desc, url, ld(nodes))
-    b += ghero("Los Angeles &middot; Westside &amp; citywide", "Dinner with <em>strangers</em>",
+    b += ghero("Los Angeles &middot; Westside &amp; citywide", "Supper clubs in LA: dinner with <em>strangers</em>",
                "Supper clubs, long tables and the counter seats where the chef is the evening.")
     b += facts([("Cheapest in", "Timeleft"), ("Most social", "Long tables"),
                 ("Hardest seat", "Hayato"), ("Ours", "Hermanito, Santa Monica")])
@@ -280,7 +280,7 @@ def build_skeptic():
     w("guides/la-for-skeptics/index.html", b)
 
 NEW_GUIDES = [
- ("/guides/halloween-events-los-angeles/","ticket","Citywide · October 2026","Halloween Events in Los Angeles",
+ ("/guides/halloween-events-los-angeles/","ticket","Citywide · every October","Halloween Events in Los Angeles",
   "Pumpkin nights, cemetery movies, the proper haunts and Día de los Muertos, with every 2026 date checked."),
  ("/guides/supper-clubs-los-angeles/","food","Westside &amp; citywide · dinner","Supper Clubs &amp; Chef's Tables in LA",
   "Long tables, matched dinners and eight-seat counters — how each one books and which are worth it."),
