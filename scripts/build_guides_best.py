@@ -174,8 +174,8 @@ CLOSED = [
 def build_hikes():
     url = f"{SITE}/guides/fall-hikes-los-angeles/"
     title = "Hikes in Los Angeles This Winter: What's Open and What's Closed"
-    desc = ("Hikes in Los Angeles that are open this winter, the popular trails still closed after "
-            "the fires, and what rain and red flag days close. Checked against official park notices.")
+    desc = ("Hikes in Los Angeles that are open this winter, the trails still closed after the fires, "
+            "and what rain and red flag days close. Checked on park notices.")
     nodes = [webpage(title, url, desc, PUB, TODAY), breadcrumb("Hikes", url),
              {"@type": "ItemList", "name": "Hikes in Los Angeles that are open", "url": url,
               "numberOfItems": len(HIKES), "itemListOrder": "https://schema.org/ItemListUnordered",

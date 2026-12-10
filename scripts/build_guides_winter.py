@@ -208,7 +208,7 @@ def build_rainy():
     url = f"{SITE}/guides/{slug}/"
     title = "Rainy Day Things to Do in Los Angeles, Indoors and Worth It"
     desc = ("What to do in Los Angeles when it rains: free museums, repertory cinemas, a covered market, "
-            "bowling, climbing, a cooking class and a 24-hour Korean spa, checked.")
+            "bowling, climbing, a cooking class and a 24-hour spa.")
     nodes = [webpage(title, url, desc, PUB, TODAY), breadcrumb("Rainy day", url),
              {"@type": "ItemList", "name": "Rainy day things to do in Los Angeles", "url": url,
               "numberOfItems": len(RAINY), "itemListOrder": "https://schema.org/ItemListUnordered",

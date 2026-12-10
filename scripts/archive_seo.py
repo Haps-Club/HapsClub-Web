@@ -57,10 +57,15 @@ def fix(path, folder):
     src = open(path, encoding="utf-8").read()
     s = src
     wk = week_of(folder)
-    m = re.search(r"<title>(.*?)</title>", s, re.S)
+    m, new = re.search(r"<title>(.*?)</title>", s, re.S), None
     if m and MARK not in m.group(1):
         name = re.sub(r"\s*[—|-]\s*Haps Club\s*$", "", m.group(1).strip())
         new = f"{name}: {MARK} {wk}"
+        if len(html.unescape(new)) > 65:                     # long subject: keep it, shorter suffix
+            new = f"{name}, LA {wk}" if len(html.unescape(name)) + len(wk) + 5 <= 65 else f"{name} — Haps Club"
+        if new == m.group(1).strip():
+            new = None
+    if m and MARK not in m.group(1) and new:
         s = s.replace(m.group(0), f"<title>{new}</title>", 1)
         for prop in ('property="og:title"', 'name="twitter:title"'):
             s = re.sub(rf'(<meta {prop} content=")[^"]*(")', lambda x: x.group(1) + new + x.group(2), s, count=1)
@@ -69,6 +74,8 @@ def fix(path, folder):
         old = d.group(1)
         new = (old.rstrip() + (" " if old.rstrip().endswith((".", "?")) else ". ") +
                f"Things to do in Los Angeles, week of {wk}.").strip()
+        if len(html.unescape(new)) > 160:
+            new = old
         for attr in ('name="description"', 'property="og:description"', 'name="twitter:description"'):
             s = s.replace(f'<meta {attr} content="{old}"', f'<meta {attr} content="{new}"', 1)
     if 'data-rel="guides"' not in s and "</main>" in s:
