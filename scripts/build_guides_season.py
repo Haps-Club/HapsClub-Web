@@ -215,6 +215,40 @@ HOLIDAY = [
 ]
 
 
+# Christmas Day 2026 (Fri Dec 25), checked 10 December 2026 on each one's own page.
+XMAS_DAY = [
+ ("New Beverly Cinema: Duck Soup and The Cocoanuts", "7165 Beverly Blvd · Marx Brothers double feature at 2pm and 3:40pm, then a 7:30pm show.",
+  "ticket", "https://thenewbev.com/schedule/", [("Christmas afternoon", "cat")]),
+ ("Universal Studios Hollywood and CityWalk", "Park 9am–10pm, CityWalk 11am–11pm (free to walk) · the park's Holidays at Universal is included with admission.",
+  "ticket", "https://www.universalstudioshollywood.com/web/en/us/calendar-and-hours", [("Open late", "cat")]),
+ ("LA Kings Holiday Ice at L.A. LIVE", "Outdoor rink downtown, 3pm–12:30am daily through Jan 3 with no Christmas closure listed · 90-minute sessions, skates included.",
+  "ticket", "https://bucketlisters.com/experience/la-kings-holiday-ice-festival-at-la-live", [("Skate", "cat")]),
+ ("Christmas Day Mass, Cathedral of Our Lady of the Angels", "Downtown · 8am and 10am in English, 12:30pm in Spanish · all welcome.",
+  "walk", "https://files.ecatholic.com/25452/documents/2026/11/2026-COLA_Christmas_Schedule.pdf?t=1795712944000", [("Free", "free")]),
+ ("Christmas dinner at THE Blvd, Beverly Wilshire", "Three courses noon–9pm, live music noon–4pm · $195 a person, $65 for children 6–12.",
+  "food", "https://press.fourseasons.com/beverlywilshire/hotel-news/2026/festive-season", [("$195", "cat")]),
+ ("Griffith Park trails", "Open 5am–10:30pm with no holiday closure posted · the Observatory building is closed Dec 25.",
+  "park", "https://www.laparks.org/griffithpark", [("Free", "free")]),
+ ("Santa Monica Pier", "Open 6am–10pm daily · free to walk, rides and parking extra.",
+  "beach", "https://www.santamonicapier.org/faqs", [("Free", "free")]),
+]
+
+# Starting in January 2027, checked 10 December 2026.
+MEET_JANUARY = [
+ ("Silver Lake Track Club, Tuesday 7pm", "From the Red Lion Tavern, 2366 Glendale Blvd · an easy three miles around the reservoir · free, no sign-up · also Sunday 8am long runs from Makisupa on Rowena.",
+  "walk", "https://www.silverlaketrackclub.com/run-schedule", [("Free", "free")]),
+ ("UCB Improv 101", "LA sections start Jan 3–23, day and evening, at the Franklin campus and UCB Silver Lake · about two months, once a week · $500–$525.",
+  "art", "https://ucbcomedy.com/training-center/course/", [("Starts Jan 3", "cat")]),
+ ("The Groundlings: Improv for Beginners", "7280 Melrose Ave · one three-hour session, Sat Jan 2 at 1pm or Thu Jan 7 at 7pm · $55.",
+  "art", "https://purchase.groundlings.com/events?kid=86&view=list", [("$55", "cat")]),
+ ("Volo pickleball leagues", "Social 2v2 for all levels, sign up alone · Santa Monica Tue Jan 26 and Wed Jan 27, Mid City Thu Jan 28 · registration closes Jan 22.",
+  "ticket", "https://www.volosports.com/los-angeles/pickleball", [("Join alone", "cat")]),
+ ("Touchstone climbing crews", "Community nights at LA Boulders, Hollywood Boulders, Cliffs of Id and the other LA gyms · day pass $30 before 3pm on weekdays, $35 after.",
+  "park", "https://touchstoneclimbing.com/meetups", [("Weekly", "cat")]),
+]
+
+
+
 def build_holiday():
     slug = "holiday-things-to-do-los-angeles"
     url = f"{SITE}/guides/{slug}/"
@@ -235,7 +269,7 @@ def build_holiday():
                 ("Christmas Eve", "Matinees until 2pm"), ("Checked", CHECKED_HOLIDAY)])
     b += jump([("Ice skating", "skate", "ticket"), ("On stage", "stage", "music"),
                ("Sing along", "sing", "music"), ("Free", "free", "walk"),
-               ("Christmas week", "week", "clock"), ("This week", "this-week", "ticket")])
+               ("Christmas week", "week", "clock"), ("Christmas Day", "xmas", "clock"), ("This week", "this-week", "ticket")])
     b += intro(["December in Los Angeles is not short of things to do. It is short of the right ones, because the city's holiday calendar is mostly shopping centres with a tree. This is the other list: the rooms where a few hundred people turn up to do the same seasonal thing together, which is most of the point of the season.",
                 "Dates and prices were read on each organiser's own page. Christmas lights have their own guide, and so does New Year's Eve."])
     b += sec("Ice skating", "Two outdoor rinks this year.",
@@ -259,6 +293,10 @@ def build_holiday():
              ["The Pershing Square rink runs noon to 10pm every day from December 21 through January 3. On Thursday, December 24, LA Ballet has a 2pm matinee at the Dolby and A Noise Within closes its Christmas Carol at 2pm. LA Ballet picks up again on Saturday the 26th.",
               "On Christmas Day itself, check before you go: most venues on this page have not published Christmas Day hours."],
              "week")
+    b += sec("Christmas Day", "What is actually open on Friday, December 25.",
+             ["Most museums close on Christmas Day, the Getty and the Griffith Observatory among them. These are open, checked on each one's own page. The <b>New Beverly</b> has a Marx Brothers double feature in the afternoon, which is about the best way to spend Christmas in this city, and Griffith Park's trails are open from 5am for a walk before lunch."],
+             "xmas")
+    b += placelist([place(n, d, c, u, t) for (n, d, c, u, t) in XMAS_DAY])
     b += oneline("If you only do one thing",
         "Reserve the free Music Center show at 10am on December 8, then skate Pershing Square afterwards. It is a five-minute walk and the whole afternoon costs the price of the rink.")
     b += sec("What we could not verify", "Left off on purpose.",
@@ -572,7 +610,7 @@ def build_meet():
                 ("Dinner with strangers", "Haps Club, Timeleft"), ("Checked", CHECKED_DATING)])
     b += jump([("Run clubs", "run", "walk"), ("Classes", "class", "art"),
                ("Dinner", "table", "food"), ("Volunteer", "help", "park"),
-               ("Leagues and clubs", "league", "ticket"), ("This week", "this-week", "ticket")])
+               ("Leagues and clubs", "league", "ticket"), ("Starting in January", "january", "clock"), ("This week", "this-week", "ticket")])
     b += intro(["People say Los Angeles is a hard city to make friends in, and they are half right. It is spread out and everyone drives, so the chance meetings that happen on a New York sidewalk do not happen here. What works instead is repetition: one thing, at the same time every week, until the faces become names.",
                 "So this guide is mostly recurring things: weekly runs, six-week classes, monthly cleanups. Going once is a nice evening. Going four times is how you meet people. Every schedule here was read on the group's own page."])
     b += sec("Run clubs", "The fastest way in, and free.",
@@ -595,6 +633,10 @@ def build_meet():
              ["Rec leagues are not just for people who played sport in school. <b>Volo</b> lets you sign up alone and puts you on a team, and kickball is mostly an excuse for the bar afterwards. For quieter people, a monthly <b>book club</b> at Skylight gives you the same faces every month and something to talk about."],
              "league")
     b += placelist(rows("league"))
+    b += sec("Starting in January", "A new year, and nothing to drink.",
+             ["January is when classes and leagues restart, and most of them have nothing to do with a bar, which suits a dry month. The <b>Silver Lake Track Club</b> Tuesday run is free and takes no sign-up. <b>UCB</b> starts several Improv 101 sections in early January, the <b>Groundlings</b> beginner session runs on January 2 and 7, and <b>Volo</b>'s winter pickleball leagues start the last week of the month, with sign-up closing January 22. You can join all of them alone."],
+             "january")
+    b += placelist([place(n, d, c, u, t) for (n, d, c, u, t) in MEET_JANUARY])
     b += oneline("If you only do one thing",
         "Choose the one closest to where you live or work, put it in your calendar for the next four weeks, and go every time. Proximity beats the perfect group.")
     b += sec("What we could not verify", "Left off on purpose.",
