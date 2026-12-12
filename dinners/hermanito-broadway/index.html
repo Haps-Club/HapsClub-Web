@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
 <style>
-/* Standalone page: own inline style, no GA, noindex. Inverted Haps palette (matches /dinners/). Cloned from /dinners/owa/, no password gate. */
+/* Standalone page: own inline style, no GA, noindex. Meta pixel + MailerLite first-access capture added 2026-12-12. Inverted Haps palette (matches /dinners/). Cloned from /dinners/owa/, no password gate. */
 *{box-sizing:border-box;margin:0;padding:0}
 :root{
   --bg:#0b0b0c;
@@ -124,7 +124,30 @@ footer{padding:44px 0 56px;border-top:1px solid var(--line)}
   .duo{grid-template-columns:1fr}
   .ft{flex-direction:column;align-items:flex-start}
 }
-</style></head>
+
+/* email capture */
+.cap{width:100%;max-width:520px;margin:0 auto;display:flex;gap:10px;align-items:stretch}
+.cap input[type=email]{flex:1;min-width:0;font-family:var(--sans);font-size:17px;font-weight:300;color:var(--ink);background:transparent;border:1px solid #4a4a4f;border-radius:999px;padding:0 24px;height:58px;outline:none;transition:border-color .2s;-webkit-appearance:none;appearance:none}
+.cap input[type=email]::placeholder{color:var(--muted)}
+.cap input[type=email]:focus{border-color:var(--orange)}
+.cap .btn{height:58px;padding:0 28px;white-space:nowrap}
+.cap-note{font-size:13.5px;font-weight:300;color:var(--soft);max-width:460px;margin:0 auto;text-align:center}
+.cap-done{display:none;font-size:17px;font-weight:500;color:var(--ink);text-align:center;max-width:460px;margin:0 auto}
+.capw{width:100%;display:flex;flex-direction:column;align-items:center;gap:14px}
+.capw.sent .cap,.capw.sent .cap-note{display:none}.capw.sent .cap-done{display:block}
+.direct{font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--soft);text-decoration:none;border-bottom:1px solid #4a4a4f;padding-bottom:4px;transition:color .2s,border-color .2s}
+.direct:hover{color:var(--orange);border-color:var(--orange)}
+.later{margin-top:44px;padding-top:36px;border-top:1px solid var(--line)}
+.later h3{font-weight:500;font-size:clamp(20px,2.2vw,26px);letter-spacing:-.02em;margin-bottom:8px}
+.later p{color:var(--soft);font-size:15px;font-weight:300;margin-bottom:22px}
+@media(max-width:560px){.cap{flex-direction:column}.cap input[type=email]{flex:0 0 58px;width:auto;text-align:center}.cap .btn{justify-content:center}}
+</style>
+<!-- Meta Pixel (Haps Club Pixel) -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1194992990138493');fbq('track','PageView');
+</script>
+</head>
 <body>
 
 <header class="hd">
@@ -142,7 +165,15 @@ footer{padding:44px 0 56px;border-top:1px solid var(--line)}
     <h1 class="rv">Dinner at <b>Hermanito.</b></h1>
     <p class="hero-sub rv">One night on Broadway in Santa&nbsp;Monica. Tacos and small plates passed around the table, a drink in your hand, and 36 people you will be glad you&nbsp;met.</p>
     <div class="hero-cta rv">
-      <a class="btn" href="https://luma.com/9yu9t2or">Get tickets <span class="arr">&rarr;</span></a>
+      <div class="capw" id="cap-hero">
+        <form class="cap" action="https://assets.mailerlite.com/jsonp/2758867/forms/206668695183820059/subscribe" method="post" data-go="1">
+          <input type="email" name="email" placeholder="you@email.com" required autocomplete="email" inputmode="email" aria-label="Email address">
+          <button class="btn" type="submit">Get first access <span class="arr">&rarr;</span></button>
+        </form>
+        <p class="cap-note">First word on Haps&nbsp;Club dinners, plus our Tuesday email on what is worth doing in&nbsp;LA. Tickets are the next&nbsp;step.</p>
+        <p class="cap-done" role="status">You are on the list. Confirm the email we just&nbsp;sent. Taking you to tickets&nbsp;now.</p>
+      </div>
+      <a class="direct tix" href="https://luma.com/9yu9t2or">Or go straight to tickets &rarr;</a>
       <span class="mono">Thursday, Dec&nbsp;17 &nbsp;·&nbsp; 6–9&nbsp;PM</span>
     </div>
   </div>
@@ -268,6 +299,18 @@ footer{padding:44px 0 56px;border-top:1px solid var(--line)}
       </div>
       <a class="btn" href="https://luma.com/9yu9t2or">Get tickets <span class="arr">&rarr;</span></a>
       <p class="fine">Tickets start at $79 and cover dinner and one drink. All sales are final. To transfer a ticket, email <a href="mailto:michael@haps.club">michael@haps.club</a>.</p>
+      <div class="later">
+        <h3>Not this time?</h3>
+        <p>Leave your email and hear about the next dinner&nbsp;first.</p>
+        <div class="capw" id="cap-foot">
+        <form class="cap" action="https://assets.mailerlite.com/jsonp/2758867/forms/206668695183820059/subscribe" method="post" data-go="0">
+          <input type="email" name="email" placeholder="you@email.com" required autocomplete="email" inputmode="email" aria-label="Email address">
+          <button class="btn" type="submit">Keep me posted <span class="arr">&rarr;</span></button>
+        </form>
+        <p class="cap-note">You also get our Tuesday email on what is worth doing in&nbsp;LA. Unsubscribe any&nbsp;time.</p>
+        <p class="cap-done" role="status">You are on the list. Confirm the email we just&nbsp;sent.</p>
+      </div>
+      </div>
     </div>
   </div>
 </section>
@@ -287,6 +330,36 @@ footer{padding:44px 0 56px;border-top:1px solid var(--line)}
   if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
   els.forEach(function(e){io.observe(e)});
+})();
+/* ticket links: carry the visitor's utm tags through to Luma */
+(function(){
+  var q=new URLSearchParams(location.search),u=new URLSearchParams();
+  u.set('utm_source',q.get('utm_source')||'haps.club');
+  u.set('utm_medium',q.get('utm_medium')||'dinner-page');
+  u.set('utm_campaign',q.get('utm_campaign')||'hermanito-dinner');
+  if(q.get('utm_content'))u.set('utm_content',q.get('utm_content'));
+  var LUMA='https://luma.com/9yu9t2or?'+u.toString();
+  document.querySelectorAll('a[href^="https://luma.com/9yu9t2or"]').forEach(function(a){
+    a.href=LUMA;
+    a.addEventListener('click',function(){if(window.fbq)fbq('track','InitiateCheckout',{content_name:'Hermanito dinner',value:79,currency:'USD'})});
+  });
+  /* first-access capture: MailerLite, then Lead, then on to tickets */
+  document.querySelectorAll('form.cap').forEach(function(f){
+    f.addEventListener('submit',function(ev){
+      ev.preventDefault();
+      var em=f.email.value.trim();
+      if(em.indexOf('@')<1){f.email.focus();return}
+      var btn=f.querySelector('button'),label=btn.innerHTML;
+      btn.disabled=true;btn.textContent='Sending\u2026';
+      var d=new FormData();
+      d.append('fields[email]',em);d.append('ml-submit','1');d.append('anticsrf','true');
+      fetch(f.action,{method:'POST',body:d,mode:'no-cors'}).then(function(){
+        f.parentNode.classList.add('sent');
+        if(window.fbq)fbq('track','Lead',{content_name:'Hermanito dinner first access'});
+        if(f.getAttribute('data-go')==='1')setTimeout(function(){location.href=LUMA},2200);
+      }).catch(function(){btn.disabled=false;btn.innerHTML=label;alert('Something went wrong. Please try again.')});
+    });
+  });
 })();
 /* no-widows pass */
 (function(){
