@@ -3,20 +3,6 @@
   "weekLabel": "Week of Dec 7",
   "featured": [
     {
-      "title": "Marina del Rey Holiday Boat Parade",
-      "pill": "Sat 12/12",
-      "tagline": "The 64th parade of lit-up boats, themed Hollywood Under the Stars. Get to Burton Chace Park early.",
-      "meta": "Sat Dec 12 · Light show 5:45, parade 6–8 PM · Marina del Rey",
-      "cta": "Details",
-      "link": "https://mdrboatparade.org/parade-schedule",
-      "tags": "outdoors date",
-      "area": "westside",
-      "where": "Burton Chace Park, Marina del Rey",
-      "price": "Details",
-      "starts": "20261212T174500",
-      "ends": "20261212T200000"
-    },
-    {
       "title": "OPENSTATE_ Open Air 004 in Echo Park",
       "pill": "Free · Sun 12/13",
       "tagline": "A live open-air set timed to golden hour, no stage. Bring your own blanket.",
@@ -303,21 +289,6 @@
       "addr": "647 N San Vicente Blvd, West Hollywood, CA 90069"
     },
     {
-      "title": "Figuring Space at The Geffen Contemporary at MOCA",
-      "month": "DEC",
-      "day": "11",
-      "cat": "Culture",
-      "tags": "culture",
-      "area": "dtla",
-      "where": "The Geffen Contemporary at MOCA, Little Tokyo",
-      "price": "$12",
-      "link": "https://www.moca.org/events/figuring-space",
-      "tagline": "Four Los Angeles artists make new dance and performance for MOCA’s warehouse. Fri and Sat at 6:30.",
-      "starts": "20261211T183000",
-      "ends": "20261212T203000",
-      "addr": "152 N Central Ave, Los Angeles, CA 90012"
-    },
-    {
       "title": "Chick’s Tunes: The Music of Chick Corea at Sam First",
       "month": "DEC",
       "day": "11",
@@ -331,21 +302,6 @@
       "starts": "20261211T193000",
       "ends": "20261212T223000",
       "addr": "6171 W Century Blvd #180, Los Angeles, CA 90045"
-    },
-    {
-      "title": "Mindy Seu: A Recital of Citations at REDCAT",
-      "month": "DEC",
-      "day": "11",
-      "cat": "Culture",
-      "tags": "culture",
-      "area": "dtla",
-      "where": "REDCAT, Downtown",
-      "price": "$25",
-      "link": "https://www.redcat.org/events/recital-citations",
-      "tagline": "A lecture the audience reads aloud together from their phones, drawn from her Cyberfeminism Index. Fri and Sat at 8.",
-      "starts": "20261211T200000",
-      "ends": "20261212T211500",
-      "addr": "631 W 2nd St, Los Angeles, CA 90012"
     },
     {
       "title": "New Orleans Legends with Andy Garcia",
@@ -362,20 +318,6 @@
       "ends": "20261212T223000"
     },
     {
-      "title": "Notte Italiana at Eataly",
-      "month": "DEC",
-      "day": "11",
-      "cat": "Food",
-      "tags": "food date",
-      "area": "westside",
-      "where": "Eataly, Century City",
-      "price": "Tickets",
-      "link": "https://www.eventbrite.com/e/notte-italiana-holidays-at-eataly-tickets-2003690997712",
-      "tagline": "The club is going together to the after-hours, all-you-can-eat Italian holiday party.",
-      "starts": "20261211T210000",
-      "ends": "20261211T235900"
-    },
-    {
       "title": "Gilmore Girls Holidays at Warner Bros. Studio Tour Hollywood",
       "month": "DEC",
       "day": "12",
@@ -389,66 +331,6 @@
       "starts": "20261212T100000",
       "ends": "20270103T200000",
       "addr": "3400 Warner Blvd, Burbank, CA 91505"
-    },
-    {
-      "title": "Fistful of Love screening with Reynaldo Rivera at Craft Contemporary",
-      "month": "DEC",
-      "day": "12",
-      "cat": "Culture",
-      "tags": "culture",
-      "area": "midcity",
-      "where": "Craft Contemporary, Miracle Mile",
-      "price": "Pay what you wish",
-      "link": "https://www.craftcontemporary.org/programs/fistful-of-love-film-screening-and-conversation-with-reynaldo-rivera/",
-      "tagline": "Rivera’s debut feature, built from his 1990s Hi8 footage, then a talk with the artist. RSVP required.",
-      "starts": "20261212T143000",
-      "ends": "20261212T170000",
-      "addr": "5814 Wilshire Blvd, Los Angeles, CA 90036"
-    },
-    {
-      "title": "Gala Porras-Kim: Non-Consenting Collaborators at the Getty",
-      "month": "DEC",
-      "day": "12",
-      "cat": "Culture",
-      "tags": "culture free",
-      "area": "westside",
-      "where": "Getty Center, Brentwood",
-      "price": "Free, reserve",
-      "link": "https://www.getty.edu/calendar/non-consenting-collaborators-gala-porras-kim/",
-      "tagline": "The Los Angeles artist talks through her recent work. Saturday at 3; the Getty stays open until 9.",
-      "starts": "20261212T150000",
-      "ends": "20261212T163000",
-      "addr": "1200 Getty Center Dr, Los Angeles, CA 90049"
-    },
-    {
-      "title": "Ana Prvački: Applied Honey Proverbs at the Marciano",
-      "month": "DEC",
-      "day": "12",
-      "cat": "Culture",
-      "tags": "culture date",
-      "area": "midcity",
-      "where": "Marciano Art Foundation, Mid-Wilshire",
-      "price": "With admission",
-      "link": "https://marcianoartfoundation.org/event/ana-prvacki-applied-honey-proverbs-in-mafs/",
-      "tagline": "A lecture-performance in the garden: bee and honey proverbs from oral traditions around the world. 3 PM.",
-      "starts": "20261212T150000",
-      "ends": "20261212T163000",
-      "addr": "4357 Wilshire Blvd, Los Angeles, CA 90010"
-    },
-    {
-      "title": "Marina del Rey Holiday Boat Parade",
-      "month": "DEC",
-      "day": "12",
-      "cat": "Outdoors",
-      "tags": "outdoors date",
-      "area": "westside",
-      "where": "Burton Chace Park, Marina del Rey",
-      "price": "Details",
-      "link": "https://mdrboatparade.org/parade-schedule",
-      "tagline": "The 64th parade of lit-up boats, themed Hollywood Under the Stars. Light show 5:45, parade 6 to 8.",
-      "starts": "20261212T174500",
-      "ends": "20261212T200000",
-      "addr": "13650 Mindanao Way, Marina del Rey, CA 90292"
     },
     {
       "title": "Sumi X: American Dream Album Release Party",
