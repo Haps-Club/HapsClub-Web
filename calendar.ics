@@ -236,19 +236,6 @@ DESCRIPTION:Runs Dec 11 - Jan 3. Real ice in West Hollywood Park through J
 URL:https://wehoicerink.com/unlock
 END:VEVENT
 BEGIN:VEVENT
-UID:af02cb7319d2661c003f@haps.club
-DTSTAMP:20261210T000000Z
-DTSTART:20261212T023000Z
-DTEND:20261212T043000Z
-SUMMARY:Figuring Space at The Geffen Contemporary at MOCA
-LOCATION:The Geffen Contemporary at MOCA\, Little Tokyo\, 152 N Central Av
- e\, Los Angeles\, CA 90012
-DESCRIPTION:Runs Dec 11 - Dec 12. Four Los Angeles artists make new dance 
- and performance for MOCA’s warehouse. Fri and Sat at 6:30. Price: $12.\
- nhttps://www.moca.org/events/figuring-space
-URL:https://www.moca.org/events/figuring-space
-END:VEVENT
-BEGIN:VEVENT
 UID:a7cc8bfe08eb4a36165a@haps.club
 DTSTAMP:20261210T000000Z
 DTSTART:20261212T033000Z
@@ -265,18 +252,6 @@ URL:https://www.samfirstbar.com/events/chicks-tunes-the-music-of-chick-cor
  ea-with-eric-scott-reed-ralph-moore-luca-alemanno-marcello-carelli
 END:VEVENT
 BEGIN:VEVENT
-UID:e579889a38bedd50553b@haps.club
-DTSTAMP:20261210T000000Z
-DTSTART:20261212T040000Z
-DTEND:20261212T051500Z
-SUMMARY:Mindy Seu: A Recital of Citations at REDCAT
-LOCATION:REDCAT\, Downtown\, 631 W 2nd St\, Los Angeles\, CA 90012
-DESCRIPTION:Runs Dec 11 - Dec 12. A lecture the audience reads aloud toget
- her from their phones\, drawn from her Cyberfeminism Index. Fri and Sat a
- t 8. Price: $25.\nhttps://www.redcat.org/events/recital-citations
-URL:https://www.redcat.org/events/recital-citations
-END:VEVENT
-BEGIN:VEVENT
 UID:6ead02037cf64cd64319@haps.club
 DTSTAMP:20261210T000000Z
 DTSTART:20261212T043000Z
@@ -287,19 +262,6 @@ DESCRIPTION:Runs Dec 11 - Dec 12. Two nights of New Orleans brass and pian
  o\, with Andy Garcia sitting in. Price: From $83.\nhttps://www.catalinaja
  zzclub.com/
 URL:https://www.catalinajazzclub.com/
-END:VEVENT
-BEGIN:VEVENT
-UID:b1099298fbe15d387aa6@haps.club
-DTSTAMP:20261210T000000Z
-DTSTART:20261212T050000Z
-DTEND:20261212T075900Z
-SUMMARY:Notte Italiana at Eataly
-LOCATION:Eataly\, Century City
-DESCRIPTION:The club is going together to the after-hours\, all-you-can-ea
- t Italian holiday party. Price: Tickets.\nhttps://www.eventbrite.com/e/no
- tte-italiana-holidays-at-eataly-tickets-2003690997712
-URL:https://www.eventbrite.com/e/notte-italiana-holidays-at-eataly-tickets
- -2003690997712
 END:VEVENT
 BEGIN:VEVENT
 UID:efbdc78de0d637478533@haps.club
@@ -314,63 +276,6 @@ DESCRIPTION:Runs Dec 12 - Jan 3. Walk through the Stars Hollow sets dresse
  ing. Price: From $79.\nhttps://www.wbstudiotour.com/tour/gilmore-girls-ho
  lidays/
 URL:https://www.wbstudiotour.com/tour/gilmore-girls-holidays/
-END:VEVENT
-BEGIN:VEVENT
-UID:2821619e23bcd5ecdec0@haps.club
-DTSTAMP:20261210T000000Z
-DTSTART:20261212T223000Z
-DTEND:20261213T010000Z
-SUMMARY:Fistful of Love screening with Reynaldo Rivera at Craft Contempora
- ry
-LOCATION:Craft Contemporary\, Miracle Mile\, 5814 Wilshire Blvd\, Los Ange
- les\, CA 90036
-DESCRIPTION:Rivera’s debut feature\, built from his 1990s Hi8 footage\, 
- then a talk with the artist. RSVP required. Price: Pay what you wish.\nht
- tps://www.craftcontemporary.org/programs/fistful-of-love-film-screening-a
- nd-conversation-with-reynaldo-rivera/
-URL:https://www.craftcontemporary.org/programs/fistful-of-love-film-screen
- ing-and-conversation-with-reynaldo-rivera/
-END:VEVENT
-BEGIN:VEVENT
-UID:d77cd17be1e97a1a5e83@haps.club
-DTSTAMP:20261210T000000Z
-DTSTART:20261212T230000Z
-DTEND:20261213T003000Z
-SUMMARY:Gala Porras-Kim: Non-Consenting Collaborators at the Getty
-LOCATION:Getty Center\, Brentwood\, 1200 Getty Center Dr\, Los Angeles\, C
- A 90049
-DESCRIPTION:The Los Angeles artist talks through her recent work. Saturday
-  at 3\; the Getty stays open until 9. Price: Free\, reserve.\nhttps://www
- .getty.edu/calendar/non-consenting-collaborators-gala-porras-kim/
-URL:https://www.getty.edu/calendar/non-consenting-collaborators-gala-porra
- s-kim/
-END:VEVENT
-BEGIN:VEVENT
-UID:ca1338c06df8ad1398e0@haps.club
-DTSTAMP:20261210T000000Z
-DTSTART:20261212T230000Z
-DTEND:20261213T003000Z
-SUMMARY:Ana Prvački: Applied Honey Proverbs at the Marciano
-LOCATION:Marciano Art Foundation\, Mid-Wilshire\, 4357 Wilshire Blvd\, Los
-  Angeles\, CA 90010
-DESCRIPTION:A lecture-performance in the garden: bee and honey proverbs fr
- om oral traditions around the world. 3 PM. Price: With admission.\nhttps:
- //marcianoartfoundation.org/event/ana-prvacki-applied-honey-proverbs-in-m
- afs/
-URL:https://marcianoartfoundation.org/event/ana-prvacki-applied-honey-prov
- erbs-in-mafs/
-END:VEVENT
-BEGIN:VEVENT
-UID:2c4cfd218cc8b6461627@haps.club
-DTSTAMP:20261210T000000Z
-DTSTART:20261213T014500Z
-DTEND:20261213T040000Z
-SUMMARY:Marina del Rey Holiday Boat Parade
-LOCATION:Burton Chace Park\, Marina del Rey
-DESCRIPTION:The 64th parade of lit-up boats\, themed Hollywood Under the S
- tars. Get to Burton Chace Park early. Price: Details.\nhttps://mdrboatpar
- ade.org/parade-schedule
-URL:https://mdrboatparade.org/parade-schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:a11af2d3cad0685abb16@haps.club
