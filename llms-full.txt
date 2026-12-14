@@ -4,7 +4,7 @@
 
 Haps Club is independent and editorial: a real person reading the city, not an algorithmic listings feed. Every pick names its LA neighborhood and links straight to the source. Coverage spans the Eastside, Westside, Hollywood, West Hollywood, Mid-City, Downtown, and beyond. Founded and written by Michael Abraham.
 
-Updated 2026-12-10. Generated from https://haps.club/ data; times are America/Los_Angeles.
+Updated 2026-12-13. Generated from https://haps.club/ data; times are America/Los_Angeles.
 
 ## Dated picks (Week of Dec 7 onward)
 
@@ -144,22 +144,6 @@ Updated 2026-12-10. Generated from https://haps.club/ data; times are America/Lo
 - Details: https://wehoicerink.com/unlock
 - About: Real ice in West Hollywood Park through Jan 3. 90-minute sessions, skates included. Opens 4 PM on Dec 11.
 
-### Chick’s Tunes: The Music of Chick Corea at Sam First
-- When: Friday, December 11 to Dec 12, 7:30 PM
-- Where: Sam First, Westchester, 6171 W Century Blvd #180, Los Angeles, CA 90045 (Westside)
-- Price: From $39.20
-- Category: Music
-- Details: https://www.samfirstbar.com/events/chicks-tunes-the-music-of-chick-corea-with-eric-scott-reed-ralph-moore-luca-alemanno-marcello-carelli
-- About: Pianist Eric Scott Reed’s quartet with tenor saxophonist Ralph Moore plays Chick Corea. Friday and Saturday, from 7:30 PM.
-
-### New Orleans Legends with Andy Garcia
-- When: Friday, December 11 to Dec 12, 8:30 PM
-- Where: Catalina Jazz Club, 6725 W Sunset Blvd (Hollywood)
-- Price: From $83
-- Category: Music
-- Details: https://www.catalinajazzclub.com/
-- About: Two nights of New Orleans brass and piano, with Andy Garcia sitting in.
-
 ### Gilmore Girls Holidays at Warner Bros. Studio Tour Hollywood
 - When: Saturday, December 12 to Jan 3, 10:00 AM
 - Where: Warner Bros. Studio Tour Hollywood, Burbank, 3400 Warner Blvd, Burbank, CA 91505 (Citywide)
@@ -168,14 +152,6 @@ Updated 2026-12-10. Generated from https://haps.club/ data; times are America/Lo
 - Details: https://www.wbstudiotour.com/tour/gilmore-girls-holidays/
 - About: Walk through the Stars Hollow sets dressed for the holidays, with themed food, shopping and a nightly tree lighting.
 
-### Sumi X: American Dream Album Release Party
-- When: Saturday, December 12, 7:00 PM
-- Where: Santa Monica (address with ticket) (Westside)
-- Price: From $25
-- Category: Music
-- Details: https://tour.xosumix.com/
-- About: An album release show and mixer with complimentary drinks and professional photographers. Doors 7 PM.
-
 ### A Christmas Carol Goes Wrong at Ahmanson Theatre
 - When: Saturday, December 12 to Jan 10, 8:00 PM
 - Where: Ahmanson Theatre, Music Center, Downtown, 135 N Grand Ave, Los Angeles, CA 90012 (Downtown)
@@ -183,30 +159,6 @@ Updated 2026-12-10. Generated from https://haps.club/ data; times are America/Lo
 - Category: Culture
 - Details: https://www.centertheatregroup.org/shows-tickets/ahmanson/2026-27/christmas-carol-goes-wrong/
 - About: A community theater troupe tries to stage A Christmas Carol and everything breaks. The North American premiere runs through January 10.
-
-### Salsa Navidad with Spanish Harlem Orchestra at The Soraya
-- When: Saturday, December 12, 8:00 PM
-- Where: The Soraya, Northridge, 18111 Nordhoff St, Northridge, CA 91330 (Citywide)
-- Price: From $43
-- Category: Music
-- Details: https://thesoraya.org/whats-on/en/spanish-harlem-orchestra-salsa-navidad
-- About: The salsa band’s holiday show with special guest Arturo Sandoval. 8 PM, limited seats left.
-
-### OPENSTATE_ Open Air 004 in Echo Park
-- When: Sunday, December 13, 3:00 PM
-- Where: Echo Park (Eastside)
-- Price: Free
-- Category: 
-- Details: https://luma.com/OPEN_AIR_004
-- About: A live open-air set timed to golden hour, no stage. Bring your own blanket.
-
-### Celebración de las Artes at The Music Center
-- When: Sunday, December 13, 4:30 PM
-- Where: Jerry Moss Plaza, The Music Center, Downtown, 135 N Grand Ave, Los Angeles, CA 90012 (Downtown)
-- Price: Free
-- Category: Music
-- Details: https://www.laopera.org/community-learning/performances-events-for-all-ages/celebracion-de-las-artes/
-- About: LA Opera’s free plaza party: live music, a holiday mercado of local vendors, and food and drinks to buy.
 
 ### Haps Club Dinner at Hermanito Broadway
 - When: Thursday, December 17, 6:00 PM
@@ -242,11 +194,19 @@ Updated 2026-12-10. Generated from https://haps.club/ data; times are America/Lo
 
 ### 67th Annual LA County Holiday Celebration at Dorothy Chandler Pavilion
 - When: Sunday, December 20, 11:00 AM
-- Where: Dorothy Chandler Pavilion, The Music Center, Downtown, 135 N Grand Ave, Los Angeles, CA 90012 (Downtown)
+- Where: Dorothy Chandler Pavilion, The Music Center, Downtown (Downtown)
 - Price: Free with reservation
-- Category: Music
+- Category: 
 - Details: https://www.musiccenter.org/tickets-free-events/tmc-arts/l-a-county-holiday-celebration/
-- About: Twelve local choirs, ensembles and dance companies in a free holiday show, with two performances at 11 AM and 3 PM.
+- About: Twelve local choirs, ensembles and dance companies share the stage in one free holiday show.
+
+### Gracie Abrams at the Kia Forum
+- When: Sunday, December 20, 8:00 PM
+- Where: Kia Forum, 3900 W Manchester Blvd, Inglewood (Westside)
+- Price: From $29 (resale)
+- Category: 
+- Details: https://www.tickpick.com/buy-gracie-abrams-tickets-the-kia-forum-12-20-26-8pm/8002244/
+- About: The Look at My Life Tour lands in Inglewood for one night only.
 
 ### Solstice Sound Bath at LACMA
 - When: Monday, December 21, 6:00 PM
