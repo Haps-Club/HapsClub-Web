@@ -12,7 +12,7 @@ Haps Club is independent and editorial: a real person reading the city, not an a
 - [Sitemap](https://haps.club/sitemap): A full, human-readable index of pages.
 
 <!-- AUTO:WEEK -->
-## This week (Week of Dec 7)
+## This week (Week of Dec 14)
 
 Hand-picked, dated events for the next 14 days, generated from the site's data and refreshed daily. Full list: https://haps.club/ and https://haps.club/llms-full.txt.
 
@@ -30,7 +30,7 @@ Hand-picked, dated events for the next 14 days, generated from the site's data a
 - [LA Kings Holiday Ice Festival at L.A. LIVE](https://link.bucketlisters.com/Tw8k): Now, through Jan 3 · L.A. LIVE, Downtown · Downtown · From $25
 - [Bob Baker’s Nutcracker at Sierra Madre Playhouse](https://www.sierramadreplayhouse.org/2027/theatre-family-bob-bakers-nutcracker): Now, through Jan 3 · Sierra Madre Playhouse, Sierra Madre · Citywide · From $25
 - [Yuletide Cinemaland at Heritage Square](https://www.streetfoodcinema.com): Now, through Dec 19 · Heritage Square Museum, Montecito Heights · Eastside · Tickets
-- [Canto Ostinato at the Marciano Art Foundation](https://www.mondayeveningconcerts.org/canto-ostinato): Now, through Dec 14 · Marciano Art Foundation, Mid-Wilshire · Mid-City · Tickets
+- [Canto Ostinato at the Marciano Art Foundation](https://www.mondayeveningconcerts.org/canto-ostinato): Mon Dec 7 · Marciano Art Foundation, Mid-Wilshire · Mid-City · Tickets
 - [Hopscotch opens at West Harbor](https://letshopscotch.com/losangeles): Now, through Jan 3 · West Harbor, San Pedro · Citywide · Tickets
 - [WeHo Winter Ice Rink](https://wehoicerink.com/unlock): Now, through Jan 3 · West Hollywood Park, West Hollywood · Hollywood · From $15
 - [Gilmore Girls Holidays at Warner Bros. Studio Tour Hollywood](https://www.wbstudiotour.com/tour/gilmore-girls-holidays/): Now, through Jan 3 · Warner Bros. Studio Tour Hollywood, Burbank · Citywide · From $79
@@ -70,6 +70,7 @@ curated list that runs on the homepage. Every venue named is checked against its
 - [Whale Watching in Los Angeles](https://haps.club/guides/whale-watching-los-angeles/): Gray whale season: boats from Long Beach, San Pedro, Redondo and Marina del Rey, the two Dana Point boats that promise a whale, and two free cliffs.
 - [Lunar New Year in Los Angeles](https://haps.club/guides/lunar-new-year-los-angeles/): The Golden Dragon Parade on Feb 13, the Huntington festival, the Chinatown Firecracker Run and the San Gabriel Valley.
 - [Things to Do in Los Angeles in January](https://haps.club/guides/things-to-do-los-angeles-january/): The Rose Parade, LA Art Show, two closing shows, the JANM reopening, Uchida at Disney Hall and free runs to start the year.
+- [Super Bowl Week in Los Angeles](https://haps.club/guides/super-bowl-week-los-angeles/): Super Bowl LXI week, Feb 8 to 14: the free events, the ticketed ones and what is not open to the public.
 
 ## Newsletter archive
 - [Wine, Boats and a Big Table](https://haps.club/archive/2026-12-08-wine-boats-and-a-big-table/): Happy hour at STOA tomorrow, our dinner next Thursday, and lit-up boats on Saturday.
