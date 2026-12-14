@@ -3,20 +3,6 @@
   "weekLabel": "Week of Dec 7",
   "featured": [
     {
-      "title": "OPENSTATE_ Open Air 004 in Echo Park",
-      "pill": "Free · Sun 12/13",
-      "tagline": "A live open-air set timed to golden hour, no stage. Bring your own blanket.",
-      "meta": "Sun Dec 13 · 3–5 PM · Echo Park · Free with RSVP",
-      "cta": "RSVP",
-      "link": "https://luma.com/OPEN_AIR_004",
-      "tags": "music free outdoors",
-      "area": "eastside",
-      "where": "Echo Park",
-      "price": "Free",
-      "starts": "20261213T150000",
-      "ends": "20261213T170000"
-    },
-    {
       "title": "Haps Club Dinner at Hermanito Broadway",
       "pill": "From $79 · Thu 12/17",
       "tagline": "A family-style dinner with one drink included. Everyone who’s been is a fan.",
@@ -289,35 +275,6 @@
       "addr": "647 N San Vicente Blvd, West Hollywood, CA 90069"
     },
     {
-      "title": "Chick’s Tunes: The Music of Chick Corea at Sam First",
-      "month": "DEC",
-      "day": "11",
-      "cat": "Music",
-      "tags": "music date",
-      "area": "westside",
-      "where": "Sam First, Westchester",
-      "price": "From $39.20",
-      "link": "https://www.samfirstbar.com/events/chicks-tunes-the-music-of-chick-corea-with-eric-scott-reed-ralph-moore-luca-alemanno-marcello-carelli",
-      "tagline": "Pianist Eric Scott Reed’s quartet with tenor saxophonist Ralph Moore plays Chick Corea. Friday and Saturday, from 7:30 PM.",
-      "starts": "20261211T193000",
-      "ends": "20261212T223000",
-      "addr": "6171 W Century Blvd #180, Los Angeles, CA 90045"
-    },
-    {
-      "title": "New Orleans Legends with Andy Garcia",
-      "month": "DEC",
-      "day": "11",
-      "cat": "Music",
-      "tags": "music date",
-      "area": "hollywood",
-      "where": "Catalina Jazz Club, 6725 W Sunset Blvd",
-      "price": "From $83",
-      "link": "https://www.catalinajazzclub.com/",
-      "tagline": "Two nights of New Orleans brass and piano, with Andy Garcia sitting in.",
-      "starts": "20261211T203000",
-      "ends": "20261212T223000"
-    },
-    {
       "title": "Gilmore Girls Holidays at Warner Bros. Studio Tour Hollywood",
       "month": "DEC",
       "day": "12",
@@ -333,20 +290,6 @@
       "addr": "3400 Warner Blvd, Burbank, CA 91505"
     },
     {
-      "title": "Sumi X: American Dream Album Release Party",
-      "month": "DEC",
-      "day": "12",
-      "cat": "Music",
-      "tags": "music date",
-      "area": "westside",
-      "where": "Santa Monica (address with ticket)",
-      "price": "From $25",
-      "link": "https://tour.xosumix.com/",
-      "tagline": "An album release show and mixer with complimentary drinks and professional photographers. Doors 7 PM.",
-      "starts": "20261212T190000",
-      "ends": "20261212T235900"
-    },
-    {
       "title": "A Christmas Carol Goes Wrong at Ahmanson Theatre",
       "month": "DEC",
       "day": "12",
@@ -359,51 +302,6 @@
       "tagline": "A community theater troupe tries to stage A Christmas Carol and everything breaks. The North American premiere runs through January 10.",
       "starts": "20261212T200000",
       "ends": "20270110T211000",
-      "addr": "135 N Grand Ave, Los Angeles, CA 90012"
-    },
-    {
-      "title": "Salsa Navidad with Spanish Harlem Orchestra at The Soraya",
-      "month": "DEC",
-      "day": "12",
-      "cat": "Music",
-      "tags": "music date",
-      "area": "citywide",
-      "where": "The Soraya, Northridge",
-      "price": "From $43",
-      "link": "https://thesoraya.org/whats-on/en/spanish-harlem-orchestra-salsa-navidad",
-      "tagline": "The salsa band’s holiday show with special guest Arturo Sandoval. 8 PM, limited seats left.",
-      "starts": "20261212T200000",
-      "ends": "20261212T223000",
-      "addr": "18111 Nordhoff St, Northridge, CA 91330"
-    },
-    {
-      "title": "OPENSTATE_ Open Air 004 in Echo Park",
-      "month": "DEC",
-      "day": "13",
-      "cat": "Music",
-      "tags": "music free outdoors",
-      "area": "eastside",
-      "where": "Echo Park",
-      "price": "Free",
-      "link": "https://luma.com/OPEN_AIR_004",
-      "tagline": "A live open-air set timed to golden hour, no stage. Free with RSVP, bring your own blanket. 3 to 5 PM",
-      "starts": "20261213T150000",
-      "ends": "20261213T170000",
-      "addr": "Echo Park, Los Angeles, CA"
-    },
-    {
-      "title": "Celebración de las Artes at The Music Center",
-      "month": "DEC",
-      "day": "13",
-      "cat": "Music",
-      "tags": "music culture free",
-      "area": "dtla",
-      "where": "Jerry Moss Plaza, The Music Center, Downtown",
-      "price": "Free",
-      "link": "https://www.laopera.org/community-learning/performances-events-for-all-ages/celebracion-de-las-artes/",
-      "tagline": "LA Opera’s free plaza party: live music, a holiday mercado of local vendors, and food and drinks to buy.",
-      "starts": "20261213T163000",
-      "ends": "20261213T183000",
       "addr": "135 N Grand Ave, Los Angeles, CA 90012"
     },
     {
