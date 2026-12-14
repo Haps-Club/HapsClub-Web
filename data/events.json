@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10",
-  "weekLabel": "Week of Dec 7",
+  "updated": "2026-12-14",
+  "weekLabel": "Week of Dec 14",
   "featured": [
     {
       "title": "Haps Club Dinner at Hermanito Broadway",
@@ -16,6 +16,34 @@
       "starts": "20261217T180000",
       "ends": "20261217T210000",
       "lead": true
+    },
+    {
+      "title": "67th Annual LA County Holiday Celebration at Dorothy Chandler Pavilion",
+      "pill": "Free · Sun 12/20",
+      "tagline": "Twelve local choirs, ensembles and dance companies share the stage in one free holiday show.",
+      "meta": "Sun Dec 20 · 11 AM & 3 PM · DTLA · free",
+      "cta": "Reserve free tickets",
+      "link": "https://www.musiccenter.org/tickets-free-events/tmc-arts/l-a-county-holiday-celebration/",
+      "tags": "free music culture date",
+      "area": "dtla",
+      "where": "Dorothy Chandler Pavilion, The Music Center, Downtown",
+      "price": "Free with reservation",
+      "starts": "20261220T110000",
+      "ends": "20261220T163000"
+    },
+    {
+      "title": "Gracie Abrams at the Kia Forum",
+      "pill": "From $29 · Sun 12/20",
+      "tagline": "The Look at My Life Tour lands in Inglewood for one night only.",
+      "meta": "Sun Dec 20 · 8 PM · Inglewood · from $29",
+      "cta": "Find tickets",
+      "link": "https://www.tickpick.com/buy-gracie-abrams-tickets-the-kia-forum-12-20-26-8pm/8002244/",
+      "tags": "music date",
+      "area": "westside",
+      "where": "Kia Forum, 3900 W Manchester Blvd, Inglewood",
+      "price": "From $29 (resale)",
+      "starts": "20261220T200000",
+      "ends": "20261220T230000"
     }
   ],
   "events": [
@@ -376,6 +404,19 @@
       "starts": "20261220T110000",
       "ends": "20261220T163000",
       "addr": "135 N Grand Ave, Los Angeles, CA 90012"
+    },
+    {
+      "title": "Gracie Abrams at the Kia Forum",
+      "month": "DEC",
+      "day": "20",
+      "cat": "Music",
+      "tags": "music date",
+      "area": "westside",
+      "where": "Kia Forum, 3900 W Manchester Blvd, Inglewood",
+      "price": "From $29 (resale)",
+      "link": "https://www.tickpick.com/buy-gracie-abrams-tickets-the-kia-forum-12-20-26-8pm/8002244/",
+      "starts": "20261220T200000",
+      "ends": "20261220T230000"
     },
     {
       "title": "Purpose at Geffen Playhouse",
