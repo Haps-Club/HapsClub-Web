@@ -4,9 +4,9 @@
 
 Haps Club is independent and editorial: a real person reading the city, not an algorithmic listings feed. Every pick names its LA neighborhood and links straight to the source. Coverage spans the Eastside, Westside, Hollywood, West Hollywood, Mid-City, Downtown, and beyond. Founded and written by Michael Abraham.
 
-Updated 2026-12-13. Generated from https://haps.club/ data; times are America/Los_Angeles.
+Updated 2026-12-15. Generated from https://haps.club/ data; times are America/Los_Angeles.
 
-## Dated picks (Week of Dec 7 onward)
+## Dated picks (Week of Dec 14 onward)
 
 ### NightTales at the Natural History Museum
 - When: Thursday, November 12 to Jan 10, 6:00 PM
@@ -119,14 +119,6 @@ Updated 2026-12-13. Generated from https://haps.club/ data; times are America/Lo
 - Category: Outdoors
 - Details: https://www.streetfoodcinema.com
 - About: Outdoor holiday movies on select nights, starting with The Grinch on Nov 28. Gates 5:30, check each date.
-
-### Canto Ostinato at the Marciano Art Foundation
-- When: Monday, December 7 to Dec 14, 7:00 PM
-- Where: Marciano Art Foundation, Mid-Wilshire, 4357 Wilshire Blvd, Los Angeles, CA 90010 (Mid-City)
-- Price: Tickets
-- Category: Music
-- Details: https://www.mondayeveningconcerts.org/canto-ostinato
-- About: Monday Evening Concerts: ECHOI plays Simeon ten Holt’s Canto Ostinato with Tacita Dean’s film FILM. Mondays Dec 7 and 14, 7 PM.
 
 ### Hopscotch opens at West Harbor
 - When: Friday, December 11 to Jan 3, 11:00 AM
