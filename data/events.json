@@ -1053,6 +1053,11 @@
   ],
   "archive": [
     {
+      "date": "Dec 15, 2026",
+      "title": "Tacos, Carols and a Long Table",
+      "url": "https://haps.club/archive/2026-12-15-tacos-carols-and-a-long-table/"
+    },
+    {
       "date": "Dec 8, 2026",
       "title": "Wine, Boats and a Big Table",
       "url": "https://haps.club/archive/2026-12-08-wine-boats-and-a-big-table/"
@@ -1076,11 +1081,6 @@
       "date": "Nov 10, 2026",
       "title": "Jazz, all week",
       "url": "https://haps.club/archive/2026-11-10-jazz-all-week/"
-    },
-    {
-      "date": "Nov 3, 2026",
-      "title": "Party like it’s 1926",
-      "url": "https://haps.club/archive/2026-11-03-party-like-its-1926/"
     }
   ],
   "sponsor": {
