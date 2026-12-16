@@ -5,8 +5,15 @@
 <link>https://haps.club/archive/</link>
 <description>Hand-picked things to do in Los Angeles, one free email every Tuesday.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 08 Dec 2026 16:00:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 16:00:00 +0000</lastBuildDate>
 <atom:link href="https://haps.club/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Tacos, Carols and a Long Table</title>
+<link>https://haps.club/archive/2026-12-15-tacos-carols-and-a-long-table/</link>
+<guid isPermaLink="true">https://haps.club/archive/2026-12-15-tacos-carols-and-a-long-table/</guid>
+<pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+<description>Our dinner in Santa Monica on Thursday, plus holiday sing-alongs, Ghibli on the big screen and a free show Downtown.</description>
+</item>
 <item>
 <title>Wine, Boats and a Big Table</title>
 <link>https://haps.club/archive/2026-12-08-wine-boats-and-a-big-table/</link>
@@ -209,13 +216,6 @@
 <guid isPermaLink="true">https://haps.club/archive/2026-06-15-the-longest-day/</guid>
 <pubDate>Mon, 15 Jun 2026 15:00:00 +0000</pubDate>
 <description>Our open-air solstice party in West Adams lands Saturday — and the whole city is dressing up for it.</description>
-</item>
-<item>
-<title>The Garden Party</title>
-<link>https://haps.club/archive/2026-06-09-the-garden-party/</link>
-<guid isPermaLink="true">https://haps.club/archive/2026-06-09-the-garden-party/</guid>
-<pubDate>Tue, 09 Jun 2026 15:00:00 +0000</pubDate>
-<description>The longest evening of the year, and five more reasons to leave the house.</description>
 </item>
 </channel>
 </rss>
