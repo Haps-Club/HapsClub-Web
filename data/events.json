@@ -3,21 +3,6 @@
   "weekLabel": "Week of Dec 14",
   "featured": [
     {
-      "title": "Haps Club Dinner at Hermanito Broadway",
-      "pill": "From $79 · Thu 12/17",
-      "tagline": "A family-style dinner with one drink included. Everyone who’s been is a fan.",
-      "meta": "Thu Dec 17 · 6–9 PM · From $79",
-      "cta": "Get tickets",
-      "link": "https://luma.com/9yu9t2or",
-      "tags": "food date",
-      "area": "westside",
-      "where": "Hermanito Broadway, 802 Broadway, Santa Monica",
-      "price": "From $79",
-      "starts": "20261217T180000",
-      "ends": "20261217T210000",
-      "lead": true
-    },
-    {
       "title": "67th Annual LA County Holiday Celebration at Dorothy Chandler Pavilion",
       "pill": "Free · Sun 12/20",
       "tagline": "Twelve local choirs, ensembles and dance companies share the stage in one free holiday show.",
@@ -316,21 +301,6 @@
       "starts": "20261212T200000",
       "ends": "20270110T211000",
       "addr": "135 N Grand Ave, Los Angeles, CA 90012"
-    },
-    {
-      "title": "Haps Club Dinner at Hermanito Broadway",
-      "tags": "food date",
-      "area": "westside",
-      "where": "Hermanito Broadway, 802 Broadway, Santa Monica",
-      "price": "From $79",
-      "link": "https://luma.com/9yu9t2or",
-      "tagline": "A family-style dinner with one drink included. Everyone who’s been is a fan.",
-      "starts": "20261217T180000",
-      "ends": "20261217T210000",
-      "month": "DEC",
-      "day": "17",
-      "cat": "Food",
-      "lead": true
     },
     {
       "title": "Veronica Swift at Catalina Jazz Club",
