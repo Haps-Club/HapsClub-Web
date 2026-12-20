@@ -183,19 +183,6 @@ URL:https://www.sierramadreplayhouse.org/2027/theatre-family-bob-bakers-nu
  tcracker
 END:VEVENT
 BEGIN:VEVENT
-UID:ad18e10800c946f6ff55@haps.club
-DTSTAMP:20261215T000000Z
-DTSTART:20261129T013000Z
-DTEND:20261129T075900Z
-SUMMARY:Yuletide Cinemaland at Heritage Square
-LOCATION:Heritage Square Museum\, Montecito Heights\, 3800 Homer St\, Los 
- Angeles\, CA 90031
-DESCRIPTION:Runs Nov 28 - Dec 19. Outdoor holiday movies on select nights\
- , starting with The Grinch on Nov 28. Gates 5:30\, check each date. Price
- : Tickets.\nhttps://www.streetfoodcinema.com
-URL:https://www.streetfoodcinema.com
-END:VEVENT
-BEGIN:VEVENT
 UID:7bd92e164a138d02f73f@haps.club
 DTSTAMP:20261215T000000Z
 DTSTART:20261211T190000Z
@@ -249,43 +236,6 @@ DESCRIPTION:Runs Dec 12 - Jan 10. A community theater troupe tries to stag
  p.org/shows-tickets/ahmanson/2026-27/christmas-carol-goes-wrong/
 URL:https://www.centertheatregroup.org/shows-tickets/ahmanson/2026-27/chri
  stmas-carol-goes-wrong/
-END:VEVENT
-BEGIN:VEVENT
-UID:9f98620cb20abfae12cc@haps.club
-DTSTAMP:20261215T000000Z
-DTSTART:20261219T043000Z
-DTEND:20261219T063000Z
-SUMMARY:Veronica Swift at Catalina Jazz Club
-LOCATION:Catalina Jazz Club\, 6725 W Sunset Blvd
-DESCRIPTION:Runs Dec 18 - Dec 19. A powerhouse jazz vocalist for two night
- s in Hollywood. Price: Tickets.\nhttps://www.catalinajazzclub.com/
-URL:https://www.catalinajazzclub.com/
-END:VEVENT
-BEGIN:VEVENT
-UID:64a47d787b2bbddd6a5c@haps.club
-DTSTAMP:20261215T000000Z
-DTSTART:20261220T020000Z
-DTEND:20261220T040000Z
-SUMMARY:2001: A Space Odyssey at LACMA
-LOCATION:LACMA\, Miracle Mile\, 5905 Wilshire Blvd\, Los Angeles\, CA 9003
- 6
-DESCRIPTION:Kubrick on a big screen for Third Weekends\, paired with the H
- ome of the Future show. 6 PM. Price: $10.\nhttps://www.lacma.org/event/20
- 01-space-odyssey
-URL:https://www.lacma.org/event/2001-space-odyssey
-END:VEVENT
-BEGIN:VEVENT
-UID:2a28339758b857be3a5e@haps.club
-DTSTAMP:20261215T000000Z
-DTSTART:20261220T033000Z
-DTEND:20261220T051000Z
-SUMMARY:The Hot Sardines: Holiday Stomp
-LOCATION:BroadStage\, Santa Monica
-DESCRIPTION:Hot jazz\, swing\, and tap for the holidays. Price: Tickets.\n
- https://www.broadstage.org/tickets-shows/calendar/the-hot-sardines-holida
- y-stomp/
-URL:https://www.broadstage.org/tickets-shows/calendar/the-hot-sardines-hol
- iday-stomp/
 END:VEVENT
 BEGIN:VEVENT
 UID:d6b3cec9f468618a6486@haps.club

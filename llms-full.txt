@@ -112,14 +112,6 @@ Updated 2026-12-15. Generated from https://haps.club/ data; times are America/Lo
 - Details: https://www.sierramadreplayhouse.org/2027/theatre-family-bob-bakers-nutcracker
 - About: Bob Baker marionettes dance through the Nutcracker to Tchaikovsky’s score. 65 minutes, no intermission.
 
-### Yuletide Cinemaland at Heritage Square
-- When: Saturday, November 28 to Dec 19, 5:30 PM
-- Where: Heritage Square Museum, Montecito Heights, 3800 Homer St, Los Angeles, CA 90031 (Eastside)
-- Price: Tickets
-- Category: Outdoors
-- Details: https://www.streetfoodcinema.com
-- About: Outdoor holiday movies on select nights, starting with The Grinch on Nov 28. Gates 5:30, check each date.
-
 ### Hopscotch opens at West Harbor
 - When: Friday, December 11 to Jan 3, 11:00 AM
 - Where: West Harbor, San Pedro, 1332 S Harbor Blvd, San Pedro, CA 90731 (Citywide)
@@ -151,30 +143,6 @@ Updated 2026-12-15. Generated from https://haps.club/ data; times are America/Lo
 - Category: Culture
 - Details: https://www.centertheatregroup.org/shows-tickets/ahmanson/2026-27/christmas-carol-goes-wrong/
 - About: A community theater troupe tries to stage A Christmas Carol and everything breaks. The North American premiere runs through January 10.
-
-### Veronica Swift at Catalina Jazz Club
-- When: Friday, December 18 to Dec 19, 8:30 PM
-- Where: Catalina Jazz Club, 6725 W Sunset Blvd (Hollywood)
-- Price: Tickets
-- Category: Music
-- Details: https://www.catalinajazzclub.com/
-- About: A powerhouse jazz vocalist for two nights in Hollywood.
-
-### 2001: A Space Odyssey at LACMA
-- When: Saturday, December 19, 6:00 PM
-- Where: LACMA, Miracle Mile, 5905 Wilshire Blvd, Los Angeles, CA 90036 (Mid-City)
-- Price: $10
-- Category: Culture
-- Details: https://www.lacma.org/event/2001-space-odyssey
-- About: Kubrick on a big screen for Third Weekends, paired with the Home of the Future show. 6 PM.
-
-### The Hot Sardines: Holiday Stomp
-- When: Saturday, December 19, 7:30 PM
-- Where: BroadStage, Santa Monica (Westside)
-- Price: Tickets
-- Category: Music
-- Details: https://www.broadstage.org/tickets-shows/calendar/the-hot-sardines-holiday-stomp/
-- About: Hot jazz, swing, and tap for the holidays.
 
 ### 67th Annual LA County Holiday Celebration at Dorothy Chandler Pavilion
 - When: Sunday, December 20, 11:00 AM
