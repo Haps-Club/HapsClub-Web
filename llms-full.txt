@@ -146,19 +146,26 @@ Updated 2026-12-15. Generated from https://haps.club/ data; times are America/Lo
 
 ### 67th Annual LA County Holiday Celebration at Dorothy Chandler Pavilion
 - When: Sunday, December 20, 11:00 AM
-- Where: Dorothy Chandler Pavilion, The Music Center, Downtown (Downtown)
+- Where: Dorothy Chandler Pavilion, The Music Center, Downtown, 135 N Grand Ave, Los Angeles, CA 90012 (Downtown)
 - Price: Free with reservation
-- Category: 
+- Category: Music
 - Details: https://www.musiccenter.org/tickets-free-events/tmc-arts/l-a-county-holiday-celebration/
-- About: Twelve local choirs, ensembles and dance companies share the stage in one free holiday show.
+- About: Twelve local choirs, ensembles and dance companies in a free holiday show, with two performances at 11 AM and 3 PM.
 
 ### Gracie Abrams at the Kia Forum
 - When: Sunday, December 20, 8:00 PM
 - Where: Kia Forum, 3900 W Manchester Blvd, Inglewood (Westside)
 - Price: From $29 (resale)
-- Category: 
+- Category: Music
 - Details: https://www.tickpick.com/buy-gracie-abrams-tickets-the-kia-forum-12-20-26-8pm/8002244/
-- About: The Look at My Life Tour lands in Inglewood for one night only.
+
+### Yuletide Caroling at The Original Farmers Market
+- When: Monday, December 21 to Dec 23, 12:00 PM
+- Where: The Original Farmers Market, Fairfax, 6333 W 3rd St, Los Angeles, CA 90036 (Mid-City)
+- Price: Free
+- Category: Music
+- Details: https://farmersmarketla.com/events
+- About: Carolers stroll the Market from noon to 3, Monday through Wednesday. Go for lunch and let them find you.
 
 ### Solstice Sound Bath at LACMA
 - When: Monday, December 21, 6:00 PM
@@ -168,6 +175,166 @@ Updated 2026-12-15. Generated from https://haps.club/ data; times are America/Lo
 - Details: https://www.lacma.org/event/solstice-sound-bath
 - About: An outdoor sound bath on the longest night. Bring a mat or blanket and dress warm. 6 PM.
 
+### Nightly Snowfall at Palisades Village
+- When: Monday, December 21 to Dec 31, 6:00 PM
+- Where: Palisades Village, Pacific Palisades, 15225 Palisades Village Ln, Pacific Palisades, CA 90272 (Westside)
+- Price: Free
+- Category: Outdoors
+- Details: https://palisadesvillageca.com/events/nightly-snowfall/
+- About: Snow falls over the village every evening at 6, through New Year’s Eve. Get a coffee first and stand in it.
+
+### Las Posadas on Olvera Street
+- When: Monday, December 21 to Dec 24, 6:30 PM
+- Where: Olvera Street, Downtown (Downtown)
+- Price: Free
+- Category: Culture
+- Details: https://www.olveraevents.com/olvera-street-las-posadas
+- About: Nine nights, a tradition here since 1930. Piñata at 6:30, procession from the Avila Adobe at 7:15.
+
+### Los Angeles Ballet: The Nutcracker at the Dolby Theatre
+- When: Tuesday, December 22 to Dec 27, 2:00 PM
+- Where: Dolby Theatre, Hollywood (Hollywood)
+- Price: Tickets
+- Category: Culture
+- Details: https://www.losangelesballet.org/2026-2027-season/the-nutcracker
+- About: The last week of the run, with Tchaikovsky played live by the company’s orchestra. Matinees at 2, evenings at 7:30.
+
+### Paul McCarthy’s Chocolate Factory at the Performance Art Museum
+- When: Wednesday, December 23 to Dec 26, 2:00 PM
+- Where: Performance Art Museum, Chinatown, 109 W College St, Los Angeles, CA 90012 (Downtown)
+- Price: $5 donation
+- Category: Culture
+- Details: https://www.pamuseum.org/program/paul-mccarthys-chocolate-factory/
+- About: Workers cast about 400 chocolate Santas a day while you watch. Wednesday to Saturday, 2 to 7, last day Dec 26.
+
+### A Charlie Brown Christmas at Vibrato
+- When: Wednesday, December 23, 6:30 PM
+- Where: Vibrato Grill Jazz, Bel Air, 2930 Beverly Glen Circle, Los Angeles, CA 90077 (Westside)
+- Price: Reservations
+- Category: Music
+- Details: https://vibratogrilljazz.com/music/to-be-announced-1-zklhc
+- About: Three singers take on Vince Guaraldi’s Christmas album at Herb Alpert’s supper club. Shows at 6:30 and 9.
+
+### Ellis Hall’s Funky Soul Christmas Eve Bash at Vibrato
+- When: Thursday, December 24, 7:30 PM
+- Where: Vibrato Grill Jazz, Bel Air, 2930 Beverly Glen Circle, Los Angeles, CA 90077 (Westside)
+- Price: Reservations
+- Category: Music
+- Details: https://vibratogrilljazz.com/
+- About: One show on Christmas Eve, 7:30, for anyone who would rather hear a soul band than wrap presents.
+
+### Christmas Day at the New Beverly: Duck Soup and The Cocoanuts
+- When: Friday, December 25, 2:00 PM
+- Where: New Beverly Cinema, Fairfax, 7165 Beverly Blvd, Los Angeles, CA 90036 (Mid-City)
+- Price: Tickets
+- Category: Culture
+- Details: https://thenewbev.com/program/december-25-duck-soup-the-cocoanuts/
+- About: A Marx Brothers double feature in 35mm. Duck Soup at 2, The Cocoanuts at 3:40.
+
+### Christmas Day at Vidiots: The Wizard of Oz and Die Hard
+- When: Friday, December 25, 4:00 PM
+- Where: Vidiots, Eagle Rock (Eastside)
+- Price: $13
+- Category: 
+- Details: https://vidiotsfoundation.org/movies/the-wizard-of-oz/
+- About: The Wizard of Oz at 4, Die Hard at 7. A good place to be when everything else is closed.
+
+### Viewing Stones Show at The Huntington
+- When: Saturday, December 26 to Dec 30, 10:00 AM
+- Where: The Huntington, San Marino, 1151 Oxford Rd, San Marino, CA 91108 (Eastside)
+- Price: With admission
+- Category: Culture
+- Details: https://www.huntington.org/event/viewing-stones-show
+- About: The 37th annual show of suiseki, stones shaped by nothing but water and time. Daily 10 to 5, reserve ahead.
+
+### Santo Contra Hombres Infernales at the Los Feliz 3
+- When: Monday, December 28, 7:00 PM
+- Where: Los Feliz 3, Los Feliz, 1822 N Vermont Ave, Los Angeles, CA 90027 (Eastside)
+- Price: $16
+- Category: Culture
+- Details: https://www.americancinematheque.com/now-showing/cinematic-void-presents-santo-contra-hombres-infernales-12-28-2026/
+- About: The masked wrestler’s 1961 film turns 65. Cinematic Void and Lucha VaVoom present it, 7 PM, 74 minutes.
+
+### John Mulaney: Mister Whatever at The Wiltern
+- When: Monday, December 28 to Dec 31, 7:30 PM
+- Where: The Wiltern, Koreatown, 3790 Wilshire Blvd, Los Angeles, CA 90010 (Mid-City)
+- Price: Tickets
+- Category: Culture
+- Details: https://www.livenation.com/artist/K8vZ917CjDV/john-mulaney-events
+- About: Four nights to close out the year, Monday through New Year’s Eve. Show at 7:30.
+
+### A Yacht Rock NYE with Christopher Cross at Walt Disney Concert Hall
+- When: Thursday, December 31, 7:00 PM
+- Where: Walt Disney Concert Hall, Downtown, 111 S Grand Ave, Los Angeles, CA 90012 (Downtown)
+- Price: From $112
+- Category: Music
+- Details: https://www.laphil.com/events/a-yacht-rock-nye-with-christopher-cross
+- About: Christopher Cross with the Pacific Jazz Orchestra, one show at 7. Out in time to walk down to Grand Park.
+
+### New Year’s Eve with LA Dead Night Allstars at Lodge Room
+- When: Thursday, December 31 to Jan 1, 7:00 PM
+- Where: Lodge Room, Highland Park, 104 N Ave 56, Los Angeles, CA 90042 (Eastside)
+- Price: Tickets
+- Category: Music
+- Details: https://www.lodgeroomhlp.com/shows/a-new-years-eve-celebration-with-la-dead-night-allstars/
+- About: Members of Grateful Shred play the Dead, with Ween and Steely Dan tribute sets first. Doors 7, show 8, all ages.
+
+### NYELA: Countdown to 2027 at Gloria Molina Grand Park
+- When: Thursday, December 31 to Jan 1, 8:00 PM
+- Where: Gloria Molina Grand Park, Downtown (Downtown)
+- Price: Free
+- Category: 
+- Details: https://grandparkla.org/nyela
+- About: The city’s free New Year’s Eve, on three stages. Las Cafeteras and QUITAPENAS play.
+
+### New Year’s Eve with The Egyptian Lover at Zebulon
+- When: Thursday, December 31 to Jan 1, 8:00 PM
+- Where: Zebulon, Frogtown, 2478 Fletcher Dr, Los Angeles, CA 90039 (Eastside)
+- Price: $35
+- Category: Music
+- Details: https://dice.fm/event/l87dql-new-years-eve-concert-with-the-egyptian-lover-31st-dec-zebulon-los-angeles-tickets
+- About: The Los Angeles electro original and his 808 see out the year in Frogtown. Doors at 8.
+
+### NYE with Ozomatli and Cut Chemist at The Mint
+- When: Thursday, December 31, 8:00 PM
+- Where: The Mint, Pico, 6010 W Pico Blvd, Los Angeles, CA 90035 (Mid-City)
+- Price: $95
+- Category: Music
+- Details: https://dice.fm/event/pgyv7k-nye-with-ozomatli-and-cut-chemist-with-cochemea-31st-dec-the-mint-los-angeles-tickets
+- About: Two hometown institutions in a small room on Pico, with Cochemea opening. 8 PM.
+
+### New Year’s Eve at Dynasty Typewriter
+- When: Thursday, December 31 to Jan 1, 8:00 PM
+- Where: Dynasty Typewriter, Westlake, 2511 Wilshire Blvd, Los Angeles, CA 90057 (Mid-City)
+- Price: $45
+- Category: Culture
+- Details: https://calendar.dynastytypewriter.com/shows/new-year-s-eve-at-dynasty-typewriter-w-guy-branum-more-31-dec
+- About: Stand-up from Guy Branum and friends, a house band, and a champagne toast at midnight. Doors 8, show 9.
+
+### New Year’s Eve comedy at The Crow
+- When: Thursday, December 31, 8:00 PM
+- Where: The Crow, Bergamot Station, Santa Monica, 2525 Michigan Ave, Unit F4, Santa Monica, CA 90404 (Westside)
+- Price: $39
+- Category: Culture
+- Details: https://www.eventbrite.com/e/live-at-the-crow-comedy-show-new-years-eve-celebration-tickets-2001636225834
+- About: An early stand-up show at Bergamot Station, 8 PM, with free parking. Laugh first, decide about midnight later.
+
+### NYE Venetian Masquerade at moss
+- When: Thursday, December 31 to Jan 1, 8:00 PM
+- Where: moss, Venice, 1285 Electric Ave, Venice, CA 90291 (Westside)
+- Price: $44
+- Category: Music
+- Details: https://luma.com/nye.masquerade
+- About: Masks, champagne and dancing a block off Abbot Kinney, 8 PM to 2 AM.
+
+### New Year’s Eve at Santa Monica Proper
+- When: Thursday, December 31 to Jan 1, 8:00 PM
+- Where: Santa Monica Proper Hotel, Santa Monica, 700 Wilshire Blvd, Santa Monica, CA 90401 (Westside)
+- Price: $165
+- Category: Food
+- Details: https://www.houseofcontra.com/events/new-years-eve-at-santa-monica-proper
+- About: Two martinis, passed bites, a DJ and a Ruinart toast at midnight, 8 PM to 1 AM at Palma.
+
 ### Poncho Sanchez New Year’s Eve
 - When: Thursday, December 31, 8:30 PM
 - Where: Catalina Jazz Club, 6725 W Sunset Blvd (Hollywood)
@@ -176,6 +343,70 @@ Updated 2026-12-15. Generated from https://haps.club/ data; times are America/Lo
 - Details: https://www.catalinajazzclub.com/
 - About: Latin jazz to close the year. Early show 8:30, late show 11 PM.
 
+### Sofar Sounds New Year’s Eve at Hollywood Distillery
+- When: Thursday, December 31 to Jan 1, 8:30 PM
+- Where: Hollywood Distillery, Hollywood (Hollywood)
+- Price: From $35
+- Category: Music
+- Details: https://www.sofarsounds.com/events/68308
+- About: Two bands, a DJ and a whiskey toast at midnight, in a distillery that used to be a 1920s mortuary. Doors 8:30.
+
+### Rose Parade
+- When: Friday, January 1, 8:00 AM
+- Where: Colorado Blvd, Pasadena (Eastside)
+- Price: Free curbside
+- Category: Outdoors
+- Details: https://tournamentofroses.com/rose-parade/
+- About: Steps off at 8 AM from Green Street and Orange Grove. The route closes at 10 the night before, so plan the walk in.
+
+### New Year’s Day Sound Bath at the Philosophical Research Society
+- When: Friday, January 1, 2:00 PM
+- Where: Philosophical Research Society, Los Feliz, 3910 Los Feliz Blvd, Los Angeles, CA 90027 (Eastside)
+- Price: From $50
+- Category: Culture
+- Details: https://www.prs.org/events.html
+- About: Kristin Palombo leads two hour-long sessions, at 2 and 4, in the lecture room. A quiet way to start the year.
+
+### Robyn Hitchcock Sings Syd Barrett at Lodge Room
+- When: Wednesday, January 6, 7:00 PM
+- Where: Lodge Room, Highland Park, 104 N Ave 56, Los Angeles, CA 90042 (Eastside)
+- Price: $46
+- Category: Music
+- Details: https://www.lodgeroomhlp.com/shows/robyn-hitchcock-sings-syd-barrett/
+- About: One English eccentric sings another, with David J of Bauhaus on the decks. Doors 7, show 8, all ages.
+
+### LA Art Show at the Convention Center
+- When: Thursday, January 7 to Jan 10, 12:00 PM
+- Where: LA Convention Center, Downtown, 1201 S Figueroa St, Los Angeles, CA 90015 (Downtown)
+- Price: $40
+- Category: Culture
+- Details: https://www.laartshow.com/
+- About: The city’s big art fair, Thursday to Sunday, noon to 7 in the West Hall. Go Thursday before the weekend crowd.
+
+### Metropolitan in 35mm with Whit Stillman at Vidiots
+- When: Thursday, January 7, 7:30 PM
+- Where: Vidiots, Eagle Rock, 4884 Eagle Rock Blvd, Los Angeles, CA 90041 (Eastside)
+- Price: $12
+- Category: Culture
+- Details: https://vidiotsfoundation.org/movies/metropolitan/
+- About: Whit Stillman comes to Eagle Rock with a 35mm print of his first film. 7:30, black tie encouraged.
+
+### Sofar Sounds under the disco ball in Venice
+- When: Friday, January 8, 7:30 PM
+- Where: A dance studio near Abbot Kinney, Venice (Westside)
+- Price: $34
+- Category: Music
+- Details: https://www.sofarsounds.com/events/68693
+- About: Three acts you find out on the night, in a dance studio steps from Abbot Kinney. Everyone gets a seat. Doors 7:30.
+
+### Stanley Jordan Trio at Catalina Jazz Club
+- When: Friday, January 8 to Jan 9, 8:30 PM
+- Where: Catalina Jazz Club, Hollywood, 6725 W Sunset Blvd, Hollywood, CA 90028 (Hollywood)
+- Price: From $52
+- Category: Music
+- Details: https://catalinajazzclub.com/tm-event/stanley-jordan-trio/
+- About: The guitarist who plays with both hands on the fretboard, two nights on Sunset. One show each night at 8:30.
+
 ### Cocktails with a Curator: Building Los Angeles at the Getty
 - When: Saturday, January 9, 4:00 PM
 - Where: Getty Center, Brentwood, 1200 Getty Center Dr, Los Angeles, CA 90049 (Westside)
@@ -183,6 +414,102 @@ Updated 2026-12-15. Generated from https://haps.club/ data; times are America/Lo
 - Category: Culture
 - Details: https://www.getty.edu/calendar/cocktails-with-a-curator-building-los-angeles/
 - About: A curator talk and gallery tour of the Paul R. Williams show, with themed cocktails and appetizers. Tickets on sale Dec 7.
+
+### Soul Train: A New Year’s Dance Party in Little Tokyo
+- When: Saturday, January 9, 6:00 PM
+- Where: Nishi Hongwanji Buddhist Temple, Little Tokyo, 815 1st St, Los Angeles, CA 90012 (Downtown)
+- Price: $75
+- Category: Music
+- Details: https://jaccc.org/events/soul-train-a-new-years-dance-party-shinnenkai/
+- About: The Friends of JACCC throw a New Year’s dance party and shinnenkai. Doors at 6, dancing from 7:30.
+
+### The David Bowie Mix Tape at the Philosophical Research Society
+- When: Saturday, January 9, 7:00 PM
+- Where: Philosophical Research Society, Los Feliz, 3910 Los Feliz Blvd, Los Angeles, CA 90027 (Eastside)
+- Price: From $15
+- Category: Culture
+- Details: https://www.eventbrite.com/e/exp-tv-presents-the-david-bowie-mix-tape-an-evening-of-rare-film-video-tickets-2007054275366
+- About: EXP TV cuts together two hours of rare Bowie: videos, odd TV spots, interviews, even the commercials. 7 PM.
+
+### Second Sundays: Celebrating Doyle Lane at The Huntington
+- When: Sunday, January 10, 11:00 AM
+- Where: The Huntington, San Marino, 1151 Oxford Rd, San Marino, CA 91108 (Eastside)
+- Price: With admission
+- Category: Culture
+- Details: https://www.huntington.org/event/second-sundays-celebrating-doyle-lane
+- About: A second line parade, clay crafts and curator talks for the Los Angeles ceramicist’s show. 11 to 2, reserve ahead.
+
+### Los Angeles Breakfast Club book launch at the Philosophical Research Society
+- When: Sunday, January 10, 3:00 PM
+- Where: Philosophical Research Society, Los Feliz, 3910 Los Feliz Blvd, Los Angeles, CA 90027 (Eastside)
+- Price: From $15
+- Category: Culture
+- Details: https://www.eventbrite.com/e/los-angeles-breakfast-club-book-launch-wsandi-hemmerlein-rachel-skytt-tickets-2006890018068
+- About: The 101-year-old club that hosted Chaplin and Amelia Earhart gets its history told. Sunday at 3.
+
+### Molly Miller Trio at McCabe’s Guitar Shop
+- When: Sunday, January 10, 8:00 PM
+- Where: McCabe’s Guitar Shop, Santa Monica, 3101 Pico Blvd, Santa Monica, CA 90405 (Westside)
+- Price: $30
+- Category: Music
+- Details: https://www.mccabes.com/product/molly-miller-trio/
+- About: A guitar trio that sits between jazz and Americana, in the 150-seat room behind the shop. Sunday at 8.
+
+### Haps Club Happy Hour at OWA Venice
+- When: Tuesday, January 12, 5:00 PM
+- Where: OWA, 1635 Abbot Kinney Blvd, Venice (Westside)
+- Price: RSVP
+- Category: 
+- Details: https://luma.com/hapsclubxowa
+- About: Drinks, bites and new people at the Japanese spot on Abbot Kinney. Come for one drink or three.
+
+### The Labors play reading at the Getty Villa
+- When: Saturday, January 16, 7:00 PM
+- Where: Getty Villa, Pacific Palisades, 17985 Pacific Coast Hwy, Pacific Palisades, CA 90272 (Westside)
+- Price: Free with ticket
+- Category: Culture
+- Details: https://www.getty.edu/calendar/vtl-the-labors/
+- About: Luis Alfaro recasts Herakles as a soldier coming home. An hour, 7 PM, and the ticket gets you into the Villa.
+
+### Spectra: Mechanics at The Wende Museum
+- When: Thursday, January 21, 7:00 PM
+- Where: The Wende Museum, Culver City, 10858 Culver Blvd, Culver City, CA 90230 (Westside)
+- Price: Free with RSVP
+- Category: Music
+- Details: https://wendemuseum.org/event/spectra-mechanics/
+- About: New-music night: Cowell, Gubaidulina, Tania León and Elliott Carter for piano, violin, voice and electronics. 7 PM.
+
+### Keyon Harrold at BroadStage
+- When: Friday, January 22, 7:30 PM
+- Where: BroadStage, Santa Monica, 1310 11th St, Santa Monica, CA 90401 (Westside)
+- Price: From $49
+- Category: Music
+- Details: https://broadstage.org/tickets-shows/calendar/keyon-harrold/
+- About: The trumpeter plays 90 minutes at 7:30. The SMC Jazz Combo plays free on the plaza 45 minutes before.
+
+### Paisley Rekdal at REDCAT
+- When: Friday, January 22, 8:00 PM
+- Where: REDCAT, Downtown, 631 W 2nd St, Los Angeles, CA 90012 (Downtown)
+- Price: $12
+- Category: Culture
+- Details: https://www.redcat.org/events/paisley-rekdal
+- About: An evening of poetry from this year’s Katie Jacobson Writer in Residence. 8 PM, about 75 minutes.
+
+### Haena Yoo and Star Feliz open at REDCAT
+- When: Saturday, January 23 to Apr 4, 6:00 PM
+- Where: REDCAT, Downtown, 631 W 2nd St, Los Angeles, CA 90012 (Downtown)
+- Price: Free
+- Category: Culture
+- Details: https://www.redcat.org/events/winter-exhibition-2027
+- About: Two Los Angeles artists share the gallery through Apr 4. Opening reception Saturday, 6 to 8.
+
+### Rick Holmstrom Band at McCabe’s Guitar Shop
+- When: Sunday, January 24, 8:00 PM
+- Where: McCabe’s Guitar Shop, Santa Monica, 3101 Pico Blvd, Santa Monica, CA 90405 (Westside)
+- Price: $33
+- Category: Music
+- Details: https://www.mccabes.com/product/rick-holmstrom-band/
+- About: Mavis Staples’ guitarist leads his own band, with Steve Berlin of Los Lobos sitting in. Sunday at 8.
 
 ## Always worth knowing (no fixed date)
 
@@ -194,6 +521,9 @@ Updated 2026-12-15. Generated from https://haps.club/ data; times are America/Lo
 - [Cookie Queens](https://www.ticketingcookiequeens.com/): In theaters · Citywide · new
 - [Skylight Books](https://www.skylightbooks.com/): Los Feliz · Eastside
 - [Evergreen at Sabbatikal](https://sabbatikal.com): Sabbatikal, 1224 25th St, Santa Monica · Westside · new
+- [Krampus at Electric Lodge](https://www.simpletix.com/e/krampus-2026-tickets-294544): Electric Lodge, Venice, 1416 Electric Ave, Venice, CA 90291 · Westside
+- [DUNE: The Experience](https://dunetheexperience.com/): 330 S Alameda St, Arts District, 330 S Alameda St, Los Angeles, CA 90013 · Downtown
+- [The Lion King at the Hollywood Pantages](https://www.broadwayinhollywood.com/events/detail/the-lion-king): Hollywood Pantages Theatre, Hollywood, 6233 Hollywood Blvd, Los Angeles, CA 90028 · Hollywood
 
 ### Food
 - [Holly Jolly Christmas Bar at 3rd Base](https://3rdbasehollywood.com/): 3rd Base, Hollywood, 1562 N Cahuenga Blvd, Hollywood, CA 90028 · Hollywood
@@ -227,6 +557,9 @@ Updated 2026-12-15. Generated from https://haps.club/ data; times are America/Lo
 - [Gilbert Perez Bar](https://www.gilbertperezbar.com/): Ventura Blvd, Sherman Oaks, 14633 Ventura Blvd, Sherman Oaks, CA 91403 · Citywide
 - [Birdie G’s](https://www.fairmont.com/en/hotels/los-angeles/fairmont-century-plaza/dining/birdie-gs-la.restaurant.html): Fairmont Century Plaza, Century City, 2025 Avenue of the Stars, Los Angeles, CA 90067 · Westside
 - [The Win~Dow, West Adams](https://www.thewin-dow.la/location/west-adams/): 3701 W Jefferson Blvd, West Adams, 3701 W Jefferson Blvd, Los Angeles, CA 90016 · Mid-City · new
+- [Miracle at The Streamliner](https://www.everywherebeer.com/pages/the-streamliner-la): The Streamliner, Union Station, Downtown · Downtown
+- [Golden Globes Restaurant Week in Beverly Hills](https://lovebeverlyhills.com/events/view/golden-globes-restaurant-week): Beverly Hills · Westside
+- [Dine LA Restaurant Week](https://www.dinela.com/): Restaurants across Los Angeles · Citywide
 
 ### More
 - [LA Kings Holiday Ice Festival](https://link.bucketlisters.com/Tw8k):  · Downtown
@@ -235,7 +568,6 @@ Updated 2026-12-15. Generated from https://haps.club/ data; times are America/Lo
 - [Mic Drop karaoke lounge](https://micdropkaraoke.com/): 8811 Santa Monica Blvd, West Hollywood · Hollywood · new
 - [Sunday Jazz at The World Stage](https://www.leimertparkjazzfestival.org/sunday-jazz): Leimert Park · Mid-City
 - [Alana’s Open Mic](https://www.handstamp.com/e/alanas-open-mic-mar-vista-6b8yr5oj): Mar Vista · Westside
-- [Live jazz at Sam First](https://samfirstbar.com/): 6171 W Century Blvd, Westchester · Westside
 - [The World Stage: Thursday Jam](https://theworldstage.org): The World Stage, Leimert Park · Mid-City
 
 ### Outdoors

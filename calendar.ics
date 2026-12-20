@@ -244,26 +244,39 @@ DTSTART:20261220T190000Z
 DTEND:20261221T003000Z
 SUMMARY:67th Annual LA County Holiday Celebration at Dorothy Chandler Pavi
  lion
-LOCATION:Dorothy Chandler Pavilion\, The Music Center\, Downtown
-DESCRIPTION:Twelve local choirs\, ensembles and dance companies share the 
- stage in one free holiday show. Price: Free with reservation.\nhttps://ww
- w.musiccenter.org/tickets-free-events/tmc-arts/l-a-county-holiday-celebra
- tion/
+LOCATION:Dorothy Chandler Pavilion\, The Music Center\, Downtown\, 135 N G
+ rand Ave\, Los Angeles\, CA 90012
+DESCRIPTION:Twelve local choirs\, ensembles and dance companies in a free 
+ holiday show\, with two performances at 11 AM and 3 PM. Price: Free with 
+ reservation.\nhttps://www.musiccenter.org/tickets-free-events/tmc-arts/l-
+ a-county-holiday-celebration/
 URL:https://www.musiccenter.org/tickets-free-events/tmc-arts/l-a-county-ho
  liday-celebration/
 END:VEVENT
 BEGIN:VEVENT
-UID:fe30744f6c03a66ea5ef@haps.club
+UID:af2e7c9ae2470f6f5271@haps.club
 DTSTAMP:20261215T000000Z
 DTSTART:20261221T040000Z
 DTEND:20261221T070000Z
 SUMMARY:Gracie Abrams at the Kia Forum
 LOCATION:Kia Forum\, 3900 W Manchester Blvd\, Inglewood
-DESCRIPTION:The Look at My Life Tour lands in Inglewood for one night only
- . Price: From $29 (resale).\nhttps://www.tickpick.com/buy-gracie-abrams-t
- ickets-the-kia-forum-12-20-26-8pm/8002244/
+DESCRIPTION:Price: From $29 (resale).\nhttps://www.tickpick.com/buy-gracie
+ -abrams-tickets-the-kia-forum-12-20-26-8pm/8002244/
 URL:https://www.tickpick.com/buy-gracie-abrams-tickets-the-kia-forum-12-20
  -26-8pm/8002244/
+END:VEVENT
+BEGIN:VEVENT
+UID:478cfdd478b90cdc5662@haps.club
+DTSTAMP:20261215T000000Z
+DTSTART:20261221T200000Z
+DTEND:20261221T230000Z
+SUMMARY:Yuletide Caroling at The Original Farmers Market
+LOCATION:The Original Farmers Market\, Fairfax\, 6333 W 3rd St\, Los Angel
+ es\, CA 90036
+DESCRIPTION:Runs Dec 21 - Dec 23. Carolers stroll the Market from noon to 
+ 3\, Monday through Wednesday. Go for lunch and let them find you. Price: 
+ Free.\nhttps://farmersmarketla.com/events
+URL:https://farmersmarketla.com/events
 END:VEVENT
 BEGIN:VEVENT
 UID:50f0da1e659f48cb9018@haps.club
@@ -279,6 +292,272 @@ DESCRIPTION:An outdoor sound bath on the longest night. Bring a mat or bla
 URL:https://www.lacma.org/event/solstice-sound-bath
 END:VEVENT
 BEGIN:VEVENT
+UID:801cce3ef9dd6ca181e3@haps.club
+DTSTAMP:20261215T000000Z
+DTSTART:20261222T020000Z
+DTEND:20261222T030000Z
+SUMMARY:Nightly Snowfall at Palisades Village
+LOCATION:Palisades Village\, Pacific Palisades\, 15225 Palisades Village L
+ n\, Pacific Palisades\, CA 90272
+DESCRIPTION:Runs Dec 21 - Dec 31. Snow falls over the village every evenin
+ g at 6\, through New Year’s Eve. Get a coffee first and stand in it. Pr
+ ice: Free.\nhttps://palisadesvillageca.com/events/nightly-snowfall/
+URL:https://palisadesvillageca.com/events/nightly-snowfall/
+END:VEVENT
+BEGIN:VEVENT
+UID:4d6d9179bb7995038cfd@haps.club
+DTSTAMP:20261215T000000Z
+DTSTART:20261222T023000Z
+DTEND:20261222T040000Z
+SUMMARY:Las Posadas on Olvera Street
+LOCATION:Olvera Street\, Downtown
+DESCRIPTION:Runs Dec 21 - Dec 24. Nine nights\, a tradition here since 193
+ 0. Piñata at 6:30\, procession from the Avila Adobe at 7:15. Price: Free
+ .\nhttps://www.olveraevents.com/olvera-street-las-posadas
+URL:https://www.olveraevents.com/olvera-street-las-posadas
+END:VEVENT
+BEGIN:VEVENT
+UID:158113ed9f0da3b366ea@haps.club
+DTSTAMP:20261215T000000Z
+DTSTART:20261222T220000Z
+DTEND:20261223T003000Z
+SUMMARY:Los Angeles Ballet: The Nutcracker at the Dolby Theatre
+LOCATION:Dolby Theatre\, Hollywood
+DESCRIPTION:Runs Dec 22 - Dec 27. The last week of the run\, with Tchaikov
+ sky played live by the company’s orchestra. Matinees at 2\, evenings at
+  7:30. Price: Tickets.\nhttps://www.losangelesballet.org/2026-2027-season
+ /the-nutcracker
+URL:https://www.losangelesballet.org/2026-2027-season/the-nutcracker
+END:VEVENT
+BEGIN:VEVENT
+UID:aabd54d1738c756e4e84@haps.club
+DTSTAMP:20261215T000000Z
+DTSTART:20261223T220000Z
+DTEND:20261224T030000Z
+SUMMARY:Paul McCarthy’s Chocolate Factory at the Performance Art Museum
+LOCATION:Performance Art Museum\, Chinatown\, 109 W College St\, Los Angel
+ es\, CA 90012
+DESCRIPTION:Runs Dec 23 - Dec 26. Workers cast about 400 chocolate Santas 
+ a day while you watch. Wednesday to Saturday\, 2 to 7\, last day Dec 26. 
+ Price: $5 donation.\nhttps://www.pamuseum.org/program/paul-mccarthys-choc
+ olate-factory/
+URL:https://www.pamuseum.org/program/paul-mccarthys-chocolate-factory/
+END:VEVENT
+BEGIN:VEVENT
+UID:5754c3e4f78d87015a59@haps.club
+DTSTAMP:20261215T000000Z
+DTSTART:20261224T023000Z
+DTEND:20261224T070000Z
+SUMMARY:A Charlie Brown Christmas at Vibrato
+LOCATION:Vibrato Grill Jazz\, Bel Air\, 2930 Beverly Glen Circle\, Los Ang
+ eles\, CA 90077
+DESCRIPTION:Three singers take on Vince Guaraldi’s Christmas album at He
+ rb Alpert’s supper club. Shows at 6:30 and 9. Price: Reservations.\nhtt
+ ps://vibratogrilljazz.com/music/to-be-announced-1-zklhc
+URL:https://vibratogrilljazz.com/music/to-be-announced-1-zklhc
+END:VEVENT
+BEGIN:VEVENT
+UID:69c38085299fc06c043a@haps.club
+DTSTAMP:20261215T000000Z
+DTSTART:20261225T033000Z
+DTEND:20261225T060000Z
+SUMMARY:Ellis Hall’s Funky Soul Christmas Eve Bash at Vibrato
+LOCATION:Vibrato Grill Jazz\, Bel Air\, 2930 Beverly Glen Circle\, Los Ang
+ eles\, CA 90077
+DESCRIPTION:One show on Christmas Eve\, 7:30\, for anyone who would rather
+  hear a soul band than wrap presents. Price: Reservations.\nhttps://vibra
+ togrilljazz.com/
+URL:https://vibratogrilljazz.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:886e5f1360bcad7a0898@haps.club
+DTSTAMP:20261215T000000Z
+DTSTART:20261225T220000Z
+DTEND:20261226T013000Z
+SUMMARY:Christmas Day at the New Beverly: Duck Soup and The Cocoanuts
+LOCATION:New Beverly Cinema\, Fairfax\, 7165 Beverly Blvd\, Los Angeles\, 
+ CA 90036
+DESCRIPTION:A Marx Brothers double feature in 35mm. Duck Soup at 2\, The C
+ ocoanuts at 3:40. Price: Tickets.\nhttps://thenewbev.com/program/december
+ -25-duck-soup-the-cocoanuts/
+URL:https://thenewbev.com/program/december-25-duck-soup-the-cocoanuts/
+END:VEVENT
+BEGIN:VEVENT
+UID:9204c799899c61488620@haps.club
+DTSTAMP:20261215T000000Z
+DTSTART:20261226T000000Z
+DTEND:20261226T053000Z
+SUMMARY:Christmas Day at Vidiots: The Wizard of Oz and Die Hard
+LOCATION:Vidiots\, Eagle Rock
+DESCRIPTION:The Wizard of Oz at 4\, Die Hard at 7. A good place to be when
+  everything else is closed. Price: $13.\nhttps://vidiotsfoundation.org/mo
+ vies/the-wizard-of-oz/
+URL:https://vidiotsfoundation.org/movies/the-wizard-of-oz/
+END:VEVENT
+BEGIN:VEVENT
+UID:7edf320ada2994ab1800@haps.club
+DTSTAMP:20261215T000000Z
+DTSTART:20261226T180000Z
+DTEND:20261227T010000Z
+SUMMARY:Viewing Stones Show at The Huntington
+LOCATION:The Huntington\, San Marino\, 1151 Oxford Rd\, San Marino\, CA 91
+ 108
+DESCRIPTION:Runs Dec 26 - Dec 30. The 37th annual show of suiseki\, stones
+  shaped by nothing but water and time. Daily 10 to 5\, reserve ahead. Pri
+ ce: With admission.\nhttps://www.huntington.org/event/viewing-stones-show
+URL:https://www.huntington.org/event/viewing-stones-show
+END:VEVENT
+BEGIN:VEVENT
+UID:1b758a513e3ced58fa96@haps.club
+DTSTAMP:20261215T000000Z
+DTSTART:20261229T030000Z
+DTEND:20261229T043000Z
+SUMMARY:Santo Contra Hombres Infernales at the Los Feliz 3
+LOCATION:Los Feliz 3\, Los Feliz\, 1822 N Vermont Ave\, Los Angeles\, CA 9
+ 0027
+DESCRIPTION:The masked wrestler’s 1961 film turns 65. Cinematic Void and
+  Lucha VaVoom present it\, 7 PM\, 74 minutes. Price: $16.\nhttps://www.am
+ ericancinematheque.com/now-showing/cinematic-void-presents-santo-contra-h
+ ombres-infernales-12-28-2026/
+URL:https://www.americancinematheque.com/now-showing/cinematic-void-presen
+ ts-santo-contra-hombres-infernales-12-28-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:fd61b402dc40c6e912f6@haps.club
+DTSTAMP:20261215T000000Z
+DTSTART:20261229T033000Z
+DTEND:20261229T060000Z
+SUMMARY:John Mulaney: Mister Whatever at The Wiltern
+LOCATION:The Wiltern\, Koreatown\, 3790 Wilshire Blvd\, Los Angeles\, CA 9
+ 0010
+DESCRIPTION:Runs Dec 28 - Dec 31. Four nights to close out the year\, Mond
+ ay through New Year’s Eve. Show at 7:30. Price: Tickets.\nhttps://www.l
+ ivenation.com/artist/K8vZ917CjDV/john-mulaney-events
+URL:https://www.livenation.com/artist/K8vZ917CjDV/john-mulaney-events
+END:VEVENT
+BEGIN:VEVENT
+UID:6f9aa377706bd2bce98f@haps.club
+DTSTAMP:20261215T000000Z
+DTSTART:20270101T030000Z
+DTEND:20270101T050000Z
+SUMMARY:A Yacht Rock NYE with Christopher Cross at Walt Disney Concert Hal
+ l
+LOCATION:Walt Disney Concert Hall\, Downtown\, 111 S Grand Ave\, Los Angel
+ es\, CA 90012
+DESCRIPTION:Christopher Cross with the Pacific Jazz Orchestra\, one show a
+ t 7. Out in time to walk down to Grand Park. Price: From $112.\nhttps://w
+ ww.laphil.com/events/a-yacht-rock-nye-with-christopher-cross
+URL:https://www.laphil.com/events/a-yacht-rock-nye-with-christopher-cross
+END:VEVENT
+BEGIN:VEVENT
+UID:2521a9358063b01d7303@haps.club
+DTSTAMP:20261215T000000Z
+DTSTART:20270101T030000Z
+DTEND:20270101T083000Z
+SUMMARY:New Year’s Eve with LA Dead Night Allstars at Lodge Room
+LOCATION:Lodge Room\, Highland Park\, 104 N Ave 56\, Los Angeles\, CA 9004
+ 2
+DESCRIPTION:Members of Grateful Shred play the Dead\, with Ween and Steely
+  Dan tribute sets first. Doors 7\, show 8\, all ages. Price: Tickets.\nht
+ tps://www.lodgeroomhlp.com/shows/a-new-years-eve-celebration-with-la-dead
+ -night-allstars/
+URL:https://www.lodgeroomhlp.com/shows/a-new-years-eve-celebration-with-la
+ -dead-night-allstars/
+END:VEVENT
+BEGIN:VEVENT
+UID:ce3cff477e32eddc2491@haps.club
+DTSTAMP:20261215T000000Z
+DTSTART:20270101T040000Z
+DTEND:20270101T090000Z
+SUMMARY:NYELA: Countdown to 2027 at Gloria Molina Grand Park
+LOCATION:Gloria Molina Grand Park\, Downtown
+DESCRIPTION:The city’s free New Year’s Eve\, on three stages. Las Cafe
+ teras and QUITAPENAS play. Price: Free.\nhttps://grandparkla.org/nyela
+URL:https://grandparkla.org/nyela
+END:VEVENT
+BEGIN:VEVENT
+UID:b115f51e58111e6df308@haps.club
+DTSTAMP:20261215T000000Z
+DTSTART:20270101T040000Z
+DTEND:20270101T080000Z
+SUMMARY:New Year’s Eve with The Egyptian Lover at Zebulon
+LOCATION:Zebulon\, Frogtown\, 2478 Fletcher Dr\, Los Angeles\, CA 90039
+DESCRIPTION:The Los Angeles electro original and his 808 see out the year 
+ in Frogtown. Doors at 8. Price: $35.\nhttps://dice.fm/event/l87dql-new-ye
+ ars-eve-concert-with-the-egyptian-lover-31st-dec-zebulon-los-angeles-tick
+ ets
+URL:https://dice.fm/event/l87dql-new-years-eve-concert-with-the-egyptian-l
+ over-31st-dec-zebulon-los-angeles-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:95f290b43b906f37cb2e@haps.club
+DTSTAMP:20261215T000000Z
+DTSTART:20270101T040000Z
+DTEND:20270101T074500Z
+SUMMARY:NYE with Ozomatli and Cut Chemist at The Mint
+LOCATION:The Mint\, Pico\, 6010 W Pico Blvd\, Los Angeles\, CA 90035
+DESCRIPTION:Two hometown institutions in a small room on Pico\, with Coche
+ mea opening. 8 PM. Price: $95.\nhttps://dice.fm/event/pgyv7k-nye-with-ozo
+ matli-and-cut-chemist-with-cochemea-31st-dec-the-mint-los-angeles-tickets
+URL:https://dice.fm/event/pgyv7k-nye-with-ozomatli-and-cut-chemist-with-co
+ chemea-31st-dec-the-mint-los-angeles-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:3dc79673ca2507798b76@haps.club
+DTSTAMP:20261215T000000Z
+DTSTART:20270101T040000Z
+DTEND:20270101T083000Z
+SUMMARY:New Year’s Eve at Dynasty Typewriter
+LOCATION:Dynasty Typewriter\, Westlake\, 2511 Wilshire Blvd\, Los Angeles\
+ , CA 90057
+DESCRIPTION:Stand-up from Guy Branum and friends\, a house band\, and a ch
+ ampagne toast at midnight. Doors 8\, show 9. Price: $45.\nhttps://calenda
+ r.dynastytypewriter.com/shows/new-year-s-eve-at-dynasty-typewriter-w-guy-
+ branum-more-31-dec
+URL:https://calendar.dynastytypewriter.com/shows/new-year-s-eve-at-dynasty
+ -typewriter-w-guy-branum-more-31-dec
+END:VEVENT
+BEGIN:VEVENT
+UID:67de981f7e15a78f4360@haps.club
+DTSTAMP:20261215T000000Z
+DTSTART:20270101T040000Z
+DTEND:20270101T060000Z
+SUMMARY:New Year’s Eve comedy at The Crow
+LOCATION:The Crow\, Bergamot Station\, Santa Monica\, 2525 Michigan Ave\, 
+ Unit F4\, Santa Monica\, CA 90404
+DESCRIPTION:An early stand-up show at Bergamot Station\, 8 PM\, with free 
+ parking. Laugh first\, decide about midnight later. Price: $39.\nhttps://
+ www.eventbrite.com/e/live-at-the-crow-comedy-show-new-years-eve-celebrati
+ on-tickets-2001636225834
+URL:https://www.eventbrite.com/e/live-at-the-crow-comedy-show-new-years-ev
+ e-celebration-tickets-2001636225834
+END:VEVENT
+BEGIN:VEVENT
+UID:5593758023a3deb3cff6@haps.club
+DTSTAMP:20261215T000000Z
+DTSTART:20270101T040000Z
+DTEND:20270101T100000Z
+SUMMARY:NYE Venetian Masquerade at moss
+LOCATION:moss\, Venice\, 1285 Electric Ave\, Venice\, CA 90291
+DESCRIPTION:Masks\, champagne and dancing a block off Abbot Kinney\, 8 PM 
+ to 2 AM. Price: $44.\nhttps://luma.com/nye.masquerade
+URL:https://luma.com/nye.masquerade
+END:VEVENT
+BEGIN:VEVENT
+UID:7d135a8d93c490e0274b@haps.club
+DTSTAMP:20261215T000000Z
+DTSTART:20270101T040000Z
+DTEND:20270101T090000Z
+SUMMARY:New Year’s Eve at Santa Monica Proper
+LOCATION:Santa Monica Proper Hotel\, Santa Monica\, 700 Wilshire Blvd\, Sa
+ nta Monica\, CA 90401
+DESCRIPTION:Two martinis\, passed bites\, a DJ and a Ruinart toast at midn
+ ight\, 8 PM to 1 AM at Palma. Price: $165.\nhttps://www.houseofcontra.com
+ /events/new-years-eve-at-santa-monica-proper
+URL:https://www.houseofcontra.com/events/new-years-eve-at-santa-monica-pro
+ per
+END:VEVENT
+BEGIN:VEVENT
 UID:de3321d5b2022e847c6a@haps.club
 DTSTAMP:20261215T000000Z
 DTSTART:20270101T043000Z
@@ -288,6 +567,107 @@ LOCATION:Catalina Jazz Club\, 6725 W Sunset Blvd
 DESCRIPTION:Latin jazz to close the year. Early show 8:30\, late show 11 P
  M. Price: From $78.\nhttps://www.catalinajazzclub.com/
 URL:https://www.catalinajazzclub.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:fbc092312b2c7a7f266a@haps.club
+DTSTAMP:20261215T000000Z
+DTSTART:20270101T043000Z
+DTEND:20270101T083000Z
+SUMMARY:Sofar Sounds New Year’s Eve at Hollywood Distillery
+LOCATION:Hollywood Distillery\, Hollywood
+DESCRIPTION:Two bands\, a DJ and a whiskey toast at midnight\, in a distil
+ lery that used to be a 1920s mortuary. Doors 8:30. Price: From $35.\nhttp
+ s://www.sofarsounds.com/events/68308
+URL:https://www.sofarsounds.com/events/68308
+END:VEVENT
+BEGIN:VEVENT
+UID:9688f2da31d57e2160ec@haps.club
+DTSTAMP:20261215T000000Z
+DTSTART:20270101T160000Z
+DTEND:20270101T180000Z
+SUMMARY:Rose Parade
+LOCATION:Colorado Blvd\, Pasadena
+DESCRIPTION:Steps off at 8 AM from Green Street and Orange Grove. The rout
+ e closes at 10 the night before\, so plan the walk in. Price: Free curbsi
+ de.\nhttps://tournamentofroses.com/rose-parade/
+URL:https://tournamentofroses.com/rose-parade/
+END:VEVENT
+BEGIN:VEVENT
+UID:852fe6774adf0342129f@haps.club
+DTSTAMP:20261215T000000Z
+DTSTART:20270101T220000Z
+DTEND:20270102T010000Z
+SUMMARY:New Year’s Day Sound Bath at the Philosophical Research Society
+LOCATION:Philosophical Research Society\, Los Feliz\, 3910 Los Feliz Blvd\
+ , Los Angeles\, CA 90027
+DESCRIPTION:Kristin Palombo leads two hour-long sessions\, at 2 and 4\, in
+  the lecture room. A quiet way to start the year. Price: From $50.\nhttps
+ ://www.prs.org/events.html
+URL:https://www.prs.org/events.html
+END:VEVENT
+BEGIN:VEVENT
+UID:d981860fccedc94d8c9d@haps.club
+DTSTAMP:20261215T000000Z
+DTSTART:20270107T030000Z
+DTEND:20270107T063000Z
+SUMMARY:Robyn Hitchcock Sings Syd Barrett at Lodge Room
+LOCATION:Lodge Room\, Highland Park\, 104 N Ave 56\, Los Angeles\, CA 9004
+ 2
+DESCRIPTION:One English eccentric sings another\, with David J of Bauhaus 
+ on the decks. Doors 7\, show 8\, all ages. Price: $46.\nhttps://www.lodge
+ roomhlp.com/shows/robyn-hitchcock-sings-syd-barrett/
+URL:https://www.lodgeroomhlp.com/shows/robyn-hitchcock-sings-syd-barrett/
+END:VEVENT
+BEGIN:VEVENT
+UID:de4cac3674f1b62bdb66@haps.club
+DTSTAMP:20261215T000000Z
+DTSTART:20270107T200000Z
+DTEND:20270108T030000Z
+SUMMARY:LA Art Show at the Convention Center
+LOCATION:LA Convention Center\, Downtown\, 1201 S Figueroa St\, Los Angele
+ s\, CA 90015
+DESCRIPTION:Runs Jan 7 - Jan 10. The city’s big art fair\, Thursday to S
+ unday\, noon to 7 in the West Hall. Go Thursday before the weekend crowd.
+  Price: $40.\nhttps://www.laartshow.com/
+URL:https://www.laartshow.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:5fe6af09e7d17fe029ff@haps.club
+DTSTAMP:20261215T000000Z
+DTSTART:20270108T033000Z
+DTEND:20270108T053000Z
+SUMMARY:Metropolitan in 35mm with Whit Stillman at Vidiots
+LOCATION:Vidiots\, Eagle Rock\, 4884 Eagle Rock Blvd\, Los Angeles\, CA 90
+ 041
+DESCRIPTION:Whit Stillman comes to Eagle Rock with a 35mm print of his fir
+ st film. 7:30\, black tie encouraged. Price: $12.\nhttps://vidiotsfoundat
+ ion.org/movies/metropolitan/
+URL:https://vidiotsfoundation.org/movies/metropolitan/
+END:VEVENT
+BEGIN:VEVENT
+UID:e5758197c3d1a49ac3b5@haps.club
+DTSTAMP:20261215T000000Z
+DTSTART:20270109T033000Z
+DTEND:20270109T060000Z
+SUMMARY:Sofar Sounds under the disco ball in Venice
+LOCATION:A dance studio near Abbot Kinney\, Venice
+DESCRIPTION:Three acts you find out on the night\, in a dance studio steps
+  from Abbot Kinney. Everyone gets a seat. Doors 7:30. Price: $34.\nhttps:
+ //www.sofarsounds.com/events/68693
+URL:https://www.sofarsounds.com/events/68693
+END:VEVENT
+BEGIN:VEVENT
+UID:b7e0e524a8a7fa0ba1f1@haps.club
+DTSTAMP:20261215T000000Z
+DTSTART:20270109T043000Z
+DTEND:20270109T063000Z
+SUMMARY:Stanley Jordan Trio at Catalina Jazz Club
+LOCATION:Catalina Jazz Club\, Hollywood\, 6725 W Sunset Blvd\, Hollywood\,
+  CA 90028
+DESCRIPTION:Runs Jan 8 - Jan 9. The guitarist who plays with both hands on
+  the fretboard\, two nights on Sunset. One show each night at 8:30. Price
+ : From $52.\nhttps://catalinajazzclub.com/tm-event/stanley-jordan-trio/
+URL:https://catalinajazzclub.com/tm-event/stanley-jordan-trio/
 END:VEVENT
 BEGIN:VEVENT
 UID:fd8f7ac6547d81f135f4@haps.club
@@ -303,5 +683,165 @@ DESCRIPTION:A curator talk and gallery tour of the Paul R. Williams show\,
  geles/
 URL:https://www.getty.edu/calendar/cocktails-with-a-curator-building-los-a
  ngeles/
+END:VEVENT
+BEGIN:VEVENT
+UID:641fbd3a5d868d569d90@haps.club
+DTSTAMP:20261215T000000Z
+DTSTART:20270110T020000Z
+DTEND:20270110T070000Z
+SUMMARY:Soul Train: A New Year’s Dance Party in Little Tokyo
+LOCATION:Nishi Hongwanji Buddhist Temple\, Little Tokyo\, 815 1st St\, Los
+  Angeles\, CA 90012
+DESCRIPTION:The Friends of JACCC throw a New Year’s dance party and shin
+ nenkai. Doors at 6\, dancing from 7:30. Price: $75.\nhttps://jaccc.org/ev
+ ents/soul-train-a-new-years-dance-party-shinnenkai/
+URL:https://jaccc.org/events/soul-train-a-new-years-dance-party-shinnenkai
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:191aeae34bac16d90ddf@haps.club
+DTSTAMP:20261215T000000Z
+DTSTART:20270110T030000Z
+DTEND:20270110T050000Z
+SUMMARY:The David Bowie Mix Tape at the Philosophical Research Society
+LOCATION:Philosophical Research Society\, Los Feliz\, 3910 Los Feliz Blvd\
+ , Los Angeles\, CA 90027
+DESCRIPTION:EXP TV cuts together two hours of rare Bowie: videos\, odd TV 
+ spots\, interviews\, even the commercials. 7 PM. Price: From $15.\nhttps:
+ //www.eventbrite.com/e/exp-tv-presents-the-david-bowie-mix-tape-an-evenin
+ g-of-rare-film-video-tickets-2007054275366
+URL:https://www.eventbrite.com/e/exp-tv-presents-the-david-bowie-mix-tape-
+ an-evening-of-rare-film-video-tickets-2007054275366
+END:VEVENT
+BEGIN:VEVENT
+UID:b05039a1ce65c1f20042@haps.club
+DTSTAMP:20261215T000000Z
+DTSTART:20270110T190000Z
+DTEND:20270110T220000Z
+SUMMARY:Second Sundays: Celebrating Doyle Lane at The Huntington
+LOCATION:The Huntington\, San Marino\, 1151 Oxford Rd\, San Marino\, CA 91
+ 108
+DESCRIPTION:A second line parade\, clay crafts and curator talks for the L
+ os Angeles ceramicist’s show. 11 to 2\, reserve ahead. Price: With admi
+ ssion.\nhttps://www.huntington.org/event/second-sundays-celebrating-doyle
+ -lane
+URL:https://www.huntington.org/event/second-sundays-celebrating-doyle-lane
+END:VEVENT
+BEGIN:VEVENT
+UID:97e85a5b538757b6c822@haps.club
+DTSTAMP:20261215T000000Z
+DTSTART:20270110T230000Z
+DTEND:20270111T003000Z
+SUMMARY:Los Angeles Breakfast Club book launch at the Philosophical Resear
+ ch Society
+LOCATION:Philosophical Research Society\, Los Feliz\, 3910 Los Feliz Blvd\
+ , Los Angeles\, CA 90027
+DESCRIPTION:The 101-year-old club that hosted Chaplin and Amelia Earhart g
+ ets its history told. Sunday at 3. Price: From $15.\nhttps://www.eventbri
+ te.com/e/los-angeles-breakfast-club-book-launch-wsandi-hemmerlein-rachel-
+ skytt-tickets-2006890018068
+URL:https://www.eventbrite.com/e/los-angeles-breakfast-club-book-launch-ws
+ andi-hemmerlein-rachel-skytt-tickets-2006890018068
+END:VEVENT
+BEGIN:VEVENT
+UID:c234983a3a6e7678935e@haps.club
+DTSTAMP:20261215T000000Z
+DTSTART:20270111T040000Z
+DTEND:20270111T060000Z
+SUMMARY:Molly Miller Trio at McCabe’s Guitar Shop
+LOCATION:McCabe’s Guitar Shop\, Santa Monica\, 3101 Pico Blvd\, Santa Mo
+ nica\, CA 90405
+DESCRIPTION:A guitar trio that sits between jazz and Americana\, in the 15
+ 0-seat room behind the shop. Sunday at 8. Price: $30.\nhttps://www.mccabe
+ s.com/product/molly-miller-trio/
+URL:https://www.mccabes.com/product/molly-miller-trio/
+END:VEVENT
+BEGIN:VEVENT
+UID:074a0adb7a9c0dbf72d1@haps.club
+DTSTAMP:20261215T000000Z
+DTSTART:20270113T010000Z
+DTEND:20270113T040000Z
+SUMMARY:Haps Club Happy Hour at OWA Venice
+LOCATION:OWA\, 1635 Abbot Kinney Blvd\, Venice
+DESCRIPTION:Drinks\, bites and new people at the Japanese spot on Abbot Ki
+ nney. Come for one drink or three. Price: RSVP.\nhttps://luma.com/hapsclu
+ bxowa
+URL:https://luma.com/hapsclubxowa
+END:VEVENT
+BEGIN:VEVENT
+UID:aeb6fbdb690eaf8460dc@haps.club
+DTSTAMP:20261215T000000Z
+DTSTART:20270117T030000Z
+DTEND:20270117T040000Z
+SUMMARY:The Labors play reading at the Getty Villa
+LOCATION:Getty Villa\, Pacific Palisades\, 17985 Pacific Coast Hwy\, Pacif
+ ic Palisades\, CA 90272
+DESCRIPTION:Luis Alfaro recasts Herakles as a soldier coming home. An hour
+ \, 7 PM\, and the ticket gets you into the Villa. Price: Free with ticket
+ .\nhttps://www.getty.edu/calendar/vtl-the-labors/
+URL:https://www.getty.edu/calendar/vtl-the-labors/
+END:VEVENT
+BEGIN:VEVENT
+UID:df57a2fe4f0fb54cefd7@haps.club
+DTSTAMP:20261215T000000Z
+DTSTART:20270122T030000Z
+DTEND:20270122T050000Z
+SUMMARY:Spectra: Mechanics at The Wende Museum
+LOCATION:The Wende Museum\, Culver City\, 10858 Culver Blvd\, Culver City\
+ , CA 90230
+DESCRIPTION:New-music night: Cowell\, Gubaidulina\, Tania León and Elliot
+ t Carter for piano\, violin\, voice and electronics. 7 PM. Price: Free wi
+ th RSVP.\nhttps://wendemuseum.org/event/spectra-mechanics/
+URL:https://wendemuseum.org/event/spectra-mechanics/
+END:VEVENT
+BEGIN:VEVENT
+UID:65ad435a3ef1fbcda887@haps.club
+DTSTAMP:20261215T000000Z
+DTSTART:20270123T033000Z
+DTEND:20270123T050000Z
+SUMMARY:Keyon Harrold at BroadStage
+LOCATION:BroadStage\, Santa Monica\, 1310 11th St\, Santa Monica\, CA 9040
+ 1
+DESCRIPTION:The trumpeter plays 90 minutes at 7:30. The SMC Jazz Combo pla
+ ys free on the plaza 45 minutes before. Price: From $49.\nhttps://broadst
+ age.org/tickets-shows/calendar/keyon-harrold/
+URL:https://broadstage.org/tickets-shows/calendar/keyon-harrold/
+END:VEVENT
+BEGIN:VEVENT
+UID:2a8df25a093bd84803fd@haps.club
+DTSTAMP:20261215T000000Z
+DTSTART:20270123T040000Z
+DTEND:20270123T051500Z
+SUMMARY:Paisley Rekdal at REDCAT
+LOCATION:REDCAT\, Downtown\, 631 W 2nd St\, Los Angeles\, CA 90012
+DESCRIPTION:An evening of poetry from this year’s Katie Jacobson Writer 
+ in Residence. 8 PM\, about 75 minutes. Price: $12.\nhttps://www.redcat.or
+ g/events/paisley-rekdal
+URL:https://www.redcat.org/events/paisley-rekdal
+END:VEVENT
+BEGIN:VEVENT
+UID:8ee994f174c329e5a675@haps.club
+DTSTAMP:20261215T000000Z
+DTSTART:20270124T020000Z
+DTEND:20270124T040000Z
+SUMMARY:Haena Yoo and Star Feliz open at REDCAT
+LOCATION:REDCAT\, Downtown\, 631 W 2nd St\, Los Angeles\, CA 90012
+DESCRIPTION:Runs Jan 23 - Apr 4. Two Los Angeles artists share the gallery
+  through Apr 4. Opening reception Saturday\, 6 to 8. Price: Free.\nhttps:
+ //www.redcat.org/events/winter-exhibition-2027
+URL:https://www.redcat.org/events/winter-exhibition-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:5d231f80d48ea56eab59@haps.club
+DTSTAMP:20261215T000000Z
+DTSTART:20270125T040000Z
+DTEND:20270125T060000Z
+SUMMARY:Rick Holmstrom Band at McCabe’s Guitar Shop
+LOCATION:McCabe’s Guitar Shop\, Santa Monica\, 3101 Pico Blvd\, Santa Mo
+ nica\, CA 90405
+DESCRIPTION:Mavis Staples’ guitarist leads his own band\, with Steve Ber
+ lin of Los Lobos sitting in. Sunday at 8. Price: $33.\nhttps://www.mccabe
+ s.com/product/rick-holmstrom-band/
+URL:https://www.mccabes.com/product/rick-holmstrom-band/
 END:VEVENT
 END:VCALENDAR
