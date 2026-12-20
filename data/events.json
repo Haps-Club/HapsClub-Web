@@ -228,21 +228,6 @@
       "addr": "87 W Sierra Madre Blvd, Sierra Madre, CA 91024"
     },
     {
-      "title": "Yuletide Cinemaland at Heritage Square",
-      "month": "NOV",
-      "day": "28",
-      "cat": "Outdoors",
-      "tags": "outdoors culture",
-      "area": "eastside",
-      "where": "Heritage Square Museum, Montecito Heights",
-      "price": "Tickets",
-      "link": "https://www.streetfoodcinema.com",
-      "tagline": "Outdoor holiday movies on select nights, starting with The Grinch on Nov 28. Gates 5:30, check each date.",
-      "starts": "20261128T173000",
-      "ends": "20261219T235900",
-      "addr": "3800 Homer St, Los Angeles, CA 90031"
-    },
-    {
       "title": "Hopscotch opens at West Harbor",
       "month": "DEC",
       "day": "11",
@@ -301,49 +286,6 @@
       "starts": "20261212T200000",
       "ends": "20270110T211000",
       "addr": "135 N Grand Ave, Los Angeles, CA 90012"
-    },
-    {
-      "title": "Veronica Swift at Catalina Jazz Club",
-      "month": "DEC",
-      "day": "18",
-      "cat": "Music",
-      "tags": "music date",
-      "area": "hollywood",
-      "where": "Catalina Jazz Club, 6725 W Sunset Blvd",
-      "price": "Tickets",
-      "link": "https://www.catalinajazzclub.com/",
-      "tagline": "A powerhouse jazz vocalist for two nights in Hollywood.",
-      "starts": "20261218T203000",
-      "ends": "20261219T223000"
-    },
-    {
-      "title": "2001: A Space Odyssey at LACMA",
-      "month": "DEC",
-      "day": "19",
-      "cat": "Culture",
-      "tags": "culture date",
-      "area": "midcity",
-      "where": "LACMA, Miracle Mile",
-      "price": "$10",
-      "link": "https://www.lacma.org/event/2001-space-odyssey",
-      "tagline": "Kubrick on a big screen for Third Weekends, paired with the Home of the Future show. 6 PM.",
-      "starts": "20261219T180000",
-      "ends": "20261219T200000",
-      "addr": "5905 Wilshire Blvd, Los Angeles, CA 90036"
-    },
-    {
-      "title": "The Hot Sardines: Holiday Stomp",
-      "month": "DEC",
-      "day": "19",
-      "cat": "Music",
-      "tags": "music date",
-      "area": "westside",
-      "where": "BroadStage, Santa Monica",
-      "price": "Tickets",
-      "link": "https://www.broadstage.org/tickets-shows/calendar/the-hot-sardines-holiday-stomp/",
-      "tagline": "Hot jazz, swing, and tap for the holidays.",
-      "starts": "20261219T193000",
-      "ends": "20261219T211000"
     },
     {
       "title": "67th Annual LA County Holiday Celebration at Dorothy Chandler Pavilion",
