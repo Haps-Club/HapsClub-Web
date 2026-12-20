@@ -29,10 +29,6 @@ HREF = "/guides/live-jazz-los-angeles/"
 
 # (anchor-group, name, detail, url, tags, street address, locality)
 VENUES = [
- ("listen", "Sam First",
-  "6171 W Century Blvd, a short walk from the LAX terminals · Tuesday to Saturday · two sets, around 7:30pm and 9:30pm · "
-  "$33.60 to $39.20 a set, fee included · one ticket covers one set.",
-  "https://www.samfirstbar.com/", [("Listening room", "cat")], "6171 W Century Blvd #180", "Los Angeles"),
  ("listen", "The World Stage",
   "4321 Degnan Blvd, Leimert Park · concerts most Friday and Saturday evenings · Thursday instrumental jam 8 to 11pm, "
   "$5 suggested donation · Sunday vocal jam 8 to 11pm, $5 suggested donation.",
@@ -62,8 +58,8 @@ VENUES = [
 
 def build():
     url = SITE + HREF
-    title = "Live Jazz in Los Angeles: 7 Clubs and What Each Costs"
-    desc = ("Where to hear live jazz in Los Angeles: seven clubs sorted by the night you want, "
+    title = "Live Jazz in Los Angeles: 6 Clubs and What Each Costs"
+    desc = ("Where to hear live jazz in Los Angeles: six clubs sorted by the night you want, "
             "with nights, set times, covers and minimums read off each club's own site.")
     nodes = [webpage(title, url, desc, PUB, TODAY), breadcrumb("Live jazz", url),
              {"@type": "ItemList", "name": "Where to hear live jazz in Los Angeles", "url": url,
@@ -77,17 +73,16 @@ def build():
     rows = lambda g: [place(n, d, "music", u, t) for (gg, n, d, u, t, _, _) in VENUES if gg == g]
     b = head(title, desc, url, ld(nodes))
     b += ghero("Los&nbsp;Angeles &middot; citywide", "Live jazz in LA, <em>by the night you want</em>",
-               "Seven rooms with music most nights, and what each one actually costs.")
+               "Six rooms with music most nights, and what each one actually costs.")
     b += facts([("Cheapest night", "World Stage jam, $5"), ("Most nights", "The Baked Potato, nightly"),
-                ("Best first visit", "Sam First"), ("Checked", CHECKED)])
+                ("Best first visit", "The World Stage"), ("Checked", CHECKED)])
     b += jump([("Just listen", "listen", "music"), ("Dinner and a show", "dinner", "food"),
                ("Late and loose", "late", "drink"), ("What it costs", "cost", "ticket"),
                ("This week", "this-week", "clock")])
     b += intro(["You can hear live jazz in Los&nbsp;Angeles almost any night of the week, and most people who live here never do. The clubs are small, spread out, and each one works differently: some sell a ticket per set, some add a dinner minimum, one asks for five dollars at the door.",
                 "So this is sorted by the kind of night you want, not ranked. Every night, time and price below was read on the club's own site, and each club is linked so you can check tonight's lineup."])
-    b += sec("Just listen", "Two rooms built for the music.",
-             ["<b>Sam First</b> is the one to start with. It is a nonprofit listening room a short walk from the LAX terminals, with no raised stage, so the band is at eye level a few feet away. Two sets a night, Tuesday to Saturday, and you buy a ticket for one set at a time. Tuesdays are hosted by pianist Gerald Clayton: a house band set at 7:30pm, then a jam session.",
-              "<b>The World Stage</b> in Leimert Park was founded in 1989 by drummer Billy Higgins and poet Kamau Daaood, and it holds 100 people. Concerts are mostly Friday and Saturday evenings. The Thursday instrumental jam and the Sunday vocal jam both run 8 to 11pm for a $5 suggested donation, which makes them the least expensive good night on this list."],
+    b += sec("Just listen", "A room built for the music.",
+             ["<b>The World Stage</b> in Leimert Park was founded in 1989 by drummer Billy Higgins and poet Kamau Daaood, and it holds 100 people. Concerts are mostly Friday and Saturday evenings. The Thursday instrumental jam and the Sunday vocal jam both run 8 to 11pm for a $5 suggested donation, which makes them the least expensive good night on this list."],
              "listen")
     b += placelist(rows("listen"))
     b += sec("Dinner and a show", "A table, a meal and a set.",
@@ -104,14 +99,13 @@ def build():
     b += sec("What it costs", "The ticket is only part of it.",
              ["The price on the listing is rarely the whole bill. Here is how each club charges, so the night costs what you expected."], "cost")
     b += table(["Club", "You pay", "On top of that"], [
-        ["Sam First", "$33.60 to $39.20 a set", "Nothing required. One ticket is one set."],
         ["The World Stage", "$5 suggested for jams, $15 to $20 for concerts", "Nothing required."],
         ["Catalina Jazz Club", "Show ticket, most $41 to $83", "Entree or two-item minimum per person."],
         ["Vibrato Grill Jazz", "Cover, $20 to $75", "$50 dining minimum at a table, $30 at the bar."],
         ["Blue Note Los&nbsp;Angeles", "Show ticket, sold through TicketWeb", "$20 food and drink minimum at tables."],
         ["The Baked Potato", "Most nights $20 to $50 a set", "$6.25 fee per ticket."]])
     b += oneline("If you only do one thing",
-        "The early set at Sam First on a Friday or Saturday. Buy the 7:30pm ticket, sit close, and you are out by nine with the rest of the night still open.")
+        "A Friday or Saturday concert at The World Stage. A hundred seats in Leimert Park, $15 to $20, and nothing else to buy.")
     b += sec("What we could not verify", "Left off on purpose.",
              ["<b>Jazz at LACMA</b>, the free Friday evening series, runs from May to October and no 2027 start date has been posted, so it is not on the list until it returns. Blue Note prints ticket prices only on TicketWeb, and Vibrato shows each night's cover only on Resy, so we give the range each club states. The Lighthouse does not post a cover for its jazz nights and lists its opening hours two different ways; call before you drive down.",
               "If you spot something that has changed, <a href=\"/about#tip\">tell us</a> and it gets fixed on the next check."])
@@ -127,7 +121,7 @@ def build():
 if __name__ == "__main__":
     build()
     best.NEW_GUIDES = [(HREF, "music", "Citywide · checked on each club's site", "Live Jazz in Los Angeles",
-                        "Seven clubs sorted by the night you want, with nights, set times, covers and minimums.",
+                        "Six clubs sorted by the night you want, with nights, set times, covers and minimums.",
                         "monthly", "0.8")]
     best.register()
     print("built guides/live-jazz-los-angeles; registered in index, sitemap, llms.txt")

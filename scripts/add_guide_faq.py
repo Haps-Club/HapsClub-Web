@@ -96,7 +96,7 @@ FAQ.update({
   ("What are free date ideas in LA?",
    "Griffith Observatory at night (free, open until 10pm Tuesday to Sunday), The Broad and the Hammer (both free), the free self-guided tour of Walt Disney Concert Hall, and the Getty, which is free with a timed reservation."),
   ("What are romantic things to do in LA at night?",
-   "Griffith Observatory's lawn over the city lights, the Getty on a Saturday when it stays open until 9pm, a sunset trail ride at Sunset Ranch Hollywood, or a jazz set at Sam First or Catalina Jazz Club."),
+   "Griffith Observatory's lawn over the city lights, the Getty on a Saturday when it stays open until 9pm, a sunset trail ride at Sunset Ranch Hollywood, or a jazz set at Catalina Jazz Club."),
   ("What are good rainy day date ideas in Los Angeles?",
    "A double feature on film at the New Beverly, Vidiots in Eagle Rock, bowling at Highland Park Bowl, the Academy Museum after 4:30pm for $18, or The Last Bookstore, open until 11pm Wednesday to Saturday."),
   ("Where can you see comedy on a date in LA?",

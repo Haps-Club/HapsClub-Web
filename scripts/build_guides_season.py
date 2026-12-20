@@ -454,9 +454,6 @@ DATES = [
  ("big", "Catalina Jazz Club, Hollywood",
   "6725 Sunset Blvd · tickets roughly $33–$83 plus an entrée or two-item minimum · doors 7pm, show 8:30pm.",
   "music", "https://www.catalinajazzclub.com", [("Jazz", "cat")]),
- ("big", "Sam First, near LAX",
-  "6171 W Century Blvd · doors 6pm, sets around 7:30pm and 9:30pm · the room asks you not to talk through the music.",
-  "music", "https://samfirstbar.com/upcoming-shows", [("Jazz", "cat"), ("Westside", "cat")]),
  ("big", "Geffen Playhouse, Westwood",
   "10886 Le Conte Ave · Purpose, directed by Phylicia Rashad, through Dec 20, 2026 · Liberation from Jan 27, 2027.",
   "art", "https://www.geffenplayhouse.org", [("Theater", "cat"), ("Westside", "cat")]),
@@ -517,7 +514,7 @@ def build_dates():
              "activity")
     b += placelist(rows("activity"))
     b += sec("Big nights", "Book these.",
-             ["<b>Largo</b> is the best comedy room in the city: forty dollars, no phones, and you never quite know who will turn up. For music, <b>Sam First</b> near LAX is a small jazz room where people actually listen, and <b>Catalina</b> on Sunset is the dinner-and-a-set version. The <b>Geffen</b> in Westwood is the theater night, and the <b>Magic Castle</b> is the one to save for when a member owes you a favour."],
+             ["<b>Largo</b> is the best comedy room in the city: forty dollars, no phones, and you never quite know who will turn up. For music, <b>Catalina</b> on Sunset is dinner and a jazz set at the same table. The <b>Geffen</b> in Westwood is the theater night, and the <b>Magic Castle</b> is the one to save for when a member owes you a favour."],
              "big")
     b += placelist(rows("big"))
     b += sec("Free", "The good ones cost nothing.",
