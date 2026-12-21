@@ -145,8 +145,48 @@ def dated(x):
     return bool(x.get("starts") or x.get("ends")) and (x.get("month") or "").upper() in MONTHS
 
 
+NOW = ""  # Pacific stamp of this build, set in build()
+
+
+def run_state(x):
+    """How a dated item should be labelled.
+    ("run", end)    already open and still going: show "Now" and its closing date,
+                    never the opening date (which reads as a past event).
+    ("closes", end) only a closing date is known: show that date as "Ends".
+    None            one-time event, or a run that has not opened yet: show its start date."""
+    if not dated(x):
+        return None
+    s, en = x.get("starts"), x.get("ends")
+    if s and en and s[:8] < NOW[:8] and en[:8] > s[:8]:
+        return ("run", en)
+    if en and not s:
+        return ("closes", en)
+    return None
+
+
+def short_date(stamp):
+    return f"{MONTHS[int(stamp[4:6]) - 1].title()}\u00a0{int(stamp[6:8])}"
+
+
+def when_text(x):
+    """Short date for the ticker and auto-promoted cards."""
+    st = run_state(x)
+    if st:
+        return "Ends " + short_date(st[1])
+    return (x.get("month") or "").title() + " " + str(x.get("day") or "")
+
+
 def sort_key(x):
-    return (0, x.get("starts") or x.get("ends") or "") if dated(x) else (1, "")
+    """This week first (one-time events by start, runs in their last days by closing date),
+    then the other open runs with the soonest closing first, then later events, then evergreen."""
+    if not dated(x):
+        return (3, "")
+    week = (datetime.strptime(NOW[:8], "%Y%m%d") + timedelta(days=7)).strftime("%Y%m%d")
+    st = run_state(x)
+    if st and st[0] == "run":
+        return (0 if st[1][:8] <= week else 1, st[1])
+    key = x.get("starts") or x.get("ends") or ""
+    return (0 if key[:8] <= week else 2, key)
 
 
 # ---------- components ----------
@@ -211,7 +251,17 @@ def row(x):
     t = first_tag(x)
     label, cls = CATS[t]
     month = (x.get("month") or "").upper()
-    if month in MONTHS:
+    st = run_state(x)
+    if st:
+        end = st[1]
+        left = (datetime.strptime(end[:8], "%Y%m%d") - datetime.strptime(NOW[:8], "%Y%m%d")).days
+        on = short_date(end)
+        if st[0] == "run":
+            d = "Now"
+            small = "Last day<br>today" if left <= 0 else (f"Last days<br>{on}" if left <= 7 else f"Ends<br>{on}")
+        else:
+            d, small = e(x.get("day")), f"Ends {month.title()}"
+    elif month in MONTHS:
         d, small = e(x.get("day")), month
     else:
         d, small = e(x.get("month") or "Any"), {"NEW": "Opening", "NOW": "On now", "ANY": "Anytime",
@@ -227,7 +277,7 @@ def row(x):
     pcls = "p free" if is_free(x) else "p"
     return (f'<a class="row {cls}{" ours" if ours else ""} rv" data-c="{" ".join(cats)}" data-a="{e(x.get("area") or "citywide")}"{end_attr(x)} '
             f'href="{e(x.get("link"))}" target="_blank" rel="noopener">'
-            f'<div class="d">{d}<small>{e(small)}</small></div>'
+            f'<div class="d">{d}<small>{small}</small></div>'
             f'<div><h4>{e(x.get("title"))}</h4><div class="w">{e(x.get("where"))}</div></div>'
             f'<div class="cat mono">{"Haps event" if ours else label}</div><div class="{pcls}">{p}</div></a>')
 
@@ -288,7 +338,9 @@ def home_guides(today=None):
 
 
 def build(prune=True):
+    global NOW
     d, now = load_and_prune(prune)
+    NOW = now
     featured = list(d.get("featured", []))
     events = sorted(d.get("events", []), key=sort_key)
 
@@ -301,7 +353,7 @@ def build(prune=True):
                 break
             if dated(x) and x.get("title") not in seen and not is_ours(x):
                 y = dict(x)
-                y.setdefault("pill", f'{x["month"].title()} {x["day"]}')
+                y.setdefault("pill", when_text(x))
                 rest.append(y)
     rest = rest[:3]
 
@@ -313,7 +365,7 @@ def build(prune=True):
     ticker_src = ([lead] if lead else []) + upcoming[:10]
     tick = "".join(
         f'<span><i class="{CATS[first_tag(x)][1]}"></i>{e(x["title"])} &middot; '
-        f'{e((x.get("month") or "").title() + " " + str(x.get("day") or "")) if dated(x) else e(x.get("pill") or "")}</span>'
+        f'{e(when_text(x)) if dated(x) else e(x.get("pill") or "")}</span>'
         for x in ticker_src if x)
     rot = [(x["title"], CATS[first_tag(x)][1]) for x in (upcoming + [y for y in events if not dated(y)])[:8]]
 
