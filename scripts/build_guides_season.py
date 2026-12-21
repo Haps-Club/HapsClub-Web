@@ -338,6 +338,25 @@ NYE = [
   "1126 Queens Hwy, Long Beach · Dec 31 · general admission $175 in advance, $195 on the day, VIP $295 · "
   "fifteen minutes of midnight fireworks over Long Beach Harbor.",
   "ticket", "https://www.queenmary.com/new-years-eve-celebrations.htm", [("Long Beach", "cat")], None),
+ ('rooms', "Manuela New Year's Eve, Arts District", "907 E 3rd St · Thu Dec 31, 7pm–1am · Novena Carmel and Wyldeflower, Brainstory live, then J.Rocc · one drink and a midnight toast included · the ticket is for the courtyard party, dinner tables are booked separately.", 'music', 'https://www.manuela-la.com/', [('$50', 'cat')], None),
+ ('rooms', "Sofar Sounds New Year's Eve, Hollywood Distillery", "Hollywood · doors 8:30pm · two bands, a DJ and a whiskey toast at midnight · $35 early bird, then $45.", 'music', 'https://www.sofarsounds.com/events/68308', [('From $35', 'cat')], None),
+ ('rooms', "Poncho Sanchez, Catalina Jazz Club", "6725 W Sunset Blvd, Hollywood · shows at 8:30pm ($70) and 11pm ($80), or $125 for both, before fees · dinner or two-drink minimum on top · all ages.", 'music', 'https://catalinajazzclub.com/tm-event/poncho-sanchez-new-years-eve-celebration/', [('From $70', 'cat')], None),
+ ('rooms', "The Summit: A Rat Pack New Year's Eve, Vibrato", "2930 Beverly Glen Circle, Bel Air · early seating doors 5pm, show about 7:15pm · late seating doors 9pm, show 10:15pm with the countdown on stage · three-course dinner included · jackets required · several sections were sold out when we checked.", 'music', 'https://www.vibratogrilljazz.com/nye-2026', [('From $295', 'cat')], None),
+ ('rooms', "The Egyptian Lover, Zebulon", "2478 Fletcher Dr, Frogtown · doors 8pm · the Los Angeles electro original and his 808.", 'music', 'https://dice.fm/event/l87dql-new-years-eve-concert-with-the-egyptian-lover-31st-dec-zebulon-los-angeles-tickets', [('$35', 'cat')], None),
+ ('rooms', "Ozomatli and Cut Chemist, The Mint", "6010 W Pico Blvd · 8pm · Cochemea opens.", 'music', 'https://dice.fm/event/pgyv7k-nye-with-ozomatli-and-cut-chemist-with-cochemea-31st-dec-the-mint-los-angeles-tickets', [('$95', 'cat')], None),
+ ('rooms', "LA Dead Night Allstars, Lodge Room", "104 N Ave 56, Highland Park · doors 7pm, show 8pm · Ween and Steely Dan tribute sets first.", 'music', 'https://www.lodgeroomhlp.com/shows/a-new-years-eve-celebration-with-la-dead-night-allstars/', [('All ages', 'cat')], None),
+ ('rooms', "New Year's Eve at Dynasty Typewriter", "2511 Wilshire Blvd, Westlake · doors 8pm, show 9pm · Guy Branum and friends, a house band and a champagne toast at midnight.", 'ticket', 'https://calendar.dynastytypewriter.com/shows/new-year-s-eve-at-dynasty-typewriter-w-guy-branum-more-31-dec', [('$45', 'cat')], None),
+ ('rooms', "New Year's Eve comedy, The Crow", "Bergamot Station, 2525 Michigan Ave, Santa Monica · 8pm · free parking.", 'ticket', 'https://www.eventbrite.com/e/live-at-the-crow-comedy-show-new-years-eve-celebration-tickets-2001636225834', [('$39', 'cat'), ('Westside', 'cat')], None),
+ ('rooms', "NYE Venetian Masquerade, moss", "1285 Electric Ave, Venice · 8pm–2am · masks, champagne and dancing a block off Abbot Kinney.", 'drink', 'https://luma.com/nye.masquerade', [('$44', 'cat'), ('Westside', 'cat')], None),
+ ('dinner', "NYE tasting menu, The Tasting Kitchen", "1633 Abbot Kinney Blvd, Venice · Dec 31 only · multi-course tasting menu, $190 a person before tax and a 4% fee · after party from 11pm, $25 with a champagne toast.", 'food', 'https://www.opentable.com/r/the-tasting-kitchen-venice', [('$190', 'cat'), ('Westside', 'cat')], None),
+ ('dinner', "New Year's Eve dinner party, Azur", "453 N Canon Dr, Beverly Hills · four courses 5–7pm, $69 · five courses from 8:30pm, $189 · tax and 20% gratuity extra · DJs, a live performance and a countdown.", 'food', 'https://www.azurbeverlyhills.com/happenings', [('From $69', 'cat')], None),
+ ('dinner', "New Year's Eve Dinner and Party, Orla", "Regent Santa Monica Beach, 1700 Ocean Ave · seatings 6–7pm at $175 and 8–9:30pm at $225, before tax and gratuity · Champagne with dinner, then live music and a DJ until 2am.", 'food', 'https://www.orlasantamonica.com/special-events', [('From $175', 'cat'), ('Westside', 'cat')], None),
+ ('dinner', "New Year's Eve prix fixe, Terra at Eataly", "Westfield Century City, 10250 Santa Monica Blvd · a Prosecco toast, truffle pappardella, beef filet or striped bass, panettone · seating times are not posted, so book a table and ask.", 'food', 'https://www.eataly.com/restaurants/los-angeles/los-angeles-terra.html', [('From $115', 'cat')], None),
+ ('dinner', "The Last Dinner of 2026, Pawn Shop", "5901 Melrose Ave · omakase with chef Tony Messina in the Owner's Lounge · 6–8:30pm at $295, 9–11:30pm at $395 with a midnight toast · tax, fees and 20% gratuity extra · prepaid.", 'food', 'https://www.opentable.com/r/pawn-shop-los-angeles', [('From $295', 'cat')], None),
+ ('party', "New Year's Eve, PUBLIC West Hollywood", "8300 Sunset Blvd · 8pm–2am · one ticket for every space, lobby to roof · open bar, DJs all night and a champagne toast at midnight · from $176.99 with fees.", 'drink', 'https://www.publichotels.com/westhollywood/eat-and-drink', [('From $177', 'cat')], None),
+ ('party', "New Year's Eve at Santa Monica Proper", "700 Wilshire Blvd · 8pm–1am at Palma · two martinis, passed bites, a DJ and a Ruinart toast at midnight.", 'drink', 'https://www.houseofcontra.com/events/new-years-eve-at-santa-monica-proper', [('$165', 'cat'), ('Westside', 'cat')], None),
+ ('party', "W Hollywood NYE 2027", "6250 Hollywood Blvd, enter on Argyle · 9pm–2am · rooftop open bar tickets from about $110 with fees · the cheaper tickets are downstairs with cash bars · run by MADE Nightlife.", 'drink', 'https://whollywoodnye.com', [('21+', 'cat')], None),
+ ('party', "Oliver Heldens, Avalon Hollywood", "1735 Vine St · Thu Dec 31, 10pm · $55 before fees.", 'music', 'https://avalonhollywood.com/event/oliver-heldens-nightclub-near-me-discover-avalon-hollywood-2026-december-31-best-night-club-near-me-hollywood-los-angeles/', [('21+', 'cat')], None),
  ("day", "Rose Parade, Pasadena",
   "Fri Jan 1, 2027, 8am to about 10am · 5.5 miles, most of it on Colorado Blvd · free from the curb · "
   "overnight street parking opens at noon Dec 31 and the route closes at 10pm · grandstand seats sold separately.",
@@ -372,16 +391,17 @@ def build_nye():
     rows = lambda g: [place(n, d, c, u, t) for (gg, n, d, c, u, t, s) in NYE if gg == g]
     b = head(title, desc, url, ld(nodes))
     b += ghero("Los Angeles &middot; Dec 31", "New Year's Eve in LA, <em>without the cover charge</em>",
-               "Two free countdowns, one good concert, a boat if you want one, and a parade in the morning.")
+               "Two free countdowns, ten small rooms with something on, five dinners worth booking, and a parade in the morning.")
     b += facts([("Free countdown", "Grand Park, 8pm–1am"), ("Fireworks", "Marina del Rey, 11:59pm"),
-                ("New Year's Day", "Rose Parade, 8am"), ("Checked", CHECKED_HOLIDAY)])
-    b += jump([("Free", "free", "walk"), ("Ticketed", "ticket", "ticket"),
+                ("New Year's Day", "Rose Parade, 8am"), ("Checked", "21 December 2026")])
+    b += jump([("Free", "free", "walk"), ("Ticketed", "ticket", "ticket"), ("Small rooms", "rooms", "music"),
+               ("Dinner", "dinner", "food"), ("Hotel parties", "party", "drink"),
                ("New Year's Day", "day", "clock"), ("Getting home", "home", "map"),
                ("This week", "this-week", "ticket")])
     b += intro(["Most New Year's Eve advice in Los Angeles is a list of bars charging two hundred dollars for an open bar you will not use. The better nights are the ones where a lot of people stand in the same place at midnight, and in this city two of the best of those are free.",
-                "Times and prices were read on each organiser's own page. A lot of venues had not posted their New Year's plans when we checked, so this page gets re-checked through December."])
+                "Times and prices were read on each organiser's own page, most recently on 21 December. Prices climb in the last week and the small rooms sell out, so check the link before you go."])
     b += sec("Free", "The two countdowns worth going to.",
-             ["<b>NYELA at Grand Park</b> is the city's own party: a free stage downtown, projections on City Hall at midnight, and a crowd that takes the train in. This year's Countdown Stage has Ceci Bastida, BARDO, Ruby Ibarra, Las Cafeteras and Quitapenas, and the countdown goes up on City Hall at 11:55pm. Rain or shine.",
+             ["<b>NYELA at Grand Park</b> is the city's own party: a free stage downtown, projections on City Hall at midnight, and a crowd that takes the train in. This year's Countdown Stage has Las Cafeteras, QUITAPENAS and Mitchum Yacoub and the Brass Empire, a second stage is run by A House Called Zanzibar, and the midnight countdown goes up on City Hall with a poem by Autumn Breon. Rain or shine.",
               "On the Westside, <b>Marina del Rey</b> does a free glow party at Burton Chace Park and launches fireworks off the south jetty at 11:59pm. You can see them from most of the marina, so a walk along the water works as well as a spot in the park."],
              "free")
     b += placelist(rows("free"))
@@ -389,18 +409,32 @@ def build_nye():
              ["The LA Phil's <b>Yacht Rock NYE</b> at Disney Hall is the grown-up choice: Christopher Cross, a jazz orchestra, champagne at the door, and you are out in time to make another party. The <b>dinner cruise</b> out of Marina del Rey puts you on the water for the fireworks. The <b>Queen Mary</b> masquerade in Long Beach is the big dress-up one, with its own fireworks over the harbor."],
              "ticket")
     b += placelist(rows("ticket"))
+    b += sec("Small rooms", "Live music, a few feet away.",
+             ["The best-value ticket in the city is <b>Manuela</b> in the Arts District: fifty dollars gets you Novena Carmel and Wyldeflower on the decks, a live set from Brainstory, J.Rocc to close, a drink and a toast at midnight. <b>Sofar Sounds</b> has two bands and a DJ at Hollywood Distillery, which used to be a 1920s mortuary. For a table and a band, <b>Poncho Sanchez</b> plays two shows at Catalina, and <b>Vibrato</b> in Bel Air does a Rat Pack night with dinner, though several sections have already sold out.",
+              "Elsewhere: the <b>Egyptian Lover</b> at Zebulon, <b>Ozomatli and Cut Chemist</b> at The Mint, a Grateful Dead night at Lodge Room, and stand-up at Dynasty Typewriter or The Crow if you would rather laugh your way to midnight. In Venice, <b>moss</b> is holding a masquerade a block off Abbot Kinney."],
+             'rooms')
+    b += placelist(rows('rooms'))
+    b += sec("Dinner", "A table before midnight.",
+             ["If the plan is dinner, book it now: most of these are prepaid. <b>The Tasting Kitchen</b> on Abbot Kinney is doing a one-night tasting menu, then opens the room at 11pm for a $25 after party with a DJ on vinyl and a toast. <b>Azur</b> in Beverly Hills has the gentlest price in town, a four-course early seating at $69, and a louder five-course one from 8:30pm. <b>Orla</b> at the Regent in Santa Monica puts dinner, Champagne and a band by the ocean.",
+              "<b>Terra</b> at Eataly in Century City has a prix fixe from $115 with a glass of Prosecco to start. And for the splurge, <b>Pawn Shop</b> on Melrose has chef Tony Messina cooking an omakase in its Owner's Lounge, two seatings only."],
+             'dinner')
+    b += placelist(rows('dinner'))
+    b += sec("Hotel parties", "If you do want the open bar.",
+             ["Sometimes the hotel party is the right answer. <b>PUBLIC West Hollywood</b> opens the whole building on Sunset, from the lobby to the roof, with an open bar from 8pm to 2am. <b>Santa Monica Proper</b> keeps it smaller: martinis, passed bites and a Ruinart toast at Palma. In Hollywood, the <b>W</b> has a rooftop open bar at Hollywood and Vine, and <b>Avalon</b> has Oliver Heldens."],
+             'party')
+    b += placelist(rows('party'))
     b += sec("New Year's Day", "Falls on a Friday this time.",
              ["The <b>Rose Parade</b> starts at 8am on Colorado Boulevard, and the people who see it best camped on the curb the night before. If that sounds like a lot, a <b>First Day Hike</b> with a ranger or a <b>brunch cruise</b> are the gentler ways to start the year. The Rose Bowl is a playoff quarterfinal this time, and its kickoff is set in early December."],
              "day")
     b += placelist(rows("day"))
     b += sec("Getting home", "The part that ruins the night if you skip it.",
-             ["Grand Park sits on top of four Metro stations, which is the main argument for going. Last year Metro ran free fares and kept several rail lines running all night, but it has not announced this year's plan, so "
-              + a("https://www.metro.net/", "check metro.net") + " in the last week of December. In Marina del Rey, Mindanao Way closes westbound from 5pm, so park in a county lot and walk in."],
+             ["Grand Park sits on top of the Metro, which is the main argument for going. Metro is free on every bus and train from 4am on Dec 31 to 3am on Jan 1, and the A, B, D and E lines run all night; the C and K lines stop at 2am. Take the B or D line to Civic Center/Grand Park, or the A or E line to Historic Broadway. The details are on "
+              + a("https://thesource.metro.net/ride-metro-for-free-on-christmas-eve-and-new-years-eve/", "Metro's own notice") + ". In Marina del Rey, Mindanao Way closes westbound from 5pm, so park in a county lot and walk in."],
              "home")
     b += oneline("If you only do one thing",
         "Take the train to Grand Park. It is free, it is the one place in LA where a few thousand strangers count down together, and you do not have to find parking at 1am.")
     b += sec("What we could not verify", "Left off on purpose.",
-             ["The Long Beach waterfront party, Pasadena's New Year's Eve events, jazz club and comedy club New Year's shows, the Little Tokyo Oshogatsu festival and the January polar bear swims had no listing for this year on an official page when we checked. Marina del Rey has run an earlier 9pm show in past years; this year's page lists only midnight.",
+             ["The Long Beach waterfront party, Pasadena's New Year's Eve events, the Little Tokyo Oshogatsu festival and the January polar bear swims had no listing for this year on an official page when we checked. Maydan Market in West Adams emailed about an early-evening neighborhood party, and Crudo e Nudo is said to be serving a New Year's Eve tasting menu, but neither had it on its own site, so both are left off. Marina del Rey's page says there is no 9pm fireworks show this year, only midnight.",
               "If you are hosting something worth a mention, <a href=\"/about#tip\">send it in</a>."])
     b += live_block("tags:music", "", 4, "On this week",
         "Refreshed every day from the same list that runs on the homepage.", "On this week", cat="music")

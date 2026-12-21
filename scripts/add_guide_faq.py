@@ -86,9 +86,9 @@ FAQ.update({
   ("When is the Rose Parade 2027?",
    "Friday, Jan 1, 2027, from 8am to about 10am on a 5.5-mile route in Pasadena, mostly along Colorado Boulevard. Watching from the curb is free; overnight street parking opens at noon on Dec 31."),
   ("Is LA Metro free on New Year's Eve?",
-   "Not announced yet for this year. Last year Metro ran free fares and kept several rail lines running all night, so check metro.net in the last week of December."),
+   "Yes. Metro buses and trains are free from 4am on Thursday, Dec 31, 2026 to 3am on Friday, Jan 1, 2027. The A, B, D and E lines run all night, and the C and K lines run until 2am."),
   ("Is there a New Year's Eve concert in Los Angeles?",
-   "The LA Phil presents A Yacht Rock NYE with Christopher Cross at Walt Disney Concert Hall on Dec 31, 2026 from 7pm. Tickets start at $101 and the first 350 guests get champagne."),
+   "The LA Phil presents A Yacht Rock NYE with Christopher Cross at Walt Disney Concert Hall on Dec 31, 2026 from 7pm. Tickets start at $112 and the first 350 guests get champagne."),
  ],
  "date-ideas-los-angeles": [
   ("What is a good first date in Los Angeles?",
