@@ -4,9 +4,9 @@
 
 Haps Club is independent and editorial: a real person reading the city, not an algorithmic listings feed. Every pick names its LA neighborhood and links straight to the source. Coverage spans the Eastside, Westside, Hollywood, West Hollywood, Mid-City, Downtown, and beyond. Founded and written by Michael Abraham.
 
-Updated 2026-12-15. Generated from https://haps.club/ data; times are America/Los_Angeles.
+Updated 2026-12-21. Generated from https://haps.club/ data; times are America/Los_Angeles.
 
-## Dated picks (Week of Dec 14 onward)
+## Dated picks (Week of Dec 21 onward)
 
 ### NightTales at the Natural History Museum
 - When: Thursday, November 12 to Jan 10, 6:00 PM
@@ -143,21 +143,6 @@ Updated 2026-12-15. Generated from https://haps.club/ data; times are America/Lo
 - Category: Culture
 - Details: https://www.centertheatregroup.org/shows-tickets/ahmanson/2026-27/christmas-carol-goes-wrong/
 - About: A community theater troupe tries to stage A Christmas Carol and everything breaks. The North American premiere runs through January 10.
-
-### 67th Annual LA County Holiday Celebration at Dorothy Chandler Pavilion
-- When: Sunday, December 20, 11:00 AM
-- Where: Dorothy Chandler Pavilion, The Music Center, Downtown, 135 N Grand Ave, Los Angeles, CA 90012 (Downtown)
-- Price: Free with reservation
-- Category: Music
-- Details: https://www.musiccenter.org/tickets-free-events/tmc-arts/l-a-county-holiday-celebration/
-- About: Twelve local choirs, ensembles and dance companies in a free holiday show, with two performances at 11 AM and 3 PM.
-
-### Gracie Abrams at the Kia Forum
-- When: Sunday, December 20, 8:00 PM
-- Where: Kia Forum, 3900 W Manchester Blvd, Inglewood (Westside)
-- Price: From $29 (resale)
-- Category: Music
-- Details: https://www.tickpick.com/buy-gracie-abrams-tickets-the-kia-forum-12-20-26-8pm/8002244/
 
 ### Yuletide Caroling at The Original Farmers Market
 - When: Monday, December 21 to Dec 23, 12:00 PM
@@ -514,19 +499,21 @@ Updated 2026-12-15. Generated from https://haps.club/ data; times are America/Lo
 ## Always worth knowing (no fixed date)
 
 ### Culture
-- [Purpose at Geffen Playhouse](https://www.geffenplayhouse.org/shows/purpose/): Geffen Playhouse, Westwood, 10886 Le Conte Ave, Los Angeles, CA 90024 · Westside
+- [Krampus at Electric Lodge](https://www.simpletix.com/e/krampus-2026-tickets-294544): Electric Lodge, Venice, 1416 Electric Ave, Venice, CA 90291 · Westside
+- [DUNE: The Experience](https://dunetheexperience.com/): 330 S Alameda St, Arts District, 330 S Alameda St, Los Angeles, CA 90013 · Downtown
+- [The Lion King at the Hollywood Pantages](https://www.broadwayinhollywood.com/events/detail/the-lion-king): Hollywood Pantages Theatre, Hollywood, 6233 Hollywood Blvd, Los Angeles, CA 90028 · Hollywood
 - [Paul R. Williams: Architecture Across the Color Line at the Getty](https://www.getty.edu/exhibitions/paul-r-williams/): Getty Center, Brentwood, 1200 Getty Center Dr, Los Angeles, CA 90049 · Westside
 - [Lucas Museum of Narrative Art](https://lucasmuseum.org/plan-your-visit): Exposition Park · Citywide · new
 - [MAUM Market at ROW DTLA](https://maum.market/lax): Dock Street, ROW DTLA · Downtown
 - [Cookie Queens](https://www.ticketingcookiequeens.com/): In theaters · Citywide · new
 - [Skylight Books](https://www.skylightbooks.com/): Los Feliz · Eastside
 - [Evergreen at Sabbatikal](https://sabbatikal.com): Sabbatikal, 1224 25th St, Santa Monica · Westside · new
-- [Krampus at Electric Lodge](https://www.simpletix.com/e/krampus-2026-tickets-294544): Electric Lodge, Venice, 1416 Electric Ave, Venice, CA 90291 · Westside
-- [DUNE: The Experience](https://dunetheexperience.com/): 330 S Alameda St, Arts District, 330 S Alameda St, Los Angeles, CA 90013 · Downtown
-- [The Lion King at the Hollywood Pantages](https://www.broadwayinhollywood.com/events/detail/the-lion-king): Hollywood Pantages Theatre, Hollywood, 6233 Hollywood Blvd, Los Angeles, CA 90028 · Hollywood
 
 ### Food
 - [Holly Jolly Christmas Bar at 3rd Base](https://3rdbasehollywood.com/): 3rd Base, Hollywood, 1562 N Cahuenga Blvd, Hollywood, CA 90028 · Hollywood
+- [Miracle at The Streamliner](https://www.everywherebeer.com/pages/the-streamliner-la): The Streamliner, Union Station, Downtown · Downtown
+- [Golden Globes Restaurant Week in Beverly Hills](https://lovebeverlyhills.com/events/view/golden-globes-restaurant-week): Beverly Hills · Westside
+- [Dine LA Restaurant Week](https://www.dinela.com/): Restaurants across Los Angeles · Citywide
 - [Matilda’s](https://matildasbakery.com/): 3200 Airport Ave, Santa Monica · Westside · new
 - [Ueki at Blue Ribbon Sushi](https://palisadesvillageca.com/dining/ueki-at-blue-ribbon-sushi/): Palisades Village, Pacific Palisades · Westside · new
 - [The Hart and the Hunter](https://www.palisociety.com/hotels/melrose/dining): Palihotel Melrose, 7950 Melrose Ave · Hollywood · new
@@ -557,9 +544,6 @@ Updated 2026-12-15. Generated from https://haps.club/ data; times are America/Lo
 - [Gilbert Perez Bar](https://www.gilbertperezbar.com/): Ventura Blvd, Sherman Oaks, 14633 Ventura Blvd, Sherman Oaks, CA 91403 · Citywide
 - [Birdie G’s](https://www.fairmont.com/en/hotels/los-angeles/fairmont-century-plaza/dining/birdie-gs-la.restaurant.html): Fairmont Century Plaza, Century City, 2025 Avenue of the Stars, Los Angeles, CA 90067 · Westside
 - [The Win~Dow, West Adams](https://www.thewin-dow.la/location/west-adams/): 3701 W Jefferson Blvd, West Adams, 3701 W Jefferson Blvd, Los Angeles, CA 90016 · Mid-City · new
-- [Miracle at The Streamliner](https://www.everywherebeer.com/pages/the-streamliner-la): The Streamliner, Union Station, Downtown · Downtown
-- [Golden Globes Restaurant Week in Beverly Hills](https://lovebeverlyhills.com/events/view/golden-globes-restaurant-week): Beverly Hills · Westside
-- [Dine LA Restaurant Week](https://www.dinela.com/): Restaurants across Los Angeles · Citywide
 
 ### More
 - [LA Kings Holiday Ice Festival](https://link.bucketlisters.com/Tw8k):  · Downtown
