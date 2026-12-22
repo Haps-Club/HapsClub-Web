@@ -251,19 +251,6 @@ DESCRIPTION:Runs Dec 21 - Dec 23. Carolers stroll the Market from noon to
 URL:https://farmersmarketla.com/events
 END:VEVENT
 BEGIN:VEVENT
-UID:50f0da1e659f48cb9018@haps.club
-DTSTAMP:20261221T000000Z
-DTSTART:20261222T020000Z
-DTEND:20261222T030000Z
-SUMMARY:Solstice Sound Bath at LACMA
-LOCATION:East West Bank Commons\, LACMA\, 5905 Wilshire Blvd\, Los Angeles
- \, CA 90036
-DESCRIPTION:An outdoor sound bath on the longest night. Bring a mat or bla
- nket and dress warm. 6 PM. Price: $20.\nhttps://www.lacma.org/event/solst
- ice-sound-bath
-URL:https://www.lacma.org/event/solstice-sound-bath
-END:VEVENT
-BEGIN:VEVENT
 UID:801cce3ef9dd6ca181e3@haps.club
 DTSTAMP:20261221T000000Z
 DTSTART:20261222T020000Z
@@ -729,12 +716,12 @@ DESCRIPTION:A guitar trio that sits between jazz and Americana\, in the 15
 URL:https://www.mccabes.com/product/molly-miller-trio/
 END:VEVENT
 BEGIN:VEVENT
-UID:074a0adb7a9c0dbf72d1@haps.club
+UID:c923557123ed71f98d2e@haps.club
 DTSTAMP:20261221T000000Z
 DTSTART:20270113T010000Z
 DTEND:20270113T040000Z
-SUMMARY:Haps Club Happy Hour at OWA Venice
-LOCATION:OWA\, 1635 Abbot Kinney Blvd\, Venice
+SUMMARY:Haps Club Happy Hour at ŌWA Venice
+LOCATION:ŌWA\, 1635 Abbot Kinney Blvd\, Venice
 DESCRIPTION:Drinks\, bites and new people at the Japanese spot on Abbot Ki
  nney. Come for one drink or three. Price: RSVP.\nhttps://luma.com/hapsclu
  bxowa

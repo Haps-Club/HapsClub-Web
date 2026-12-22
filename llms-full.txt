@@ -152,14 +152,6 @@ Updated 2026-12-21. Generated from https://haps.club/ data; times are America/Lo
 - Details: https://farmersmarketla.com/events
 - About: Carolers stroll the Market from noon to 3, Monday through Wednesday. Go for lunch and let them find you.
 
-### Solstice Sound Bath at LACMA
-- When: Monday, December 21, 6:00 PM
-- Where: East West Bank Commons, LACMA, 5905 Wilshire Blvd, Los Angeles, CA 90036 (Mid-City)
-- Price: $20
-- Category: Culture
-- Details: https://www.lacma.org/event/solstice-sound-bath
-- About: An outdoor sound bath on the longest night. Bring a mat or blanket and dress warm. 6 PM.
-
 ### Nightly Snowfall at Palisades Village
 - When: Monday, December 21 to Dec 31, 6:00 PM
 - Where: Palisades Village, Pacific Palisades, 15225 Palisades Village Ln, Pacific Palisades, CA 90272 (Westside)
@@ -440,9 +432,9 @@ Updated 2026-12-21. Generated from https://haps.club/ data; times are America/Lo
 - Details: https://www.mccabes.com/product/molly-miller-trio/
 - About: A guitar trio that sits between jazz and Americana, in the 150-seat room behind the shop. Sunday at 8.
 
-### Haps Club Happy Hour at OWA Venice
+### Haps Club Happy Hour at ŌWA Venice
 - When: Tuesday, January 12, 5:00 PM
-- Where: OWA, 1635 Abbot Kinney Blvd, Venice (Westside)
+- Where: ŌWA, 1635 Abbot Kinney Blvd, Venice (Westside)
 - Price: RSVP
 - Category: 
 - Details: https://luma.com/hapsclubxowa
