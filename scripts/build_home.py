@@ -215,8 +215,14 @@ def lead_card(x):
         s = x["starts"]
         big = f"{int(s[4:6])}.{int(s[6:8])}"
     going = f'<span class="going mono">&#9679; {e(x["going"])}</span>' if x.get("going") else ""
+    # "art": {"wide": path, "tall": path} in events.json puts a picture behind the card (dark, white text)
+    art, right = "", f'<div class="r" aria-hidden="true">{going}<span class="big">{big}</span></div>'
+    if x.get("art"):
+        art = (f'<picture class="art" aria-hidden="true"><source media="(max-width:900px)" srcset="{e(x["art"]["tall"])}">'
+               f'<img src="{e(x["art"]["wide"])}" alt="" decoding="async"></picture>')
+        right = ""
     return f'''
-    <a class="lead-ev rv"{end_attr(x)} href="{e(x.get('link'))}" target="_blank" rel="noopener">
+    <a class="lead-ev{' has-art' if art else ''} rv"{end_attr(x)} href="{e(x.get('link'))}" target="_blank" rel="noopener">{art}
       <div class="l">
         <span class="pill mono">&#9829; Hosted by Haps&nbsp;Club</span>
         <h3>{nb(re.sub(r'^Haps[  ]Club ', '', x.get('title','')))}</h3>
@@ -224,7 +230,7 @@ def lead_card(x):
         <dl class="mono">{dl}</dl>
         <div class="go"><span class="btn or">{e(x.get('cta') or 'Get your ticket')} &rarr;</span><span class="mono mute">Limited tickets</span></div>
       </div>
-      <div class="r" aria-hidden="true">{going}<span class="big">{big}</span></div>
+      {right}
     </a>'''
 
 

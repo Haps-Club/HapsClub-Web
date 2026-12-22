@@ -241,3 +241,13 @@ p,li,dd{text-wrap:pretty}
 .lead-ev dl{grid-template-columns:auto minmax(0,1fr)}
 .lead-ev dd{min-width:0;overflow-wrap:break-word}
 @media (max-width:900px){.lead-ev{grid-template-columns:minmax(0,1fr)}}
+
+/* lead event with a picture behind it (events.json "art") */
+.lead-ev.has-art{background:#0b0908;color:#fff}
+.lead-ev.has-art .art{position:absolute;inset:0;overflow:hidden}
+.lead-ev.has-art .art img{width:100%;height:100%;object-fit:cover;object-position:100% 0;display:block}
+.lead-ev.has-art .l{position:relative;z-index:1}
+.lead-ev.has-art h3,.lead-ev.has-art dd{color:#fff}
+.lead-ev.has-art .tl{color:#F1E9E2}
+.lead-ev.has-art dt,.lead-ev.has-art .mute{color:#C9BFB6}
+@media (max-width:900px){.lead-ev.has-art .art{position:static;display:block;aspect-ratio:900/760}.lead-ev.has-art .l{padding-top:8px}}

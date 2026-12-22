@@ -43,7 +43,11 @@
       "price": "RSVP",
       "starts": "20270112T170000",
       "ends": "20270112T200000",
-      "lead": true
+      "lead": true,
+      "art": {
+        "wide": "/social/owa-2027-01-12/home-wide.jpg",
+        "tall": "/social/owa-2027-01-12/home-tall.jpg"
+      }
     }
   ],
   "events": [
@@ -316,21 +320,6 @@
       "starts": "20261221T120000",
       "ends": "20261223T150000",
       "addr": "6333 W 3rd St, Los Angeles, CA 90036"
-    },
-    {
-      "title": "Solstice Sound Bath at LACMA",
-      "month": "DEC",
-      "day": "21",
-      "cat": "Culture",
-      "tags": "culture outdoors",
-      "area": "midcity",
-      "where": "East West Bank Commons, LACMA",
-      "price": "$20",
-      "link": "https://www.lacma.org/event/solstice-sound-bath",
-      "tagline": "An outdoor sound bath on the longest night. Bring a mat or blanket and dress warm. 6 PM.",
-      "starts": "20261221T180000",
-      "ends": "20261221T190000",
-      "addr": "5905 Wilshire Blvd, Los Angeles, CA 90036"
     },
     {
       "title": "Nightly Snowfall at Palisades Village",
