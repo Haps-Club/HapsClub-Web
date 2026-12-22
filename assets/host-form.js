@@ -38,8 +38,12 @@
       status.textContent = "Got it. Michael will reply by email.";
       if (window.gtag) gtag("event", "generate_lead", { method: "host-form" });
     }).catch(function () {
-      btn.disabled = false; btn.textContent = "Try again";
-      status.textContent = "That did not send. Please email michael@haps.club.";
+      // the sending service is down: open the visitor's own email app with the request filled in
+      btn.disabled = false; btn.textContent = "Send request";
+      status.textContent = "One more step: press send in the email that just opened. No email? Write to michael@haps.club.";
+      location.href = "mailto:michael@haps.club?subject=" + encodeURIComponent("Host a Haps event: " + val("restaurant")) +
+        "&body=" + encodeURIComponent("Restaurant: " + val("restaurant") + "\nName: " + val("name") + "\nEmail: " + val("email") +
+        "\nNight to fill: " + val("night") + "\nNote: " + (val("note") || "None"));
     });
   });
 })();
