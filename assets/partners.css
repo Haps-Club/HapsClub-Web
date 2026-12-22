@@ -234,3 +234,20 @@ img{max-width:100%;display:block}
   .pr-case{display:block}.pr-case .big{margin-bottom:16px}
   .pr-venues{grid-template-columns:1fr 1fr}
 }
+
+/* newsletter sign-up box */
+.pr-join{display:grid;grid-template-columns:1.15fr 1fr;gap:28px 48px;align-items:center;margin-top:16px;padding:52px 44px;border-radius:26px;background:linear-gradient(110deg,#FFE9D2,#FFE0E8 55%,#EFE2FB)}
+.pr .pr-join h2{margin:12px 0 14px;font-size:clamp(36px,5vw,54px);font-weight:800;letter-spacing:-.05em;line-height:1.02;color:#111}
+.pr-join h2 i{font-style:normal;color:#FF4F00}
+.pr-join .sub{margin:0;font-size:20px;line-height:1.4;color:#4A4540}
+.pr .pr-join .pr-m{color:#B83A00}
+.pr-form{display:grid;gap:12px}
+.pr-form input[type=email]{width:100%;min-width:0;padding:19px 24px;border:2px solid #111;border-radius:999px;background:#fff;color:#111;font:500 19px var(--f-sans)}
+.pr-form input[type=email]:focus{outline:0;box-shadow:0 0 0 4px rgba(255,79,0,.28)}
+.pr-form button{width:100%;padding:20px 24px;border:0;border-radius:999px;background:#C93A00;color:#fff;font:700 19px var(--f-sans);cursor:pointer}
+.pr-form button:hover{background:#A93000}
+.pr-form button:focus-visible{outline:3px solid #111;outline-offset:3px}
+.pr-form.done input[type=email],.pr-form.done label{display:none}
+.pr-form.done button{background:#111;cursor:default}
+.pr-form .note{font-family:var(--f-sans);letter-spacing:0;margin:2px 0 0;text-align:center;font-size:15px;line-height:1.4;color:#4A4540}
+@media(max-width:800px){.pr-join{grid-template-columns:1fr;padding:36px 22px}}

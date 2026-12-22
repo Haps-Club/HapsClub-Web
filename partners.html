@@ -31,7 +31,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="/assets/chrome.css?v=6a26f94d">
-<link rel="stylesheet" href="/assets/partners.css?v=3548ab17">
+<link rel="stylesheet" href="/assets/partners.css?v=1893a870">
 <link rel="stylesheet" href="/assets/site.css?v=8f87dd46">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Partner with Haps Club", "url": "https://haps.club/partners", "description": "Newsletter sponsorships, hosted venue nights and dinner-series partnerships with Haps Club, a weekly guide to Los Angeles.", "mainEntity": {"@type": "Organization", "name": "Haps Club", "url": "https://haps.club/", "email": "michael@haps.club", "founder": {"@type": "Person", "name": "Michael Abraham"}, "sameAs": ["https://instagram.com/thehapsclub"]}}</script>
 <link rel="icon" href="/favicon.ico" sizes="32x32">
@@ -180,8 +180,22 @@
     <h2>Let’s plan your&nbsp;night.</h2>
     <p>Tell us about your room and the night you want to fill. You will be part of it before you&nbsp;leave.</p>
     <div class="pr-mails"><a class="p-btn w" href="mailto:michael@haps.club?subject=Partnering%20with%20Haps%20Club">michael@haps.club</a><a class="p-btn w" href="mailto:pablo@haps.club?subject=Partnering%20with%20Haps%20Club">pablo@haps.club</a></div>
-    <p class="p-alt">Not looking to partner, just want to know what’s on? <a href="https://haps.club/subscribe">Subscribe to the newsletter</a>, it’s&nbsp;free.</p>
   </div>
+
+  <section class="pr-join" id="newsletter">
+    <div>
+      <p class="pr-m">The Haps&nbsp;Club newsletter</p>
+      <h2>The best of LA, every Tuesday<i>.</i></h2>
+      <p class="sub">Dinners, openings and nights out, picked by&nbsp;hand.</p>
+    </div>
+    <form class="pr-form" action="https://assets.mailerlite.com/jsonp/2758867/forms/202915208754103515/subscribe" method="post">
+      <label class="pr-m" for="pr-em">Your email</label>
+      <input id="pr-em" type="email" name="fields[email]" placeholder="you@email.com" required autocomplete="email" inputmode="email">
+      <input type="hidden" name="ml-submit" value="1"><input type="hidden" name="anticsrf" value="true">
+      <button type="submit">Get the newsletter</button>
+      <p class="note" role="status">Free. One email a week. Leave any&nbsp;time.</p>
+    </form>
+  </section>
 
   <p class="p-fine">RSVPs: Luma and Partiful, Nov 2024 to Dec 2026. Dinner guests: six ticketed dinners, Feb to Dec 2026. Email: MailerLite, seven Tuesday issues to Dec&nbsp;15, 2026. Social: Instagram and Facebook, organic and paid, Sep&nbsp;22 to Dec&nbsp;20, 2026.</p>
 </div>
@@ -225,6 +239,23 @@
     <div class="fbot">&copy; 2026 Haps&nbsp;Club&nbsp;· Made by hand in Los&nbsp;Angeles</div>
   </div>
 </footer>
+<script>
+/* Sign-up box on this page. chrome.js handles the footer form and the pop-up. */
+(function () {
+  var f = document.querySelector('.pr-form'), b = f.querySelector('button'), n = f.querySelector('.note');
+  f.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    b.disabled = true; b.textContent = 'Sending…';
+    fetch(f.action, { method: 'POST', body: new FormData(f), mode: 'no-cors' }).then(function () {
+      f.classList.add('done');
+      b.textContent = 'Check your inbox';
+      n.textContent = 'Tap the link in our email to confirm.';
+      try { localStorage.setItem('haps_pop_until', String(Date.now() + 365 * 864e5)); } catch (e) {}
+      if (window.gtag) gtag('event', 'sign_up', { method: 'partners-form /partners' });
+    }).catch(function () { b.disabled = false; b.textContent = 'Try again'; });
+  });
+})();
+</script>
 <script src="/assets/chrome.js?v=cfb535bb" defer></script>
 </body>
 </html>
