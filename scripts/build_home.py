@@ -443,7 +443,7 @@ def build(prune=True):
 <meta name="theme-color" content="#FF4F00">
 {sc.icons_html()}
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
 {sc.chrome_css()}
 <link rel="stylesheet" href="/assets/home-f.css?v={css_v}">
 <script type="application/ld+json">{jsonld(lead, upcoming)}</script>
@@ -510,6 +510,10 @@ def build(prune=True):
   </section>
 {guides_html}
 {arch_html}
+  <section class="host rv">
+    <div><div class="mono sig">For restaurants</div><h2>Host a Haps&nbsp;event</h2><p>We bring first-time guests. You see the sales, and who comes&nbsp;back.</p></div>
+    <a class="btn or" href="/partners">See how it works &rarr;</a>
+  </section>
 {spons_html}
 </main>
 

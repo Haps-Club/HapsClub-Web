@@ -251,3 +251,8 @@ p,li,dd{text-wrap:pretty}
 .lead-ev.has-art .tl{color:#F1E9E2}
 .lead-ev.has-art dt,.lead-ev.has-art .mute{color:#C9BFB6}
 @media (max-width:900px){.lead-ev.has-art .art{position:static;display:block;aspect-ratio:900/760}.lead-ev.has-art .l{padding-top:8px}}
+/* For restaurants block, links to /partners */
+.host{margin-top:72px;border-radius:26px;padding:44px 40px;display:flex;gap:30px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:linear-gradient(110deg,#FFE9D2,#FFE0E8 55%,#EFE2FB)}
+.host h2{margin:10px 0 0;font-size:44px;line-height:1;font-weight:900;letter-spacing:-.025em}
+.host p{margin:12px 0 0;font-size:17px;color:#4A4540}
+@media(max-width:700px){.host{padding:32px 24px}.host h2{font-size:34px}}

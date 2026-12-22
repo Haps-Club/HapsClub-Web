@@ -46,7 +46,7 @@ def sponsor():
 
 # Which nav item to mark current, by path prefix. Longest match wins.
 ACTIVE = [("ask/", "/ask/"), ("guides/", "/guides/"), ("archive/", "/archive/"),
-          ("about.html", "/about"), ("subscribe.html", "/subscribe"),
+          ("about.html", "/about"), ("partners.html", "/partners"), ("subscribe.html", "/subscribe"),
           ("privacy.html", "/privacy"),
           ("index.html", "/#list")]
 

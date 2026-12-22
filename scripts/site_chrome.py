@@ -95,7 +95,7 @@ def page_css():
 LOGO_PATH = "/assets/img/haps-logo.svg"          # self-hosted: no third-party request on every page
 LOGO = "https://haps.club" + LOGO_PATH           # absolute form, for JSON-LD and Open Graph
 FONTS_HREF = ("https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800;900"
-              "&family=IBM+Plex+Mono:wght@400;500&display=swap")
+              "&family=IBM+Plex+Mono:wght@400;500;600&display=swap")
 CAL = ("https://calendar.google.com/calendar/embed?src="
        "c_ea45ead7ce1909f199c95778b5b7afd9d1a9f9c9751f911bf3c672f267dc4384"
        "%40group.calendar.google.com")
@@ -113,6 +113,7 @@ NAV_ITEMS = [
     ("Guides",    "/guides/",  False),
     ("Newsletters", "/archive/", False),
     ("Dinners",   "/dinners/", False),
+    ("For restaurants", "/partners", False),
     ("About",     "/about",    False),
 ]
 
