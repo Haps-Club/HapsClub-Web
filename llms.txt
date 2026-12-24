@@ -33,16 +33,16 @@ Hand-picked, dated events for the next 14 days, generated from the site's data a
 - [WeHo Winter Ice Rink](https://wehoicerink.com/unlock): Now, through Jan 3 · West Hollywood Park, West Hollywood · Hollywood · From $15
 - [Gilmore Girls Holidays at Warner Bros. Studio Tour Hollywood](https://www.wbstudiotour.com/tour/gilmore-girls-holidays/): Now, through Jan 3 · Warner Bros. Studio Tour Hollywood, Burbank · Citywide · From $79
 - [A Christmas Carol Goes Wrong at Ahmanson Theatre](https://www.centertheatregroup.org/shows-tickets/ahmanson/2026-27/christmas-carol-goes-wrong/): Now, through Jan 10 · Ahmanson Theatre, Music Center, Downtown · Downtown · From $37.95
-- [Yuletide Caroling at The Original Farmers Market](https://farmersmarketla.com/events): Mon Dec 21 · The Original Farmers Market, Fairfax · Mid-City · Free
 - [Nightly Snowfall at Palisades Village](https://palisadesvillageca.com/events/nightly-snowfall/): Now, through Dec 31 · Palisades Village, Pacific Palisades · Westside · Free
-- [Las Posadas on Olvera Street](https://www.olveraevents.com/olvera-street-las-posadas): Now, through Dec 24 · Olvera Street, Downtown · Downtown · Free
+- [Las Posadas on Olvera Street](https://www.olveraevents.com/olvera-street-las-posadas): Mon Dec 21 · Olvera Street, Downtown · Downtown · Free
 - [Los Angeles Ballet: The Nutcracker at the Dolby Theatre](https://www.losangelesballet.org/2026-2027-season/the-nutcracker): Now, through Dec 27 · Dolby Theatre, Hollywood · Hollywood · Tickets
-- [Paul McCarthy’s Chocolate Factory at the Performance Art Museum](https://www.pamuseum.org/program/paul-mccarthys-chocolate-factory/): Wed Dec 23 · Performance Art Museum, Chinatown · Downtown · $5 donation
-- [A Charlie Brown Christmas at Vibrato](https://vibratogrilljazz.com/music/to-be-announced-1-zklhc): Wed Dec 23 · Vibrato Grill Jazz, Bel Air · Westside · Reservations
+- [Paul McCarthy’s Chocolate Factory at the Performance Art Museum](https://www.pamuseum.org/program/paul-mccarthys-chocolate-factory/): Now, through Dec 26 · Performance Art Museum, Chinatown · Downtown · $5 donation
 - [Ellis Hall’s Funky Soul Christmas Eve Bash at Vibrato](https://vibratogrilljazz.com/): Thu Dec 24 · Vibrato Grill Jazz, Bel Air · Westside · Reservations
+- [Free Christmas Dinner and Comedy at Laugh Factory Hollywood](https://www.laughfactory.com/clubs/hollywood): Fri Dec 25 · Laugh Factory, Hollywood · Hollywood · Free
 - [Christmas Day at the New Beverly: Duck Soup and The Cocoanuts](https://thenewbev.com/program/december-25-duck-soup-the-cocoanuts/): Fri Dec 25 · New Beverly Cinema, Fairfax · Mid-City · Tickets
 - [Christmas Day at Vidiots: The Wizard of Oz and Die Hard](https://vidiotsfoundation.org/movies/the-wizard-of-oz/): Fri Dec 25 · Vidiots, Eagle Rock · Eastside · $13
 - [Viewing Stones Show at The Huntington](https://www.huntington.org/event/viewing-stones-show): Sat Dec 26 · The Huntington, San Marino · Eastside · With admission
+- [Macy Gray at Blue Note Los Angeles](https://www.bluenotejazz.com/la/shows/): Sat Dec 26 · Blue Note Los Angeles, Hollywood · Hollywood · Tickets
 - [Santo Contra Hombres Infernales at the Los Feliz 3](https://www.americancinematheque.com/now-showing/cinematic-void-presents-santo-contra-hombres-infernales-12-28-2026/): Mon Dec 28 · Los Feliz 3, Los Feliz · Eastside · $16
 - [John Mulaney: Mister Whatever at The Wiltern](https://www.livenation.com/artist/K8vZ917CjDV/john-mulaney-events): Mon Dec 28 · The Wiltern, Koreatown · Mid-City · Tickets
 - [A Yacht Rock NYE with Christopher Cross at Walt Disney Concert Hall](https://www.laphil.com/events/a-yacht-rock-nye-with-christopher-cross): Thu Dec 31 · Walt Disney Concert Hall, Downtown · Downtown · From $112
@@ -58,6 +58,7 @@ Hand-picked, dated events for the next 14 days, generated from the site's data a
 - [Sofar Sounds New Year’s Eve at Hollywood Distillery](https://www.sofarsounds.com/events/68308): Thu Dec 31 · Hollywood Distillery, Hollywood · Hollywood · From $35
 - [Rose Parade](https://tournamentofroses.com/rose-parade/): Fri Jan 1 · Colorado Blvd, Pasadena · Eastside · Free curbside
 - [New Year’s Day Sound Bath at the Philosophical Research Society](https://www.prs.org/events.html): Fri Jan 1 · Philosophical Research Society, Los Feliz · Eastside · From $50
+- [Robyn Hitchcock Sings Syd Barrett at Lodge Room](https://www.lodgeroomhlp.com/shows/robyn-hitchcock-sings-syd-barrett/): Wed Jan 6 · Lodge Room, Highland Park · Eastside · $46
 <!-- /AUTO:WEEK -->
 
 ## Guides
