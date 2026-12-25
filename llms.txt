@@ -34,10 +34,8 @@ Hand-picked, dated events for the next 14 days, generated from the site's data a
 - [Gilmore Girls Holidays at Warner Bros. Studio Tour Hollywood](https://www.wbstudiotour.com/tour/gilmore-girls-holidays/): Now, through Jan 3 · Warner Bros. Studio Tour Hollywood, Burbank · Citywide · From $79
 - [A Christmas Carol Goes Wrong at Ahmanson Theatre](https://www.centertheatregroup.org/shows-tickets/ahmanson/2026-27/christmas-carol-goes-wrong/): Now, through Jan 10 · Ahmanson Theatre, Music Center, Downtown · Downtown · From $37.95
 - [Nightly Snowfall at Palisades Village](https://palisadesvillageca.com/events/nightly-snowfall/): Now, through Dec 31 · Palisades Village, Pacific Palisades · Westside · Free
-- [Las Posadas on Olvera Street](https://www.olveraevents.com/olvera-street-las-posadas): Mon Dec 21 · Olvera Street, Downtown · Downtown · Free
 - [Los Angeles Ballet: The Nutcracker at the Dolby Theatre](https://www.losangelesballet.org/2026-2027-season/the-nutcracker): Now, through Dec 27 · Dolby Theatre, Hollywood · Hollywood · Tickets
 - [Paul McCarthy’s Chocolate Factory at the Performance Art Museum](https://www.pamuseum.org/program/paul-mccarthys-chocolate-factory/): Now, through Dec 26 · Performance Art Museum, Chinatown · Downtown · $5 donation
-- [Ellis Hall’s Funky Soul Christmas Eve Bash at Vibrato](https://vibratogrilljazz.com/): Thu Dec 24 · Vibrato Grill Jazz, Bel Air · Westside · Reservations
 - [Free Christmas Dinner and Comedy at Laugh Factory Hollywood](https://www.laughfactory.com/clubs/hollywood): Fri Dec 25 · Laugh Factory, Hollywood · Hollywood · Free
 - [Christmas Day at the New Beverly: Duck Soup and The Cocoanuts](https://thenewbev.com/program/december-25-duck-soup-the-cocoanuts/): Fri Dec 25 · New Beverly Cinema, Fairfax · Mid-City · Tickets
 - [Christmas Day at Vidiots: The Wizard of Oz and Die Hard](https://vidiotsfoundation.org/movies/the-wizard-of-oz/): Fri Dec 25 · Vidiots, Eagle Rock · Eastside · $13
@@ -60,6 +58,7 @@ Hand-picked, dated events for the next 14 days, generated from the site's data a
 - [New Year’s Day Sound Bath at the Philosophical Research Society](https://www.prs.org/events.html): Fri Jan 1 · Philosophical Research Society, Los Feliz · Eastside · From $50
 - [Robyn Hitchcock Sings Syd Barrett at Lodge Room](https://www.lodgeroomhlp.com/shows/robyn-hitchcock-sings-syd-barrett/): Wed Jan 6 · Lodge Room, Highland Park · Eastside · $46
 - [LA Art Show at the Convention Center](https://www.laartshow.com/): Thu Jan 7 · LA Convention Center, Downtown · Downtown · $40
+- [Metropolitan in 35mm with Whit Stillman at Vidiots](https://vidiotsfoundation.org/movies/metropolitan/): Thu Jan 7 · Vidiots, Eagle Rock · Eastside · $12
 <!-- /AUTO:WEEK -->
 
 ## Guides

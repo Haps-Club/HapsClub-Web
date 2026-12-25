@@ -251,18 +251,6 @@ DESCRIPTION:Runs Dec 21 - Dec 31. Snow falls over the village every evenin
 URL:https://palisadesvillageca.com/events/nightly-snowfall/
 END:VEVENT
 BEGIN:VEVENT
-UID:4d6d9179bb7995038cfd@haps.club
-DTSTAMP:20261224T000000Z
-DTSTART:20261222T023000Z
-DTEND:20261222T040000Z
-SUMMARY:Las Posadas on Olvera Street
-LOCATION:Olvera Street\, Downtown
-DESCRIPTION:Runs Dec 21 - Dec 24. Nine nights\, a tradition here since 193
- 0. Piñata at 6:30\, procession from the Avila Adobe at 7:15. Price: Free
- .\nhttps://www.olveraevents.com/olvera-street-las-posadas
-URL:https://www.olveraevents.com/olvera-street-las-posadas
-END:VEVENT
-BEGIN:VEVENT
 UID:158113ed9f0da3b366ea@haps.club
 DTSTAMP:20261224T000000Z
 DTSTART:20261222T220000Z
@@ -288,19 +276,6 @@ DESCRIPTION:Runs Dec 23 - Dec 26. Workers cast about 400 chocolate Santas
  Price: $5 donation.\nhttps://www.pamuseum.org/program/paul-mccarthys-choc
  olate-factory/
 URL:https://www.pamuseum.org/program/paul-mccarthys-chocolate-factory/
-END:VEVENT
-BEGIN:VEVENT
-UID:69c38085299fc06c043a@haps.club
-DTSTAMP:20261224T000000Z
-DTSTART:20261225T033000Z
-DTEND:20261225T060000Z
-SUMMARY:Ellis Hall’s Funky Soul Christmas Eve Bash at Vibrato
-LOCATION:Vibrato Grill Jazz\, Bel Air\, 2930 Beverly Glen Circle\, Los Ang
- eles\, CA 90077
-DESCRIPTION:One show on Christmas Eve\, 7:30\, for anyone who would rather
-  hear a soul band than wrap presents. Price: Reservations.\nhttps://vibra
- togrilljazz.com/
-URL:https://vibratogrilljazz.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:f510553c9d87f7a921fa@haps.club
