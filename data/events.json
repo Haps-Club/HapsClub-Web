@@ -322,20 +322,6 @@
       "addr": "15225 Palisades Village Ln, Pacific Palisades, CA 90272"
     },
     {
-      "title": "Las Posadas on Olvera Street",
-      "month": "DEC",
-      "day": "21",
-      "cat": "Culture",
-      "tags": "culture free outdoors",
-      "area": "dtla",
-      "where": "Olvera Street, Downtown",
-      "price": "Free",
-      "link": "https://www.olveraevents.com/olvera-street-las-posadas",
-      "tagline": "Nine nights, a tradition here since 1930. Piñata at 6:30, procession from the Avila Adobe at 7:15.",
-      "starts": "20261221T183000",
-      "ends": "20261224T200000"
-    },
-    {
       "title": "Los Angeles Ballet: The Nutcracker at the Dolby Theatre",
       "month": "DEC",
       "day": "22",
@@ -363,21 +349,6 @@
       "starts": "20261223T140000",
       "ends": "20261226T190000",
       "addr": "109 W College St, Los Angeles, CA 90012"
-    },
-    {
-      "title": "Ellis Hall’s Funky Soul Christmas Eve Bash at Vibrato",
-      "month": "DEC",
-      "day": "24",
-      "cat": "Music",
-      "tags": "music date",
-      "area": "westside",
-      "where": "Vibrato Grill Jazz, Bel Air",
-      "price": "Reservations",
-      "link": "https://vibratogrilljazz.com/",
-      "tagline": "One show on Christmas Eve, 7:30, for anyone who would rather hear a soul band than wrap presents.",
-      "starts": "20261224T193000",
-      "ends": "20261224T220000",
-      "addr": "2930 Beverly Glen Circle, Los Angeles, CA 90077"
     },
     {
       "title": "Free Christmas Dinner and Comedy at Laugh Factory Hollywood",
