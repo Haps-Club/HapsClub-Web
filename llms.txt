@@ -35,10 +35,7 @@ Hand-picked, dated events for the next 14 days, generated from the site's data a
 - [A Christmas Carol Goes Wrong at Ahmanson Theatre](https://www.centertheatregroup.org/shows-tickets/ahmanson/2026-27/christmas-carol-goes-wrong/): Now, through Jan 10 · Ahmanson Theatre, Music Center, Downtown · Downtown · From $37.95
 - [Nightly Snowfall at Palisades Village](https://palisadesvillageca.com/events/nightly-snowfall/): Now, through Dec 31 · Palisades Village, Pacific Palisades · Westside · Free
 - [Los Angeles Ballet: The Nutcracker at the Dolby Theatre](https://www.losangelesballet.org/2026-2027-season/the-nutcracker): Now, through Dec 27 · Dolby Theatre, Hollywood · Hollywood · Tickets
-- [Paul McCarthy’s Chocolate Factory at the Performance Art Museum](https://www.pamuseum.org/program/paul-mccarthys-chocolate-factory/): Now, through Dec 26 · Performance Art Museum, Chinatown · Downtown · $5 donation
-- [Free Christmas Dinner and Comedy at Laugh Factory Hollywood](https://www.laughfactory.com/clubs/hollywood): Fri Dec 25 · Laugh Factory, Hollywood · Hollywood · Free
-- [Christmas Day at the New Beverly: Duck Soup and The Cocoanuts](https://thenewbev.com/program/december-25-duck-soup-the-cocoanuts/): Fri Dec 25 · New Beverly Cinema, Fairfax · Mid-City · Tickets
-- [Christmas Day at Vidiots: The Wizard of Oz and Die Hard](https://vidiotsfoundation.org/movies/the-wizard-of-oz/): Fri Dec 25 · Vidiots, Eagle Rock · Eastside · $13
+- [Paul McCarthy’s Chocolate Factory at the Performance Art Museum](https://www.pamuseum.org/program/paul-mccarthys-chocolate-factory/): Wed Dec 23 · Performance Art Museum, Chinatown · Downtown · $5 donation
 - [Viewing Stones Show at The Huntington](https://www.huntington.org/event/viewing-stones-show): Sat Dec 26 · The Huntington, San Marino · Eastside · With admission
 - [Macy Gray at Blue Note Los Angeles](https://www.bluenotejazz.com/la/shows/): Sat Dec 26 · Blue Note Los Angeles, Hollywood · Hollywood · Tickets
 - [Santo Contra Hombres Infernales at the Los Feliz 3](https://www.americancinematheque.com/now-showing/cinematic-void-presents-santo-contra-hombres-infernales-12-28-2026/): Mon Dec 28 · Los Feliz 3, Los Feliz · Eastside · $16
@@ -59,6 +56,8 @@ Hand-picked, dated events for the next 14 days, generated from the site's data a
 - [Robyn Hitchcock Sings Syd Barrett at Lodge Room](https://www.lodgeroomhlp.com/shows/robyn-hitchcock-sings-syd-barrett/): Wed Jan 6 · Lodge Room, Highland Park · Eastside · $46
 - [LA Art Show at the Convention Center](https://www.laartshow.com/): Thu Jan 7 · LA Convention Center, Downtown · Downtown · $40
 - [Metropolitan in 35mm with Whit Stillman at Vidiots](https://vidiotsfoundation.org/movies/metropolitan/): Thu Jan 7 · Vidiots, Eagle Rock · Eastside · $12
+- [Sofar Sounds under the disco ball in Venice](https://www.sofarsounds.com/events/68693): Fri Jan 8 · A dance studio near Abbot Kinney, Venice · Westside · $34
+- [Stanley Jordan Trio at Catalina Jazz Club](https://catalinajazzclub.com/tm-event/stanley-jordan-trio/): Fri Jan 8 · Catalina Jazz Club, Hollywood · Hollywood · From $52
 <!-- /AUTO:WEEK -->
 
 ## Guides

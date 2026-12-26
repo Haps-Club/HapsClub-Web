@@ -278,43 +278,6 @@ DESCRIPTION:Runs Dec 23 - Dec 26. Workers cast about 400 chocolate Santas
 URL:https://www.pamuseum.org/program/paul-mccarthys-chocolate-factory/
 END:VEVENT
 BEGIN:VEVENT
-UID:f510553c9d87f7a921fa@haps.club
-DTSTAMP:20261224T000000Z
-DTSTART:20261225T210000Z
-DTEND:20261226T043000Z
-SUMMARY:Free Christmas Dinner and Comedy at Laugh Factory Hollywood
-LOCATION:Laugh Factory\, Hollywood\, 8001 Sunset Blvd\, Los Angeles
-DESCRIPTION:Free Christmas meal and stand-up on Sunset. Meal times at 1\, 
- 3\, 5 and 7\, no tickets or reservations\, so get there early. Price: Fre
- e.\nhttps://www.laughfactory.com/clubs/hollywood
-URL:https://www.laughfactory.com/clubs/hollywood
-END:VEVENT
-BEGIN:VEVENT
-UID:886e5f1360bcad7a0898@haps.club
-DTSTAMP:20261224T000000Z
-DTSTART:20261225T220000Z
-DTEND:20261226T013000Z
-SUMMARY:Christmas Day at the New Beverly: Duck Soup and The Cocoanuts
-LOCATION:New Beverly Cinema\, Fairfax\, 7165 Beverly Blvd\, Los Angeles\, 
- CA 90036
-DESCRIPTION:A Marx Brothers double feature in 35mm. Duck Soup at 2\, The C
- ocoanuts at 3:40. Price: Tickets.\nhttps://thenewbev.com/program/december
- -25-duck-soup-the-cocoanuts/
-URL:https://thenewbev.com/program/december-25-duck-soup-the-cocoanuts/
-END:VEVENT
-BEGIN:VEVENT
-UID:9204c799899c61488620@haps.club
-DTSTAMP:20261224T000000Z
-DTSTART:20261226T000000Z
-DTEND:20261226T053000Z
-SUMMARY:Christmas Day at Vidiots: The Wizard of Oz and Die Hard
-LOCATION:Vidiots\, Eagle Rock
-DESCRIPTION:The Wizard of Oz at 4\, Die Hard at 7. A good place to be when
-  everything else is closed. Price: $13.\nhttps://vidiotsfoundation.org/mo
- vies/the-wizard-of-oz/
-URL:https://vidiotsfoundation.org/movies/the-wizard-of-oz/
-END:VEVENT
-BEGIN:VEVENT
 UID:7edf320ada2994ab1800@haps.club
 DTSTAMP:20261224T000000Z
 DTSTART:20261226T180000Z
