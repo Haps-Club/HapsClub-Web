@@ -3,20 +3,6 @@
   "weekLabel": "Week of Dec 21",
   "featured": [
     {
-      "title": "Christmas Day at Vidiots: The Wizard of Oz and Die Hard",
-      "pill": "$13 · Fri 12/25",
-      "tagline": "The Wizard of Oz at 4, Die Hard at 7. A good place to be when everything else is closed.",
-      "meta": "Fri Dec 25 · 4 PM & 7 PM · Eagle Rock · $13",
-      "cta": "Get tickets",
-      "link": "https://vidiotsfoundation.org/movies/the-wizard-of-oz/",
-      "tags": "culture date",
-      "area": "eastside",
-      "where": "Vidiots, Eagle Rock",
-      "price": "$13",
-      "starts": "20261225T160000",
-      "ends": "20261225T213000"
-    },
-    {
       "title": "NYELA: Countdown to 2027 at Gloria Molina Grand Park",
       "pill": "Free · Thu 12/31",
       "tagline": "The city’s free New Year’s Eve, on three stages. Las Cafeteras and QUITAPENAS play.",
@@ -349,51 +335,6 @@
       "starts": "20261223T140000",
       "ends": "20261226T190000",
       "addr": "109 W College St, Los Angeles, CA 90012"
-    },
-    {
-      "title": "Free Christmas Dinner and Comedy at Laugh Factory Hollywood",
-      "month": "DEC",
-      "day": "25",
-      "cat": "Food",
-      "tags": "food free culture",
-      "area": "hollywood",
-      "where": "Laugh Factory, Hollywood",
-      "price": "Free",
-      "link": "https://www.laughfactory.com/clubs/hollywood",
-      "tagline": "Free Christmas meal and stand-up on Sunset. Meal times at 1, 3, 5 and 7, no tickets or reservations, so get there early.",
-      "starts": "20261225T130000",
-      "ends": "20261225T203000",
-      "addr": "8001 Sunset Blvd, Los Angeles"
-    },
-    {
-      "title": "Christmas Day at the New Beverly: Duck Soup and The Cocoanuts",
-      "month": "DEC",
-      "day": "25",
-      "cat": "Culture",
-      "tags": "culture date",
-      "area": "midcity",
-      "where": "New Beverly Cinema, Fairfax",
-      "price": "Tickets",
-      "link": "https://thenewbev.com/program/december-25-duck-soup-the-cocoanuts/",
-      "tagline": "A Marx Brothers double feature in 35mm. Duck Soup at 2, The Cocoanuts at 3:40.",
-      "starts": "20261225T140000",
-      "ends": "20261225T173000",
-      "addr": "7165 Beverly Blvd, Los Angeles, CA 90036"
-    },
-    {
-      "title": "Christmas Day at Vidiots: The Wizard of Oz and Die Hard",
-      "month": "DEC",
-      "day": "25",
-      "cat": "Culture",
-      "tags": "culture date",
-      "area": "eastside",
-      "where": "Vidiots, Eagle Rock",
-      "price": "$13",
-      "link": "https://vidiotsfoundation.org/movies/the-wizard-of-oz/",
-      "tagline": "The Wizard of Oz at 4 in the big room, Die Hard at 7. A good place to be when everything else is closed.",
-      "starts": "20261225T160000",
-      "ends": "20261225T213000",
-      "addr": "4884 Eagle Rock Blvd, Los Angeles, CA 90041"
     },
     {
       "title": "Viewing Stones Show at The Huntington",
