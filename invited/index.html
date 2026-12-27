@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>By invitation&nbsp;· Hosted by Haps&nbsp;Club</title>
+<meta name="description" content="An evening for Los Angeles founders, executives and entrepreneurs. By invitation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --black: #0a0a0a;
+    --panel: #111110;
+    --line: #4a4842;
+    --ink: #ffffff;
+    --muted: #d6d2c8;
+    --gold: #c2a56b;
+    --error: #d98f7a;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--black); }
+  body {
+    margin: 0;
+    background: var(--black);
+    color: var(--ink);
+    font-family: "Jost", "Helvetica Neue", Arial, sans-serif;
+    font-weight: 400;
+    font-size: 19px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 640px; margin: 0 auto; padding: 0 28px; }
+  header { padding: 72px 0 0; text-align: center; }
+  .mark {
+    font-size: 13px; letter-spacing: 0.36em; text-transform: uppercase;
+    color: var(--gold); font-weight: 500;
+  }
+  .rule { width: 1px; height: 64px; background: var(--line); margin: 36px auto; }
+  h1 {
+    font-weight: 300; font-size: clamp(38px, 8vw, 60px); line-height: 1.12;
+    letter-spacing: 0.01em; margin: 0 0 28px; text-wrap: balance;
+  }
+  .lede { color: var(--ink); max-width: 30em; margin: 0 auto; text-wrap: pretty; }
+  .facts {
+    list-style: none; padding: 0; margin: 64px 0 0;
+    border-top: 1px solid var(--line);
+  }
+  .facts li {
+    display: flex; justify-content: space-between; gap: 24px;
+    padding: 20px 0; border-bottom: 1px solid var(--line);
+  }
+  .facts span:first-child {
+    font-size: 13px; letter-spacing: 0.24em; text-transform: uppercase;
+    color: var(--muted); padding-top: 5px; white-space: nowrap;
+  }
+  .facts span:last-child { text-align: right; text-wrap: balance; }
+  section { padding: 88px 0 0; }
+  h2 {
+    font-weight: 500; font-size: 14px; letter-spacing: 0.36em;
+    text-transform: uppercase; color: var(--gold); text-align: center; margin: 0 0 14px;
+  }
+  .sub { text-align: center; color: var(--ink); margin: 0 auto 44px; max-width: 28em; text-wrap: pretty; }
+  form { display: grid; gap: 26px; }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
+  label { display: block; }
+  label > span {
+    display: block; font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--muted); margin-bottom: 8px;
+  }
+  label em { font-style: normal; color: #a8a398; letter-spacing: 0.12em; }
+  input[type=text], input[type=email], input[type=tel], input[type=url] {
+    width: 100%; background: transparent; border: 0; border-bottom: 1px solid var(--line);
+    color: var(--ink); font: inherit; font-size: 18px; padding: 8px 0 12px; border-radius: 0;
+    transition: border-color .2s;
+  }
+  input:focus { outline: none; border-bottom-color: var(--gold); }
+  input::placeholder { color: #8a867c; }
+  .hint { font-size: 15px; color: var(--muted); margin: -8px 0 0; }
+  .consent { display: flex; gap: 14px; align-items: flex-start; font-size: 16px; color: var(--ink); line-height: 1.55; }
+  .consent > span { font-size: 16px; color: var(--ink); letter-spacing: 0; text-transform: none; margin: 0; }
+  .consent input { accent-color: var(--gold); width: 18px; height: 18px; margin: 2px 0 0; flex: none; }
+  button {
+    justify-self: center; margin-top: 12px; cursor: pointer;
+    background: transparent; color: var(--ink); border: 1px solid var(--gold);
+    font: inherit; font-size: 14px; font-weight: 500; letter-spacing: 0.28em; text-transform: uppercase;
+    padding: 20px 44px; transition: background .2s, color .2s;
+  }
+  button:hover, button:focus-visible { background: var(--gold); color: var(--black); outline: none; }
+  .msg { text-align: center; font-size: 15px; color: var(--error); min-height: 1.6em; margin: 0; }
+  .done { display: none; text-align: center; padding: 24px 0; }
+  .done p { color: var(--ink); max-width: 26em; margin: 0 auto; text-wrap: pretty; }
+  .done h3 { font-weight: 300; font-size: 34px; margin: 0 0 16px; }
+  footer {
+    margin-top: 112px; padding: 36px 0 220px; border-top: 1px solid var(--line);
+    text-align: center; font-size: 15px; color: var(--muted); letter-spacing: 0.04em;
+  }
+  footer a { color: var(--muted); }
+  .hp { position: absolute; left: -9999px; }
+  @media (max-width: 560px) {
+    .row { grid-template-columns: 1fr; }
+    header { padding-top: 52px; }
+    .facts li { flex-direction: column; gap: 4px; text-align: left; }
+    .facts span:last-child { text-align: left; }
+  }
+  .prose { color: var(--muted); max-width: 30em; margin: 0 auto; text-align: center; text-wrap: pretty; }
+  .prose + .prose { margin-top: 18px; }
+  .steps, .notes { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line); }
+  .steps li, .notes li { display: grid; grid-template-columns: 56px 1fr; gap: 12px; padding: 22px 0; border-bottom: 1px solid var(--line); }
+  .steps b, .notes b { font-weight: 400; font-size: 12px; letter-spacing: 0.28em; color: var(--gold); padding-top: 6px; }
+  .steps strong, .notes strong { display: block; font-weight: 400; color: var(--ink); }
+  .steps span, .notes span { color: var(--muted); }
+  .letter { border-left: 1px solid var(--gold); padding: 4px 0 4px 28px; }
+  .letter p { margin: 0 0 16px; text-wrap: pretty; }
+  .letter .sig { color: var(--muted); font-size: 15px; margin: 24px 0 0; }
+  textarea {
+    width: 100%; background: transparent; border: 0; border-bottom: 1px solid var(--line);
+    color: var(--ink); font: inherit; font-size: 18px; padding: 8px 0 12px; border-radius: 0; resize: vertical; min-height: 44px;
+  }
+  textarea:focus { outline: none; border-bottom-color: var(--gold); }
+  h2 + .steps, h2 + .notes, h2 + .letter { margin-top: 30px; }
+  .logo { display: block; height: 84px; width: auto; margin: 0 auto 36px; }
+  .line { color: var(--ink); max-width: 28em; margin: 40px auto 0; text-align: center; text-wrap: pretty; }
+  header .rule { height: 44px; margin: 28px auto; }
+  .hero { margin: 56px -120px 0; }
+  .hero img, .trio img { display: block; width: 100%; height: auto; filter: saturate(.88) brightness(.94); }
+  .trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 10px -120px 0; }
+  .trio img { aspect-ratio: 4 / 5; object-fit: cover; }
+  .cap { text-align: center; font-size: 11px; letter-spacing: 0.26em; text-transform: uppercase; color: var(--muted); margin: 18px 0 0; }
+  select {
+    width: 100%; background: transparent; border: 0; border-bottom: 1px solid var(--line);
+    color: var(--ink); font: inherit; font-size: 18px; padding: 8px 24px 12px 0; border-radius: 0;
+    appearance: none; -webkit-appearance: none; cursor: pointer;
+    background-image: linear-gradient(45deg, transparent 50%, var(--muted) 50%), linear-gradient(135deg, var(--muted) 50%, transparent 50%);
+    background-position: calc(100% - 9px) 18px, calc(100% - 4px) 18px; background-size: 5px 5px; background-repeat: no-repeat;
+  }
+  select:focus { outline: none; border-bottom-color: var(--gold); }
+  select option { background: #111110; color: var(--ink); }
+  .give { margin-top: 18px; }
+  .facts { margin-top: 56px; }
+  .venues { text-align: center; padding-top: 72px; }
+  .venues ul { list-style: none; padding: 0; margin: 26px 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: 22px 16px; }
+  .venues li { font-size: 21px; line-height: 1.3; }
+  .venues li small { display: block; font-size: 13px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--muted); margin-top: 4px; }
+  .venues .cap2 { color: var(--muted); font-size: 16px; margin: 30px auto 0; max-width: 26em; text-wrap: pretty; }
+  .why { padding-top: 72px; text-align: center; }
+  .why p { max-width: 30em; margin: 18px auto 0; text-wrap: pretty; }
+  .why h2 + p { margin-top: 26px; }
+  .why .sig { color: var(--muted); font-size: 16px; margin-top: 26px; }
+  .sub { margin-bottom: 18px; }
+  .direct { text-align: center; color: var(--muted); font-size: 17px; max-width: 28em; margin: 0 auto 44px; text-wrap: pretty; }
+  .direct a { color: var(--gold); word-break: break-word; }
+  .lede a, .sponsor a { color: var(--gold); }
+  .jump { display: inline-block; margin-top: 34px; color: var(--ink); border: 1px solid var(--gold); text-decoration: none;
+    font-size: 14px; font-weight: 500; letter-spacing: 0.24em; text-transform: uppercase; padding: 16px 30px; }
+  .jump:hover, .jump:focus-visible { background: var(--gold); color: var(--black); outline: none; }
+  html { scroll-behavior: smooth; }
+  #rev .hint { margin: 8px 0 0; }
+  #rev .hint { margin: 8px 0 0; }
+  @media (max-width: 900px) { .hero, .trio { margin-left: -28px; margin-right: -28px; } .trio { gap: 6px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <a href="https://haps.club"><img class="logo" src="img/haps-logo-white.svg" alt="Haps Club"></a>
+    <div class="mark">By invitation</div>
+    <div class="rule"></div>
+    <h1>You’re invited.</h1>
+    <p class="lede">You have been personally invited to join a small group of Los&nbsp;Angeles founders, executives and entrepreneurs. These evenings are sponsored by Alex Nahai of <a href="https://www.alexnahailaw.com/">Alex Nahai&nbsp;Law</a>.</p>
+    <p class="lede give">Good drinks, easy conversation, no&nbsp;agenda.</p>
+    <a class="jump" href="#request">Skip to sign up&nbsp;↓</a>
+  </header>
+
+  <ul class="facts">
+    <li><span>Who</span><span>Founders, entrepreneurs and&nbsp;innovators</span></li>
+    <li><span>Where</span><span>Beverly&nbsp;Hills and the&nbsp;Westside</span></li>
+    <li><span>When</span><span>Midweek, 6:00–8:30&nbsp;PM</span></li>
+  </ul>
+
+  <div class="why">
+    <h2>Why</h2>
+    <p>Haps&nbsp;Club was built on a simple idea: collaboration and community help people achieve more than they thought possible&nbsp;alone.</p>
+    <p>These evenings take that a step further. I want to bring together people who are inclined to give, who offer their time, their advice and their introductions without expecting anything in&nbsp;return.</p>
+    <p>And the more good people you know, the more chances you have to grow your business and build relationships that make a real difference in your&nbsp;life.</p>
+    <p class="sig">Michael Abraham, Haps&nbsp;Club</p>
+  </div>
+
+  <div class="why sponsor">
+    <h2>Our sponsor</h2>
+    <p>Alex Nahai is the founding attorney of <a href="https://www.alexnahailaw.com/">Alex Nahai Law</a>, a Los&nbsp;Angeles firm that advises founders, business owners, investors and fund&nbsp;managers.</p>
+    <p>His work covers venture financings, investment funds, mergers and acquisitions, commercial real estate and day-to-day corporate&nbsp;counsel.</p>
+    <p>Alex is co-hosting these evenings with Haps&nbsp;Club.</p>
+  </div>
+
+  <div class="venues">
+    <h2>Where we have&nbsp;hosted</h2>
+    <ul>
+      <li>Crustacean<small>Beverly&nbsp;Hills</small></li>
+      <li>Proper Hotel<small>Santa&nbsp;Monica</small></li>
+      <li>Regent<small>Santa&nbsp;Monica</small></li>
+      <li>Viceroy<small>Santa&nbsp;Monica</small></li>
+      <li>Negroni<small>Beverly&nbsp;Hills</small></li>
+      <li>ŌWA<small>Venice</small></li>
+    </ul>
+    <p class="cap2">More than 25 Haps&nbsp;Club evenings across Los&nbsp;Angeles so&nbsp;far.</p>
+  </div>
+
+  <section id="request">
+    <h2>Add your details</h2>
+    <p class="sub">It takes a minute. We use it to put the right people in the same room, and it stays with the&nbsp;hosts.</p>
+    <p class="direct">Prefer to skip it? Email me the same details at <a href="mailto:michael@haps.club?subject=Haps%20Club%20evenings">michael@haps.club</a>. Nobody loves to fill in a form&nbsp;😂</p>
+
+    <form id="f" novalidate>
+      <label><span>Full name</span><input type="text" name="full_name" autocomplete="name" required></label>
+      <div class="row">
+        <label><span>Email</span><input type="email" name="email" autocomplete="email" required></label>
+        <label><span>Mobile</span><input type="tel" name="phone" autocomplete="tel" required></label>
+      </div>
+      <div class="row">
+        <label><span>Title</span><input type="text" name="title" autocomplete="organization-title" required></label>
+        <label><span>Company</span><input type="text" name="company" autocomplete="organization" required></label>
+      </div>
+      <div class="row">
+        <label><span>Which describes you&nbsp;best</span>
+          <select name="role_type" required>
+            <option value="">Choose one</option>
+            <option>Founder or co-founder</option>
+            <option>Business owner or entrepreneur</option>
+            <option>C-level executive</option>
+            <option>Senior executive</option>
+            <option>Investor</option>
+            <option>Other</option>
+          </select>
+        </label>
+        <label><span>Industry</span>
+          <select name="industry" required>
+            <option value="">Choose one</option>
+            <option>Technology</option>
+            <option>Real estate</option>
+            <option>Finance and investing</option>
+            <option>Entertainment and media</option>
+            <option>Hospitality, food and&nbsp;beverage</option>
+            <option>Consumer and retail</option>
+            <option>Health and wellness</option>
+            <option>Professional services</option>
+            <option>Other</option>
+          </select>
+        </label>
+      </div>
+      <div id="rev">
+        <label><span>Annual revenue of your business or&nbsp;company</span>
+          <select name="revenue" required>
+            <option value="">Choose one</option>
+            <option>Not applicable</option>
+            <option>Pre-revenue</option>
+            <option>Under $500K</option>
+            <option>$500K to $1M</option>
+            <option>$1M to $5M</option>
+            <option>$5M to $10M</option>
+            <option>$10M to $25M</option>
+            <option>$25M to $50M</option>
+            <option>Over $50M</option>
+            <option>Prefer not to&nbsp;say</option>
+          </select>
+        </label>
+        <p class="hint">Kept private. It helps us introduce you to people at a similar&nbsp;stage.</p>
+      </div>
+      <label><span>Who invited you</span><input type="text" name="invited_by" required></label>
+      <label><span>LinkedIn <em>optional</em></span><input type="text" name="linkedin" placeholder="linkedin.com/in/yourname"></label>
+      <label class="consent">
+        <input type="checkbox" name="consent" required>
+        <span>The hosts may contact me by email or text about these&nbsp;evenings.</span>
+      </label>
+      <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button type="submit">Count me in</button>
+      <p class="msg" id="msg" role="alert"></p>
+    </form>
+
+    <div class="done" id="done">
+      <h3>Thank you.</h3>
+      <p>We have your details. One of the hosts will be in touch with the next&nbsp;date.</p>
+    </div>
+  </section>
+
+  <footer>
+    Hosted by <a href="https://haps.club">Haps&nbsp;Club</a>&nbsp;· Los&nbsp;Angeles
+  </footer>
+
+</div>
+<script>
+  // Sign-ups go to the Haps MailerLite form "Haps: Private events requests (website)".
+  var ENDPOINT = "https://assets.mailerlite.com/jsonp/2758867/forms/208042086431197014/subscribe";
+  var f = document.getElementById("f"), msg = document.getElementById("msg");
+
+  // A host's link can carry ?host=Alex so the request is tied back to them.
+  var host = new URLSearchParams(location.search).get("host");
+  if (host) f.invited_by.value = host.replace(/[^A-Za-z .'-]/g, "").slice(0, 40);
+
+  f.addEventListener("submit", function (e) {
+    e.preventDefault();
+    msg.textContent = "";
+    var v = function (n) { return f[n].value.trim(); };
+    if (v("website")) return;
+    if (v("full_name").split(/\s+/).length < 2) return msg.textContent = "Please add your first and last name.";
+    var email = v("email"), phone = v("phone").replace(/\D/g, "");
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return msg.textContent = "Please add your email.";
+    if (phone.length < 10) return msg.textContent = "Please add your mobile number.";
+    if (!v("title") || !v("company")) return msg.textContent = "Please add your title and company.";
+    if (!v("role_type")) return msg.textContent = "Please choose what describes you best.";
+    if (!v("industry")) return msg.textContent = "Please choose your industry.";
+    if (!v("revenue")) return msg.textContent = "Please choose a revenue range, or Prefer not to say.";
+    if (!v("invited_by")) return msg.textContent = "Please tell us who invited you.";
+    if (!f.consent.checked) return msg.textContent = "Please tick the box so we can reply.";
+    var show = function () { f.style.display = "none"; document.getElementById("done").style.display = "block"; };
+    if (!ENDPOINT) return show();
+    var d = new FormData(), map = { email: "email", name: "full_name", phone: "phone", job_title: "title", company: "company",
+      role_type: "role_type", industry: "industry", revenue_range: "revenue", referred_by: "invited_by", linkedin: "linkedin" };
+    Object.keys(map).forEach(function (k) { if (v(map[k])) d.append("fields[" + k + "]", v(map[k])); });
+    d.append("ml-submit", "1"); d.append("anticsrf", "true");
+    var btn = f.querySelector("button"); btn.disabled = true;
+    fetch(ENDPOINT, { method: "POST", body: d })
+      .then(function (r) { return r.json(); })
+      .then(function (j) { if (!j || !j.success) throw 0; show(); })
+      .catch(function () { btn.disabled = false; msg.textContent = "Something went wrong. Please try again, or email michael@haps.club."; });
+  });
+</script>
+</body>
+</html>
