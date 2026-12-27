@@ -269,6 +269,13 @@
         <p class="hint">Kept private. It helps us introduce you to people at a similar&nbsp;stage.</p>
       </div>
       <label><span>Who invited you</span><input type="text" name="invited_by" required></label>
+      <label><span>Would you be open to sponsoring events?</span>
+        <select name="sponsor" required>
+          <option value="">Choose one</option>
+          <option>Yes</option>
+          <option>No</option>
+        </select>
+      </label>
       <label><span>LinkedIn <em>optional</em></span><input type="text" name="linkedin" placeholder="linkedin.com/in/yourname"></label>
       <label class="consent">
         <input type="checkbox" name="consent" required>
@@ -313,11 +320,12 @@
     if (!v("industry")) return msg.textContent = "Please choose your industry.";
     if (!v("revenue")) return msg.textContent = "Please choose a revenue range, or Prefer not to say.";
     if (!v("invited_by")) return msg.textContent = "Please tell us who invited you.";
+    if (!v("sponsor")) return msg.textContent = "Please choose Yes or No for sponsoring events.";
     if (!f.consent.checked) return msg.textContent = "Please tick the box so we can reply.";
     var show = function () { f.style.display = "none"; document.getElementById("done").style.display = "block"; };
     if (!ENDPOINT) return show();
     var d = new FormData(), map = { email: "email", name: "full_name", phone: "phone", job_title: "title", company: "company",
-      role_type: "role_type", industry: "industry", revenue_range: "revenue", referred_by: "invited_by", linkedin: "linkedin" };
+      role_type: "role_type", industry: "industry", revenue_range: "revenue", referred_by: "invited_by", open_to_sponsoring: "sponsor", linkedin: "linkedin" };
     Object.keys(map).forEach(function (k) { if (v(map[k])) d.append("fields[" + k + "]", v(map[k])); });
     d.append("ml-submit", "1"); d.append("anticsrf", "true");
     var btn = f.querySelector("button"); btn.disabled = true;
