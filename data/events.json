@@ -337,16 +337,16 @@
       "addr": "1151 Oxford Rd, San Marino, CA 91108"
     },
     {
-      "title": "Macy Gray at Blue Note Los Angeles",
+      "title": "Macy Gray at Blue Note Los Angeles",
       "month": "DEC",
       "day": "26",
       "cat": "Music",
       "tags": "music date",
       "area": "hollywood",
-      "where": "Blue Note Los Angeles, Hollywood",
+      "where": "Blue Note Los Angeles, Hollywood",
       "price": "Tickets",
       "link": "https://www.bluenotejazz.com/la/shows/",
-      "tagline": "Two nights, Saturday and Sunday, with shows at 7:00 and 9:30 on Sunset.",
+      "tagline": "Two nights, Saturday and Sunday, with shows at 7:00 and 9:30 on Sunset.",
       "starts": "20261226T190000",
       "ends": "20261227T230000",
       "addr": "6372 W Sunset Blvd, Los Angeles"
@@ -1002,7 +1002,8 @@
       "where": "Palihotel Melrose, 7950 Melrose Ave",
       "price": "$$",
       "link": "https://www.palisociety.com/hotels/melrose/dining",
-      "added": "2026-11-04"
+      "added": "2026-11-04",
+      "tagline": "Southern cooking at the Palihotel on Melrose. Order the biscuits."
     },
     {
       "title": "Marina del Rey Farmers’ Market",
@@ -1014,7 +1015,8 @@
       "hood": "marina-del-rey",
       "where": "Marina del Rey",
       "price": "Free",
-      "link": "https://beaches.lacounty.gov/mdrfarmersmarket/"
+      "link": "https://beaches.lacounty.gov/mdrfarmersmarket/",
+      "tagline": "The Saturday morning market by the water in Marina del Rey."
     },
     {
       "title": "Lucas Museum of Narrative Art",
@@ -1027,7 +1029,8 @@
       "where": "Exposition Park",
       "price": "$25",
       "link": "https://lucasmuseum.org/plan-your-visit",
-      "added": "2026-11-04"
+      "added": "2026-11-04",
+      "tagline": "George Lucas’s museum of storytelling art in Exposition Park, from Norman Rockwell to comics and film."
     },
     {
       "title": "MAUM Market at ROW DTLA",
@@ -1077,7 +1080,8 @@
       "hood": "leimert-park",
       "where": "Leimert Park",
       "price": "Ticketed",
-      "link": "https://www.leimertparkjazzfestival.org/sunday-jazz"
+      "link": "https://www.leimertparkjazzfestival.org/sunday-jazz",
+      "tagline": "Live jazz on Sundays in the Leimert Park room that drummer Billy Higgins co-founded."
     },
     {
       "title": "Alana’s Open Mic",
@@ -1139,7 +1143,8 @@
       "hood": "venice",
       "where": "2150 Dell Ave, Venice",
       "price": "Free",
-      "link": "https://venicerunclub.co/pages/schedule"
+      "link": "https://venicerunclub.co/pages/schedule",
+      "tagline": "A free Saturday long run that starts at 2150 Dell Ave. All paces."
     },
     {
       "title": "The Tasting Kitchen",
@@ -1151,7 +1156,8 @@
       "hood": "venice",
       "where": "Venice",
       "price": "",
-      "link": "https://www.thetastingkitchen.com/"
+      "link": "https://www.thetastingkitchen.com/",
+      "tagline": "Italian-leaning dinner and cocktails on Abbot Kinney."
     },
     {
       "title": "Get on the water in the Marina",
@@ -1175,7 +1181,8 @@
       "hood": "dtla",
       "where": "777 S Alameda St, DTLA",
       "price": "Free",
-      "link": "https://smorgasburg.com/new-york/los-angeles"
+      "link": "https://smorgasburg.com/new-york/los-angeles",
+      "tagline": "The Sunday open-air food market at ROW DTLA, with dozens of vendors. Free to enter."
     },
     {
       "title": "Alta Adams",
@@ -1187,7 +1194,8 @@
       "hood": "west-adams",
       "where": "West Adams",
       "price": "",
-      "link": "https://altaadams.com"
+      "link": "https://altaadams.com",
+      "tagline": "Chef Keith Corbin’s California soul food on West Adams Boulevard."
     },
     {
       "title": "Cinnies at Grand Central Market",
@@ -1223,7 +1231,8 @@
       "hood": "hollywood",
       "where": "2000 N Fuller Ave, Hollywood",
       "price": "Free",
-      "link": "https://www.laparks.org/park/runyon-canyon"
+      "link": "https://www.laparks.org/park/runyon-canyon",
+      "tagline": "A hillside loop above Hollywood with views across the city. Go early, street parking fills."
     },
     {
       "title": "Gjelina",
@@ -1235,7 +1244,8 @@
       "hood": "venice",
       "where": "Venice",
       "price": "",
-      "link": "https://www.gjelina.com/"
+      "link": "https://www.gjelina.com/",
+      "tagline": "Wood-fired pizza and vegetable plates on Abbot Kinney. Ask for the patio."
     },
     {
       "title": "Guelaguetza",
@@ -1247,7 +1257,8 @@
       "hood": "koreatown",
       "where": "3014 W Olympic Blvd, Koreatown",
       "price": "",
-      "link": "https://www.ilovemole.com/"
+      "link": "https://www.ilovemole.com/",
+      "tagline": "Oaxacan cooking in Koreatown, known for its moles."
     },
     {
       "title": "Mh Zh",
@@ -1259,7 +1270,8 @@
       "hood": "echo-park",
       "where": "Echo Park",
       "price": "",
-      "link": "https://www.instagram.com/mh.zh/"
+      "link": "https://www.instagram.com/mh.zh/",
+      "tagline": "Israeli small plates on Sunset, with the menu written on a paper bag."
     },
     {
       "title": "All Time",
@@ -1271,7 +1283,8 @@
       "hood": "los-feliz",
       "where": "Los Feliz",
       "price": "",
-      "link": "https://www.alltimelosangeles.com/"
+      "link": "https://www.alltimelosangeles.com/",
+      "tagline": "A neighborhood café by day and a dinner spot by night, on Hillhurst."
     },
     {
       "title": "Tacos 1986",
@@ -1282,7 +1295,8 @@
       "area": "citywide",
       "where": "Citywide",
       "price": "",
-      "link": "https://www.tacos1986.com/"
+      "link": "https://www.tacos1986.com/",
+      "tagline": "Tijuana-style tacos, with adobada cut off the spit. Several locations."
     },
     {
       "title": "Bavel",
@@ -1294,7 +1308,8 @@
       "hood": "arts-district",
       "where": "Arts District",
       "price": "",
-      "link": "https://baveldtla.com/"
+      "link": "https://baveldtla.com/",
+      "tagline": "Middle Eastern cooking from the team behind Bestia, in the Arts District. Book ahead."
     },
     {
       "title": "Phorage",
@@ -1306,7 +1321,8 @@
       "hood": "palms",
       "where": "Palms",
       "price": "",
-      "link": "https://www.phoragela.com/"
+      "link": "https://www.phoragela.com/",
+      "tagline": "Pho and Vietnamese plates made with farmers’ market produce, on Overland."
     },
     {
       "title": "Skylight Books",
@@ -1318,7 +1334,8 @@
       "hood": "los-feliz",
       "where": "Los Feliz",
       "price": "",
-      "link": "https://www.skylightbooks.com/"
+      "link": "https://www.skylightbooks.com/",
+      "tagline": "The independent bookstore on Vermont, with a tree growing in the middle of the shop and regular author readings."
     },
     {
       "title": "Escondido Falls",
@@ -1330,7 +1347,8 @@
       "hood": "malibu",
       "where": "27200 Winding Way, Malibu",
       "price": "",
-      "link": "https://mrca.ca.gov/parks/park-listing/escondido-canyon-park/"
+      "link": "https://mrca.ca.gov/parks/park-listing/escondido-canyon-park/",
+      "tagline": "About four miles round trip to a waterfall in Malibu. Best after rain."
     },
     {
       "title": "Twentieth Street Garden",
@@ -1501,7 +1519,7 @@
       "added": "2026-11-22"
     },
     {
-      "title": "The Brockman Gallery: Los Angeles, 1967–1990 at LACMA",
+      "title": "The Brockman Gallery: Los Angeles, 1967–1990 at LACMA",
       "month": "DEC",
       "day": "24",
       "cat": "Culture",
@@ -1510,7 +1528,7 @@
       "where": "LACMA (BCAM), Mid-Wilshire",
       "price": "Tickets",
       "link": "https://www.lacma.org/art/exhibition/brockman-gallery-los-angeles-1967-1990",
-      "tagline": "The first big show on the South L.A. gallery that launched David Hammons, Suzanne Jackson and Carrie Mae Weems. Through Jan 24.",
+      "tagline": "The first big show on the South L.A. gallery that launched David Hammons, Suzanne Jackson and Carrie Mae Weems. Through Jan 24.",
       "ends": "20270124T235900",
       "addr": "6067 Wilshire Blvd, Los Angeles"
     }
