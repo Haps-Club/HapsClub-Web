@@ -264,20 +264,6 @@ DESCRIPTION:Runs Dec 22 - Dec 27. The last week of the run\, with Tchaikov
 URL:https://www.losangelesballet.org/2026-2027-season/the-nutcracker
 END:VEVENT
 BEGIN:VEVENT
-UID:aabd54d1738c756e4e84@haps.club
-DTSTAMP:20261224T000000Z
-DTSTART:20261223T220000Z
-DTEND:20261224T030000Z
-SUMMARY:Paul McCarthy’s Chocolate Factory at the Performance Art Museum
-LOCATION:Performance Art Museum\, Chinatown\, 109 W College St\, Los Angel
- es\, CA 90012
-DESCRIPTION:Runs Dec 23 - Dec 26. Workers cast about 400 chocolate Santas 
- a day while you watch. Wednesday to Saturday\, 2 to 7\, last day Dec 26. 
- Price: $5 donation.\nhttps://www.pamuseum.org/program/paul-mccarthys-choc
- olate-factory/
-URL:https://www.pamuseum.org/program/paul-mccarthys-chocolate-factory/
-END:VEVENT
-BEGIN:VEVENT
 UID:7edf320ada2994ab1800@haps.club
 DTSTAMP:20261224T000000Z
 DTSTART:20261226T180000Z
