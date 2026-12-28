@@ -1012,7 +1012,7 @@
       "where": "Marina del Rey",
       "price": "Free",
       "link": "https://beaches.lacounty.gov/mdrfarmersmarket/",
-      "tagline": "The Saturday morning market by the water in Marina del Rey."
+      "tagline": "The Saturday market by the water in Marina del Rey, 9 to 2."
     },
     {
       "title": "Lucas Museum of Narrative Art",
@@ -1077,7 +1077,7 @@
       "where": "Leimert Park",
       "price": "Ticketed",
       "link": "https://www.leimertparkjazzfestival.org/sunday-jazz",
-      "tagline": "Live jazz on Sundays in the Leimert Park room that drummer Billy Higgins co-founded."
+      "tagline": "A monthly Sunday afternoon of live jazz in the Leimert Park room that drummer Billy Higgins co-founded. Check the date before you go."
     },
     {
       "title": "Alana’s Open Mic",
@@ -1140,7 +1140,7 @@
       "where": "2150 Dell Ave, Venice",
       "price": "Free",
       "link": "https://venicerunclub.co/pages/schedule",
-      "tagline": "A free Saturday long run that starts at 2150 Dell Ave. All paces."
+      "tagline": "A free Saturday long run with Venice Run Club. Check the schedule for the week’s route."
     },
     {
       "title": "The Tasting Kitchen",
@@ -1266,8 +1266,7 @@
       "hood": "echo-park",
       "where": "Echo Park",
       "price": "",
-      "link": "https://www.instagram.com/mh.zh/",
-      "tagline": "Israeli small plates on Sunset, with the menu written on a paper bag."
+      "link": "https://www.instagram.com/mh.zh/"
     },
     {
       "title": "All Time",
