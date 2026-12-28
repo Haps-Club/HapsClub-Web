@@ -4,9 +4,9 @@
 
 Haps Club is independent and editorial: a real person reading the city, not an algorithmic listings feed. Every pick names its LA neighborhood and links straight to the source. Coverage spans the Eastside, Westside, Hollywood, West Hollywood, Mid-City, Downtown, and beyond. Founded and written by Michael Abraham.
 
-Updated 2026-12-24. Generated from https://haps.club/ data; times are America/Los_Angeles.
+Updated 2026-12-28. Generated from https://haps.club/ data; times are America/Los_Angeles.
 
-## Dated picks (Week of Dec 21 onward)
+## Dated picks (Week of Dec 28 onward)
 
 ### NightTales at the Natural History Museum
 - When: Thursday, November 12 to Jan 10, 6:00 PM
@@ -152,14 +152,6 @@ Updated 2026-12-24. Generated from https://haps.club/ data; times are America/Lo
 - Details: https://palisadesvillageca.com/events/nightly-snowfall/
 - About: Snow falls over the village every evening at 6, through New Year’s Eve. Get a coffee first and stand in it.
 
-### Los Angeles Ballet: The Nutcracker at the Dolby Theatre
-- When: Tuesday, December 22 to Dec 27, 2:00 PM
-- Where: Dolby Theatre, Hollywood (Hollywood)
-- Price: Tickets
-- Category: Culture
-- Details: https://www.losangelesballet.org/2026-2027-season/the-nutcracker
-- About: The last week of the run, with Tchaikovsky played live by the company’s orchestra. Matinees at 2, evenings at 7:30.
-
 ### Viewing Stones Show at The Huntington
 - When: Saturday, December 26 to Dec 30, 10:00 AM
 - Where: The Huntington, San Marino, 1151 Oxford Rd, San Marino, CA 91108 (Eastside)
@@ -167,14 +159,6 @@ Updated 2026-12-24. Generated from https://haps.club/ data; times are America/Lo
 - Category: Culture
 - Details: https://www.huntington.org/event/viewing-stones-show
 - About: The 37th annual show of suiseki, stones shaped by nothing but water and time. Daily 10 to 5, reserve ahead.
-
-### Macy Gray at Blue Note Los Angeles
-- When: Saturday, December 26 to Dec 27, 7:00 PM
-- Where: Blue Note Los Angeles, Hollywood, 6372 W Sunset Blvd, Los Angeles (Hollywood)
-- Price: Tickets
-- Category: Music
-- Details: https://www.bluenotejazz.com/la/shows/
-- About: Two nights, Saturday and Sunday, with shows at 7:00 and 9:30 on Sunset.
 
 ### Santo Contra Hombres Infernales at the Los Feliz 3
 - When: Monday, December 28, 7:00 PM
@@ -184,13 +168,13 @@ Updated 2026-12-24. Generated from https://haps.club/ data; times are America/Lo
 - Details: https://www.americancinematheque.com/now-showing/cinematic-void-presents-santo-contra-hombres-infernales-12-28-2026/
 - About: The masked wrestler’s 1961 film turns 65. Cinematic Void and Lucha VaVoom present it, 7 PM, 74 minutes.
 
-### John Mulaney: Mister Whatever at The Wiltern
-- When: Monday, December 28 to Dec 31, 7:30 PM
-- Where: The Wiltern, Koreatown, 3790 Wilshire Blvd, Los Angeles, CA 90010 (Mid-City)
-- Price: Tickets
-- Category: Culture
-- Details: https://www.livenation.com/artist/K8vZ917CjDV/john-mulaney-events
-- About: Four nights to close out the year, Monday through New Year’s Eve. Show at 7:30.
+### New Year’s Eve dinner at Azur
+- When: Thursday, December 31 to Jan 1, 5:00 PM
+- Where: Azur, Beverly Hills, 453 N Canon Dr, Beverly Hills, CA 90210 (Mid-City)
+- Price: From $69
+- Category: Food
+- Details: https://www.azurbeverlyhills.com/happenings
+- About: Four courses between 5 and 7 PM for $69, or five from 8:30 PM for $189, before tax and gratuity.
 
 ### A Yacht Rock NYE with Christopher Cross at Walt Disney Concert Hall
 - When: Thursday, December 31, 7:00 PM
@@ -208,6 +192,30 @@ Updated 2026-12-24. Generated from https://haps.club/ data; times are America/Lo
 - Details: https://www.lodgeroomhlp.com/shows/a-new-years-eve-celebration-with-la-dead-night-allstars/
 - About: Members of Grateful Shred play the Dead, with Ween and Steely Dan tribute sets first. Doors 7, show 8, all ages.
 
+### New Year’s Eve Glow Party and Fireworks in Marina del Rey
+- When: Thursday, December 31 to Jan 1, 7:00 PM
+- Where: Burton Chace Park, Marina del Rey, 13650 Mindanao Way, Marina del Rey, CA 90292 (Westside)
+- Price: Free
+- Category: Outdoors
+- Details: https://beaches.lacounty.gov/nye/
+- About: A glow party from 7 PM, then ten minutes of fireworks off the south jetty at 11:59. Free with an RSVP.
+
+### New Year’s Eve courtyard party at Manuela
+- When: Thursday, December 31 to Jan 1, 7:00 PM
+- Where: Manuela, Arts District, 907 E 3rd St, Los Angeles, CA 90013 (Downtown)
+- Price: $50
+- Category: Music
+- Details: https://www.manuela-la.com/
+- About: Novena Carmel and Wyldeflower, Brainstory live, then J.Rocc. One drink and a midnight toast are included.
+
+### Glitz and Glamour Masquerade on the Queen Mary
+- When: Thursday, December 31 to Jan 1, 7:00 PM
+- Where: The Queen Mary, Long Beach, 1126 Queens Hwy, Long Beach, CA 90802 (Citywide)
+- Price: From $175
+- Category: Music
+- Details: https://www.queenmary.com/new-years-eve-celebrations.htm
+- About: The big dress-up one, from 7 PM, with fifteen minutes of fireworks over the harbor at midnight. $195 on the day.
+
 ### NYELA: Countdown to 2027 at Gloria Molina Grand Park
 - When: Thursday, December 31 to Jan 1, 8:00 PM
 - Where: Gloria Molina Grand Park, Downtown (Downtown)
@@ -216,21 +224,13 @@ Updated 2026-12-24. Generated from https://haps.club/ data; times are America/Lo
 - Details: https://grandparkla.org/nyela
 - About: The city’s free New Year’s Eve, on three stages. Las Cafeteras and QUITAPENAS play.
 
-### New Year’s Eve with The Egyptian Lover at Zebulon
-- When: Thursday, December 31 to Jan 1, 8:00 PM
-- Where: Zebulon, Frogtown, 2478 Fletcher Dr, Los Angeles, CA 90039 (Eastside)
-- Price: $35
-- Category: Music
-- Details: https://dice.fm/event/l87dql-new-years-eve-concert-with-the-egyptian-lover-31st-dec-zebulon-los-angeles-tickets
-- About: The Los Angeles electro original and his 808 see out the year in Frogtown. Doors at 8.
-
 ### NYE with Ozomatli and Cut Chemist at The Mint
 - When: Thursday, December 31, 8:00 PM
 - Where: The Mint, Pico, 6010 W Pico Blvd, Los Angeles, CA 90035 (Mid-City)
 - Price: $95
 - Category: Music
 - Details: https://dice.fm/event/pgyv7k-nye-with-ozomatli-and-cut-chemist-with-cochemea-31st-dec-the-mint-los-angeles-tickets
-- About: Two hometown institutions in a small room on Pico, with Cochemea opening. 8 PM.
+- About: Two hometown institutions in a small room on Pico, with Cochemea opening. Doors at 8.
 
 ### New Year’s Eve at Dynasty Typewriter
 - When: Thursday, December 31 to Jan 1, 8:00 PM
@@ -251,7 +251,7 @@ Updated 2026-12-24. Generated from https://haps.club/ data; times are America/Lo
 ### NYE Venetian Masquerade at moss
 - When: Thursday, December 31 to Jan 1, 8:00 PM
 - Where: moss, Venice, 1285 Electric Ave, Venice, CA 90291 (Westside)
-- Price: $44
+- Price: $55
 - Category: Music
 - Details: https://luma.com/nye.masquerade
 - About: Masks, champagne and dancing a block off Abbot Kinney, 8 PM to 2 AM.
@@ -259,10 +259,18 @@ Updated 2026-12-24. Generated from https://haps.club/ data; times are America/Lo
 ### New Year’s Eve at Santa Monica Proper
 - When: Thursday, December 31 to Jan 1, 8:00 PM
 - Where: Santa Monica Proper Hotel, Santa Monica, 700 Wilshire Blvd, Santa Monica, CA 90401 (Westside)
-- Price: $165
+- Price: $195
 - Category: Food
 - Details: https://www.houseofcontra.com/events/new-years-eve-at-santa-monica-proper
-- About: Two martinis, passed bites, a DJ and a Ruinart toast at midnight, 8 PM to 1 AM at Palma.
+- About: Two martinis, passed bites, a jazz band, DJs and a Ruinart toast at midnight, 8 PM to 1 AM.
+
+### New Year’s Eve at PUBLIC West Hollywood
+- When: Thursday, December 31 to Jan 1, 8:00 PM
+- Where: PUBLIC, West Hollywood, 8300 Sunset Blvd, West Hollywood, CA 90069 (Hollywood)
+- Price: From $177
+- Category: Food
+- Details: https://www.publichotels.com/westhollywood/eat-and-drink
+- About: One ticket opens the whole hotel on Sunset, lobby to roof, with an open bar from 8 PM to 2 AM.
 
 ### Poncho Sanchez New Year’s Eve
 - When: Thursday, December 31, 8:30 PM
@@ -272,13 +280,21 @@ Updated 2026-12-24. Generated from https://haps.club/ data; times are America/Lo
 - Details: https://www.catalinajazzclub.com/
 - About: Latin jazz to close the year. Early show 8:30, late show 11 PM.
 
-### Sofar Sounds New Year’s Eve at Hollywood Distillery
+### New Year’s Eve dinner cruise from Marina del Rey
 - When: Thursday, December 31 to Jan 1, 8:30 PM
-- Where: Hollywood Distillery, Hollywood (Hollywood)
-- Price: From $35
+- Where: Fisherman’s Village, Marina del Rey, 13755 Fiji Way, Marina del Rey, CA 90292 (Westside)
+- Price: From $478
+- Category: Food
+- Details: https://citycruises.com/tickets/marina-del-rey/marina-del-rey-new-years-eve-premier-dinner-cruise
+- About: Board at 8:30 PM for a buffet, a DJ and the marina fireworks from the deck. Back at 12:30 AM.
+
+### New Year’s Eve after party at The Tasting Kitchen
+- When: Thursday, December 31 to Jan 1, 11:00 PM
+- Where: The Tasting Kitchen, Abbot Kinney, Venice, 1633 Abbot Kinney Blvd, Venice, CA 90291 (Westside)
+- Price: $25
 - Category: Music
-- Details: https://www.sofarsounds.com/events/68308
-- About: Two bands, a DJ and a whiskey toast at midnight, in a distillery that used to be a 1920s mortuary. Doors 8:30.
+- Details: https://www.opentable.com/r/the-tasting-kitchen-venice
+- About: From 11 PM, with a DJ on vinyl and a champagne toast at midnight. The first 40 tickets guarantee a spot.
 
 ### Rose Parade
 - When: Friday, January 1, 8:00 AM
@@ -387,10 +403,10 @@ Updated 2026-12-24. Generated from https://haps.club/ data; times are America/Lo
 ### Haps Club Happy Hour at ŌWA Venice
 - When: Tuesday, January 12, 5:00 PM
 - Where: ŌWA, 1635 Abbot Kinney Blvd, Venice (Westside)
-- Price: RSVP
+- Price: Waitlist
 - Category: 
 - Details: https://luma.com/hapsclubxowa
-- About: Drinks, bites and new people at the Japanese spot on Abbot Kinney. Come for one drink or three.
+- About: Full, with the waitlist open. Drinks, bites and new people at the Japanese spot on Abbot Kinney.
 
 ### The Labors play reading at the Getty Villa
 - When: Saturday, January 16, 7:00 PM
@@ -444,6 +460,7 @@ Updated 2026-12-24. Generated from https://haps.club/ data; times are America/Lo
 
 ### Culture
 - [Krampus at Electric Lodge](https://www.simpletix.com/e/krampus-2026-tickets-294544): Electric Lodge, Venice, 1416 Electric Ave, Venice, CA 90291 · Westside
+- [The Brockman Gallery: Los Angeles, 1967–1990 at LACMA](https://www.lacma.org/art/exhibition/brockman-gallery-los-angeles-1967-1990): LACMA (BCAM), Mid-Wilshire, 6067 Wilshire Blvd, Los Angeles · Mid-City
 - [DUNE: The Experience](https://dunetheexperience.com/): 330 S Alameda St, Arts District, 330 S Alameda St, Los Angeles, CA 90013 · Downtown
 - [The Lion King at the Hollywood Pantages](https://www.broadwayinhollywood.com/events/detail/the-lion-king): Hollywood Pantages Theatre, Hollywood, 6233 Hollywood Blvd, Los Angeles, CA 90028 · Hollywood
 - [Paul R. Williams: Architecture Across the Color Line at the Getty](https://www.getty.edu/exhibitions/paul-r-williams/): Getty Center, Brentwood, 1200 Getty Center Dr, Los Angeles, CA 90049 · Westside
@@ -452,10 +469,8 @@ Updated 2026-12-24. Generated from https://haps.club/ data; times are America/Lo
 - [Cookie Queens](https://www.ticketingcookiequeens.com/): In theaters · Citywide · new
 - [Skylight Books](https://www.skylightbooks.com/): Los Feliz · Eastside
 - [Evergreen at Sabbatikal](https://sabbatikal.com): Sabbatikal, 1224 25th St, Santa Monica · Westside · new
-- [The Brockman Gallery: Los Angeles, 1967–1990 at LACMA](https://www.lacma.org/art/exhibition/brockman-gallery-los-angeles-1967-1990): LACMA (BCAM), Mid-Wilshire, 6067 Wilshire Blvd, Los Angeles · Mid-City
 
 ### Food
-- [Holly Jolly Christmas Bar at 3rd Base](https://3rdbasehollywood.com/): 3rd Base, Hollywood, 1562 N Cahuenga Blvd, Hollywood, CA 90028 · Hollywood
 - [Miracle at The Streamliner](https://www.everywherebeer.com/pages/the-streamliner-la): The Streamliner, Union Station, Downtown · Downtown
 - [Golden Globes Restaurant Week in Beverly Hills](https://lovebeverlyhills.com/events/view/golden-globes-restaurant-week): Beverly Hills · Westside
 - [Dine LA Restaurant Week](https://www.dinela.com/): Restaurants across Los Angeles · Citywide
@@ -491,6 +506,7 @@ Updated 2026-12-24. Generated from https://haps.club/ data; times are America/Lo
 - [The Win~Dow, West Adams](https://www.thewin-dow.la/location/west-adams/): 3701 W Jefferson Blvd, West Adams, 3701 W Jefferson Blvd, Los Angeles, CA 90016 · Mid-City · new
 
 ### More
+- [John Mulaney: Mister Whatever at The Wiltern](https://www.livenation.com/artist/K8vZ917CjDV/john-mulaney-events): The Wiltern, Koreatown · Mid-City
 - [LA Kings Holiday Ice Festival](https://link.bucketlisters.com/Tw8k):  · Downtown
 
 ### Music

@@ -17,10 +17,10 @@
       "ends": "20270101T010000"
     },
     {
-      "title": "John Mulaney: Mister Whatever at The Wiltern",
-      "pill": "Tickets · Mon 12/28",
-      "tagline": "Four nights of stand-up to close out the year, kicking off tonight at The Wiltern.",
-      "meta": "Mon Dec 28 · 7:30 PM · Koreatown · tickets",
+      "title": "John Mulaney: Mister Whatever at The Wiltern",
+      "pill": "Tickets · Mon 12/28",
+      "tagline": "Four nights of stand-up to close out the year, kicking off tonight at The Wiltern.",
+      "meta": "Mon Dec 28 · 7:30 PM · Koreatown · tickets",
       "cta": "Get Tickets",
       "link": "https://www.livenation.com/artist/K8vZ917CjDV/john-mulaney-events",
       "tags": "culture date",
@@ -31,15 +31,15 @@
     },
     {
       "title": "Haps Club Happy Hour at ŌWA Venice",
-      "pill": "RSVP · Tue 1/12",
-      "tagline": "Drinks, bites and new people at the Japanese spot on Abbot Kinney. Come for one drink or three.",
-      "meta": "Tue Jan 12 · 5–8 PM · Venice · RSVP",
-      "cta": "RSVP",
+      "pill": "Waitlist · Tue 1/12",
+      "tagline": "Full, with the waitlist open. Drinks, bites and new people at the Japanese spot on Abbot Kinney.",
+      "meta": "Tue Jan 12 · 5–8 PM · Venice · Waitlist",
+      "cta": "Join the waitlist",
       "link": "https://luma.com/hapsclubxowa",
       "tags": "food date",
       "area": "westside",
       "where": "ŌWA, 1635 Abbot Kinney Blvd, Venice",
-      "price": "RSVP",
+      "price": "Waitlist",
       "starts": "20270112T170000",
       "ends": "20270112T200000",
       "lead": true,
@@ -366,6 +366,21 @@
       "addr": "3790 Wilshire Blvd, Los Angeles, CA 90010"
     },
     {
+      "title": "New Year’s Eve dinner at Azur",
+      "month": "DEC",
+      "day": "31",
+      "cat": "Food",
+      "tags": "food date",
+      "area": "midcity",
+      "where": "Azur, Beverly Hills",
+      "price": "From $69",
+      "link": "https://www.azurbeverlyhills.com/happenings",
+      "tagline": "Four courses between 5 and 7 PM for $69, or five from 8:30 PM for $189, before tax and gratuity.",
+      "starts": "20261231T170000",
+      "ends": "20270101T010000",
+      "addr": "453 N Canon Dr, Beverly Hills, CA 90210"
+    },
+    {
       "title": "A Yacht Rock NYE with Christopher Cross at Walt Disney Concert Hall",
       "month": "DEC",
       "day": "31",
@@ -396,6 +411,51 @@
       "addr": "104 N Ave 56, Los Angeles, CA 90042"
     },
     {
+      "title": "New Year’s Eve Glow Party and Fireworks in Marina del Rey",
+      "month": "DEC",
+      "day": "31",
+      "cat": "Outdoors",
+      "tags": "outdoors free date",
+      "area": "westside",
+      "where": "Burton Chace Park, Marina del Rey",
+      "price": "Free",
+      "link": "https://beaches.lacounty.gov/nye/",
+      "tagline": "A glow party from 7 PM, then ten minutes of fireworks off the south jetty at 11:59. Free with an RSVP.",
+      "starts": "20261231T190000",
+      "ends": "20270101T001500",
+      "addr": "13650 Mindanao Way, Marina del Rey, CA 90292"
+    },
+    {
+      "title": "New Year’s Eve courtyard party at Manuela",
+      "month": "DEC",
+      "day": "31",
+      "cat": "Music",
+      "tags": "music date",
+      "area": "dtla",
+      "where": "Manuela, Arts District",
+      "price": "$50",
+      "link": "https://www.manuela-la.com/",
+      "tagline": "Novena Carmel and Wyldeflower, Brainstory live, then J.Rocc. One drink and a midnight toast are included.",
+      "starts": "20261231T190000",
+      "ends": "20270101T010000",
+      "addr": "907 E 3rd St, Los Angeles, CA 90013"
+    },
+    {
+      "title": "Glitz and Glamour Masquerade on the Queen Mary",
+      "month": "DEC",
+      "day": "31",
+      "cat": "Music",
+      "tags": "music date",
+      "area": "citywide",
+      "where": "The Queen Mary, Long Beach",
+      "price": "From $175",
+      "link": "https://www.queenmary.com/new-years-eve-celebrations.htm",
+      "tagline": "The big dress-up one, from 7 PM, with fifteen minutes of fireworks over the harbor at midnight. $195 on the day.",
+      "starts": "20261231T190000",
+      "ends": "20270101T010000",
+      "addr": "1126 Queens Hwy, Long Beach, CA 90802"
+    },
+    {
       "title": "NYELA: Countdown to 2027 at Gloria Molina Grand Park",
       "month": "DEC",
       "day": "31",
@@ -411,21 +471,6 @@
       "addr": "200 N Grand Ave, Los Angeles, CA 90012"
     },
     {
-      "title": "New Year’s Eve with The Egyptian Lover at Zebulon",
-      "month": "DEC",
-      "day": "31",
-      "cat": "Music",
-      "tags": "music date",
-      "area": "eastside",
-      "where": "Zebulon, Frogtown",
-      "price": "$35",
-      "link": "https://dice.fm/event/l87dql-new-years-eve-concert-with-the-egyptian-lover-31st-dec-zebulon-los-angeles-tickets",
-      "tagline": "The Los Angeles electro original and his 808 see out the year in Frogtown. Doors at 8.",
-      "starts": "20261231T200000",
-      "ends": "20270101T000000",
-      "addr": "2478 Fletcher Dr, Los Angeles, CA 90039"
-    },
-    {
       "title": "NYE with Ozomatli and Cut Chemist at The Mint",
       "month": "DEC",
       "day": "31",
@@ -435,7 +480,7 @@
       "where": "The Mint, Pico",
       "price": "$95",
       "link": "https://dice.fm/event/pgyv7k-nye-with-ozomatli-and-cut-chemist-with-cochemea-31st-dec-the-mint-los-angeles-tickets",
-      "tagline": "Two hometown institutions in a small room on Pico, with Cochemea opening. 8 PM.",
+      "tagline": "Two hometown institutions in a small room on Pico, with Cochemea opening. Doors at 8.",
       "starts": "20261231T200000",
       "ends": "20261231T234500",
       "addr": "6010 W Pico Blvd, Los Angeles, CA 90035"
@@ -478,7 +523,7 @@
       "tags": "music date",
       "area": "westside",
       "where": "moss, Venice",
-      "price": "$44",
+      "price": "$55",
       "link": "https://luma.com/nye.masquerade",
       "tagline": "Masks, champagne and dancing a block off Abbot Kinney, 8 PM to 2 AM.",
       "starts": "20261231T200000",
@@ -493,9 +538,9 @@
       "tags": "food date",
       "area": "westside",
       "where": "Santa Monica Proper Hotel, Santa Monica",
-      "price": "$165",
+      "price": "$195",
       "link": "https://www.houseofcontra.com/events/new-years-eve-at-santa-monica-proper",
-      "tagline": "Two martinis, passed bites, a DJ and a Ruinart toast at midnight, 8 PM to 1 AM at Palma.",
+      "tagline": "Two martinis, passed bites, a jazz band, DJs and a Ruinart toast at midnight, 8 PM to 1 AM.",
       "starts": "20261231T200000",
       "ends": "20270101T010000",
       "addr": "700 Wilshire Blvd, Santa Monica, CA 90401"
@@ -514,6 +559,21 @@
       "ends": "20261231T200000"
     },
     {
+      "title": "New Year’s Eve at PUBLIC West Hollywood",
+      "month": "DEC",
+      "day": "31",
+      "cat": "Food",
+      "tags": "food date",
+      "area": "hollywood",
+      "where": "PUBLIC, West Hollywood",
+      "price": "From $177",
+      "link": "https://www.publichotels.com/westhollywood/eat-and-drink",
+      "tagline": "One ticket opens the whole hotel on Sunset, lobby to roof, with an open bar from 8 PM to 2 AM.",
+      "starts": "20261231T200000",
+      "ends": "20270101T020000",
+      "addr": "8300 Sunset Blvd, West Hollywood, CA 90069"
+    },
+    {
       "title": "Poncho Sanchez New Year’s Eve",
       "month": "DEC",
       "day": "31",
@@ -528,21 +588,7 @@
       "ends": "20261231T235900"
     },
     {
-      "title": "Sofar Sounds New Year’s Eve at Hollywood Distillery",
-      "month": "DEC",
-      "day": "31",
-      "cat": "Music",
-      "tags": "music date",
-      "area": "hollywood",
-      "where": "Hollywood Distillery, Hollywood",
-      "price": "From $35",
-      "link": "https://www.sofarsounds.com/events/68308",
-      "tagline": "Two bands, a DJ and a whiskey toast at midnight, in a distillery that used to be a 1920s mortuary. Doors 8:30.",
-      "starts": "20261231T203000",
-      "ends": "20270101T003000"
-    },
-    {
-      "title": "John Mulaney: Mister Whatever at The Wiltern",
+      "title": "John Mulaney: Mister Whatever at The Wiltern",
       "month": "DEC",
       "day": "31",
       "cat": "Culture",
@@ -552,6 +598,36 @@
       "price": "Tickets",
       "link": "https://www.livenation.com/artist/K8vZ917CjDV/john-mulaney-events",
       "ends": "20261231T220000"
+    },
+    {
+      "title": "New Year’s Eve dinner cruise from Marina del Rey",
+      "month": "DEC",
+      "day": "31",
+      "cat": "Food",
+      "tags": "food date outdoors",
+      "area": "westside",
+      "where": "Fisherman’s Village, Marina del Rey",
+      "price": "From $478",
+      "link": "https://citycruises.com/tickets/marina-del-rey/marina-del-rey-new-years-eve-premier-dinner-cruise",
+      "tagline": "Board at 8:30 PM for a buffet, a DJ and the marina fireworks from the deck. Back at 12:30 AM.",
+      "starts": "20261231T203000",
+      "ends": "20270101T003000",
+      "addr": "13755 Fiji Way, Marina del Rey, CA 90292"
+    },
+    {
+      "title": "New Year’s Eve after party at The Tasting Kitchen",
+      "month": "DEC",
+      "day": "31",
+      "cat": "Music",
+      "tags": "music date",
+      "area": "westside",
+      "where": "The Tasting Kitchen, Abbot Kinney, Venice",
+      "price": "$25",
+      "link": "https://www.opentable.com/r/the-tasting-kitchen-venice",
+      "tagline": "From 11 PM, with a DJ on vinyl and a champagne toast at midnight. The first 40 tickets guarantee a spot.",
+      "starts": "20261231T230000",
+      "ends": "20270101T010000",
+      "addr": "1633 Abbot Kinney Blvd, Venice, CA 90291"
     },
     {
       "title": "Rose Parade",
@@ -795,9 +871,9 @@
       "tags": "food date",
       "area": "westside",
       "where": "ŌWA, Abbot Kinney, Venice",
-      "price": "RSVP",
+      "price": "Waitlist",
       "link": "https://luma.com/hapsclubxowa",
-      "tagline": "Drinks, bites and new people at the Japanese spot on Abbot Kinney. Doors at 5, a quick round of intros at 6:30.",
+      "tagline": "Full, with the waitlist open. Drinks, bites and new people at the Japanese spot on Abbot Kinney, intros at 6:30.",
       "starts": "20270112T170000",
       "ends": "20270112T200000",
       "addr": "1635 Abbot Kinney Blvd, Venice, CA 90291"
@@ -1517,22 +1593,22 @@
   "archive": [
     {
       "date": "Dec 22, 2026",
-      "title": "Thank You. Venice Is Next",
+      "title": "Thank You. Venice Is Next",
       "url": "https://haps.club/archive/2026-12-22-thank-you-venice-is-next/"
     },
     {
       "date": "Dec 15, 2026",
-      "title": "Tacos, Carols and a Long Table",
+      "title": "Tacos, Carols and a Long Table",
       "url": "https://haps.club/archive/2026-12-15-tacos-carols-and-a-long-table/"
     },
     {
       "date": "Dec 8, 2026",
-      "title": "Wine, Boats and a Big Table",
+      "title": "Wine, Boats and a Big Table",
       "url": "https://haps.club/archive/2026-12-08-wine-boats-and-a-big-table/"
     },
     {
       "date": "Dec 1, 2026",
-      "title": "Christmas Time Los Angeles Style",
+      "title": "Christmas Time Los Angeles Style",
       "url": "https://haps.club/archive/2026-12-01-christmas-time-los-angeles-style/"
     },
     {
@@ -1542,7 +1618,7 @@
     },
     {
       "date": "Nov 17, 2026",
-      "title": "Three nights of good times",
+      "title": "Three nights of good times",
       "url": "https://haps.club/archive/2026-11-17-three-nights-of-good-times/"
     }
   ],
