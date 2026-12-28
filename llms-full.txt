@@ -254,7 +254,7 @@ Updated 2026-12-28. Generated from https://haps.club/ data; times are America/Lo
 - Price: $55
 - Category: Music
 - Details: https://luma.com/nye.masquerade
-- About: Masks, champagne and dancing a block off Abbot Kinney, 8 PM to 2 AM.
+- About: Masks, ten DJs and dancing a block off Abbot Kinney, 8 PM to 2 AM. Drinks are not listed as included.
 
 ### New Year’s Eve at Santa Monica Proper
 - When: Thursday, December 31 to Jan 1, 8:00 PM
@@ -293,8 +293,8 @@ Updated 2026-12-28. Generated from https://haps.club/ data; times are America/Lo
 - Where: The Tasting Kitchen, Abbot Kinney, Venice, 1633 Abbot Kinney Blvd, Venice, CA 90291 (Westside)
 - Price: $25
 - Category: Music
-- Details: https://www.opentable.com/r/the-tasting-kitchen-venice
-- About: From 11 PM, with a DJ on vinyl and a champagne toast at midnight. The first 40 tickets guarantee a spot.
+- Details: https://www.opentable.com/booking/experiences-availability?rid=24796&restref=24796&experienceId=888129
+- About: From 11 PM, with a DJ on vinyl and a champagne toast at midnight. Prepay on OpenTable; other drinks are on your tab.
 
 ### Rose Parade
 - When: Friday, January 1, 8:00 AM

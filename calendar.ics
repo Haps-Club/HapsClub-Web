@@ -419,8 +419,9 @@ DTSTART:20270101T040000Z
 DTEND:20270101T100000Z
 SUMMARY:NYE Venetian Masquerade at moss
 LOCATION:moss\, Venice\, 1285 Electric Ave\, Venice\, CA 90291
-DESCRIPTION:Masks\, champagne and dancing a block off Abbot Kinney\, 8 PM 
- to 2 AM. Price: $55.\nhttps://luma.com/nye.masquerade
+DESCRIPTION:Masks\, ten DJs and dancing a block off Abbot Kinney\, 8 PM to
+  2 AM. Drinks are not listed as included. Price: $55.\nhttps://luma.com/n
+ ye.masquerade
 URL:https://luma.com/nye.masquerade
 END:VEVENT
 BEGIN:VEVENT
@@ -485,9 +486,11 @@ SUMMARY:New Year’s Eve after party at The Tasting Kitchen
 LOCATION:The Tasting Kitchen\, Abbot Kinney\, Venice\, 1633 Abbot Kinney B
  lvd\, Venice\, CA 90291
 DESCRIPTION:From 11 PM\, with a DJ on vinyl and a champagne toast at midni
- ght. The first 40 tickets guarantee a spot. Price: $25.\nhttps://www.open
- table.com/r/the-tasting-kitchen-venice
-URL:https://www.opentable.com/r/the-tasting-kitchen-venice
+ ght. Prepay on OpenTable\; other drinks are on your tab. Price: $25.\nhtt
+ ps://www.opentable.com/booking/experiences-availability?rid=24796&restref
+ =24796&experienceId=888129
+URL:https://www.opentable.com/booking/experiences-availability?rid=24796&r
+ estref=24796&experienceId=888129
 END:VEVENT
 BEGIN:VEVENT
 UID:9688f2da31d57e2160ec@haps.club
