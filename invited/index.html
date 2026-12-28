@@ -137,6 +137,7 @@
   }
   select:focus { outline: none; border-bottom-color: var(--gold); }
   select option { background: #111110; color: var(--ink); }
+  .by { display: block; margin-top: 8px; font-size: 13px; color: var(--muted); }
   .give { margin-top: 18px; }
   .facts { margin-top: 56px; }
   .venues { text-align: center; padding-top: 72px; }
@@ -277,6 +278,14 @@
         </select>
       </label>
       <label><span>LinkedIn <em>optional</em></span><input type="text" name="linkedin" placeholder="linkedin.com/in/yourname"></label>
+      <label><span>Would you like to join a cohort of six like-minded professionals to accelerate your business? <em>optional</em></span>
+        <select name="cohort">
+          <option value="">Choose one</option>
+          <option>Yes</option>
+          <option>No</option>
+        </select>
+        <small class="by">Sponsored by BizColab.</small>
+      </label>
       <label class="consent">
         <input type="checkbox" name="consent" required>
         <span>The hosts may contact me by email or text about these&nbsp;evenings.</span>
@@ -325,7 +334,7 @@
     var show = function () { f.style.display = "none"; document.getElementById("done").style.display = "block"; };
     if (!ENDPOINT) return show();
     var d = new FormData(), map = { email: "email", name: "full_name", phone: "phone", job_title: "title", company: "company",
-      role_type: "role_type", industry: "industry", revenue_range: "revenue", referred_by: "invited_by", open_to_sponsoring: "sponsor", linkedin: "linkedin" };
+      role_type: "role_type", industry: "industry", revenue_range: "revenue", referred_by: "invited_by", open_to_sponsoring: "sponsor", linkedin: "linkedin", cohort_interest: "cohort" };
     Object.keys(map).forEach(function (k) { if (v(map[k])) d.append("fields[" + k + "]", v(map[k])); });
     d.append("ml-submit", "1"); d.append("anticsrf", "true");
     var btn = f.querySelector("button"); btn.disabled = true;
