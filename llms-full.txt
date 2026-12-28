@@ -4,9 +4,9 @@
 
 Haps Club is independent and editorial: a real person reading the city, not an algorithmic listings feed. Every pick names its LA neighborhood and links straight to the source. Coverage spans the Eastside, Westside, Hollywood, West Hollywood, Mid-City, Downtown, and beyond. Founded and written by Michael Abraham.
 
-Updated 2026-12-24. Generated from https://haps.club/ data; times are America/Los_Angeles.
+Updated 2026-12-28. Generated from https://haps.club/ data; times are America/Los_Angeles.
 
-## Dated picks (Week of Dec 21 onward)
+## Dated picks (Week of Dec 28 onward)
 
 ### NightTales at the Natural History Museum
 - When: Thursday, November 12 to Jan 10, 6:00 PM
@@ -152,14 +152,6 @@ Updated 2026-12-24. Generated from https://haps.club/ data; times are America/Lo
 - Details: https://palisadesvillageca.com/events/nightly-snowfall/
 - About: Snow falls over the village every evening at 6, through New Year’s Eve. Get a coffee first and stand in it.
 
-### Los Angeles Ballet: The Nutcracker at the Dolby Theatre
-- When: Tuesday, December 22 to Dec 27, 2:00 PM
-- Where: Dolby Theatre, Hollywood (Hollywood)
-- Price: Tickets
-- Category: Culture
-- Details: https://www.losangelesballet.org/2026-2027-season/the-nutcracker
-- About: The last week of the run, with Tchaikovsky played live by the company’s orchestra. Matinees at 2, evenings at 7:30.
-
 ### Viewing Stones Show at The Huntington
 - When: Saturday, December 26 to Dec 30, 10:00 AM
 - Where: The Huntington, San Marino, 1151 Oxford Rd, San Marino, CA 91108 (Eastside)
@@ -167,14 +159,6 @@ Updated 2026-12-24. Generated from https://haps.club/ data; times are America/Lo
 - Category: Culture
 - Details: https://www.huntington.org/event/viewing-stones-show
 - About: The 37th annual show of suiseki, stones shaped by nothing but water and time. Daily 10 to 5, reserve ahead.
-
-### Macy Gray at Blue Note Los Angeles
-- When: Saturday, December 26 to Dec 27, 7:00 PM
-- Where: Blue Note Los Angeles, Hollywood, 6372 W Sunset Blvd, Los Angeles (Hollywood)
-- Price: Tickets
-- Category: Music
-- Details: https://www.bluenotejazz.com/la/shows/
-- About: Two nights, Saturday and Sunday, with shows at 7:00 and 9:30 on Sunset.
 
 ### Santo Contra Hombres Infernales at the Los Feliz 3
 - When: Monday, December 28, 7:00 PM
@@ -444,6 +428,7 @@ Updated 2026-12-24. Generated from https://haps.club/ data; times are America/Lo
 
 ### Culture
 - [Krampus at Electric Lodge](https://www.simpletix.com/e/krampus-2026-tickets-294544): Electric Lodge, Venice, 1416 Electric Ave, Venice, CA 90291 · Westside
+- [The Brockman Gallery: Los Angeles, 1967–1990 at LACMA](https://www.lacma.org/art/exhibition/brockman-gallery-los-angeles-1967-1990): LACMA (BCAM), Mid-Wilshire, 6067 Wilshire Blvd, Los Angeles · Mid-City
 - [DUNE: The Experience](https://dunetheexperience.com/): 330 S Alameda St, Arts District, 330 S Alameda St, Los Angeles, CA 90013 · Downtown
 - [The Lion King at the Hollywood Pantages](https://www.broadwayinhollywood.com/events/detail/the-lion-king): Hollywood Pantages Theatre, Hollywood, 6233 Hollywood Blvd, Los Angeles, CA 90028 · Hollywood
 - [Paul R. Williams: Architecture Across the Color Line at the Getty](https://www.getty.edu/exhibitions/paul-r-williams/): Getty Center, Brentwood, 1200 Getty Center Dr, Los Angeles, CA 90049 · Westside
@@ -452,10 +437,8 @@ Updated 2026-12-24. Generated from https://haps.club/ data; times are America/Lo
 - [Cookie Queens](https://www.ticketingcookiequeens.com/): In theaters · Citywide · new
 - [Skylight Books](https://www.skylightbooks.com/): Los Feliz · Eastside
 - [Evergreen at Sabbatikal](https://sabbatikal.com): Sabbatikal, 1224 25th St, Santa Monica · Westside · new
-- [The Brockman Gallery: Los Angeles, 1967–1990 at LACMA](https://www.lacma.org/art/exhibition/brockman-gallery-los-angeles-1967-1990): LACMA (BCAM), Mid-Wilshire, 6067 Wilshire Blvd, Los Angeles · Mid-City
 
 ### Food
-- [Holly Jolly Christmas Bar at 3rd Base](https://3rdbasehollywood.com/): 3rd Base, Hollywood, 1562 N Cahuenga Blvd, Hollywood, CA 90028 · Hollywood
 - [Miracle at The Streamliner](https://www.everywherebeer.com/pages/the-streamliner-la): The Streamliner, Union Station, Downtown · Downtown
 - [Golden Globes Restaurant Week in Beverly Hills](https://lovebeverlyhills.com/events/view/golden-globes-restaurant-week): Beverly Hills · Westside
 - [Dine LA Restaurant Week](https://www.dinela.com/): Restaurants across Los Angeles · Citywide
@@ -491,6 +474,7 @@ Updated 2026-12-24. Generated from https://haps.club/ data; times are America/Lo
 - [The Win~Dow, West Adams](https://www.thewin-dow.la/location/west-adams/): 3701 W Jefferson Blvd, West Adams, 3701 W Jefferson Blvd, Los Angeles, CA 90016 · Mid-City · new
 
 ### More
+- [John Mulaney: Mister Whatever at The Wiltern](https://www.livenation.com/artist/K8vZ917CjDV/john-mulaney-events): The Wiltern, Koreatown · Mid-City
 - [LA Kings Holiday Ice Festival](https://link.bucketlisters.com/Tw8k):  · Downtown
 
 ### Music

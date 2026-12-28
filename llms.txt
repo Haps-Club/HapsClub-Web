@@ -12,7 +12,7 @@ Haps Club is independent and editorial: a real person reading the city, not an a
 - [Sitemap](https://haps.club/sitemap): A full, human-readable index of pages.
 
 <!-- AUTO:WEEK -->
-## This week (Week of Dec 21)
+## This week (Week of Dec 28)
 
 Hand-picked, dated events for the next 14 days, generated from the site's data and refreshed daily. Full list: https://haps.club/ and https://haps.club/llms-full.txt.
 
@@ -34,9 +34,7 @@ Hand-picked, dated events for the next 14 days, generated from the site's data a
 - [Gilmore Girls Holidays at Warner Bros. Studio Tour Hollywood](https://www.wbstudiotour.com/tour/gilmore-girls-holidays/): Now, through Jan 3 · Warner Bros. Studio Tour Hollywood, Burbank · Citywide · From $79
 - [A Christmas Carol Goes Wrong at Ahmanson Theatre](https://www.centertheatregroup.org/shows-tickets/ahmanson/2026-27/christmas-carol-goes-wrong/): Now, through Jan 10 · Ahmanson Theatre, Music Center, Downtown · Downtown · From $37.95
 - [Nightly Snowfall at Palisades Village](https://palisadesvillageca.com/events/nightly-snowfall/): Now, through Dec 31 · Palisades Village, Pacific Palisades · Westside · Free
-- [Los Angeles Ballet: The Nutcracker at the Dolby Theatre](https://www.losangelesballet.org/2026-2027-season/the-nutcracker): Tue Dec 22 · Dolby Theatre, Hollywood · Hollywood · Tickets
 - [Viewing Stones Show at The Huntington](https://www.huntington.org/event/viewing-stones-show): Now, through Dec 30 · The Huntington, San Marino · Eastside · With admission
-- [Macy Gray at Blue Note Los Angeles](https://www.bluenotejazz.com/la/shows/): Sat Dec 26 · Blue Note Los Angeles, Hollywood · Hollywood · Tickets
 - [Santo Contra Hombres Infernales at the Los Feliz 3](https://www.americancinematheque.com/now-showing/cinematic-void-presents-santo-contra-hombres-infernales-12-28-2026/): Mon Dec 28 · Los Feliz 3, Los Feliz · Eastside · $16
 - [John Mulaney: Mister Whatever at The Wiltern](https://www.livenation.com/artist/K8vZ917CjDV/john-mulaney-events): Mon Dec 28 · The Wiltern, Koreatown · Mid-City · Tickets
 - [A Yacht Rock NYE with Christopher Cross at Walt Disney Concert Hall](https://www.laphil.com/events/a-yacht-rock-nye-with-christopher-cross): Thu Dec 31 · Walt Disney Concert Hall, Downtown · Downtown · From $112
@@ -60,6 +58,9 @@ Hand-picked, dated events for the next 14 days, generated from the site's data a
 - [Cocktails with a Curator: Building Los Angeles at the Getty](https://www.getty.edu/calendar/cocktails-with-a-curator-building-los-angeles/): Sat Jan 9 · Getty Center, Brentwood · Westside · $10
 - [Soul Train: A New Year’s Dance Party in Little Tokyo](https://jaccc.org/events/soul-train-a-new-years-dance-party-shinnenkai/): Sat Jan 9 · Nishi Hongwanji Buddhist Temple, Little Tokyo · Downtown · $75
 - [The David Bowie Mix Tape at the Philosophical Research Society](https://www.eventbrite.com/e/exp-tv-presents-the-david-bowie-mix-tape-an-evening-of-rare-film-video-tickets-2007054275366): Sat Jan 9 · Philosophical Research Society, Los Feliz · Eastside · From $15
+- [Second Sundays: Celebrating Doyle Lane at The Huntington](https://www.huntington.org/event/second-sundays-celebrating-doyle-lane): Sun Jan 10 · The Huntington, San Marino · Eastside · With admission
+- [Los Angeles Breakfast Club book launch at the Philosophical Research Society](https://www.eventbrite.com/e/los-angeles-breakfast-club-book-launch-wsandi-hemmerlein-rachel-skytt-tickets-2006890018068): Sun Jan 10 · Philosophical Research Society, Los Feliz · Eastside · From $15
+- [Molly Miller Trio at McCabe’s Guitar Shop](https://www.mccabes.com/product/molly-miller-trio/): Sun Jan 10 · McCabe’s Guitar Shop, Santa Monica · Westside · $30
 <!-- /AUTO:WEEK -->
 
 ## Guides
@@ -88,6 +89,7 @@ curated list that runs on the homepage. Every venue named is checked against its
 - [Whale Watching in Los Angeles](https://haps.club/guides/whale-watching-los-angeles/): Gray whale season: boats from Long Beach, San Pedro, Redondo and Marina del Rey, the two Dana Point boats that promise a whale, and two free cliffs.
 - [Lunar New Year in Los Angeles](https://haps.club/guides/lunar-new-year-los-angeles/): The Golden Dragon Parade on Feb 13, the Huntington festival, the Chinatown Firecracker Run and the San Gabriel Valley.
 - [Things to Do in Los Angeles in January](https://haps.club/guides/things-to-do-los-angeles-january/): The Rose Parade, LA Art Show, two closing shows, the JANM reopening, Uchida at Disney Hall and free runs to start the year.
+- [Super Bowl Week in Los Angeles](https://haps.club/guides/super-bowl-week-los-angeles/): What is free (ESPN Beach, the Venice Beach flag football game) and what needs a ticket, from Opening Night to the Union Station watch party.
 
 ## Newsletter archive
 - [Thank You. Venice Is Next](https://haps.club/archive/2026-12-22-thank-you-venice-is-next/): Thank you for STOA and the dinner. Next up: OWA in Venice on January 12, plus picks for Christmas Eve and New Year’s Eve.

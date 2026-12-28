@@ -268,6 +268,11 @@ JANUARY = [
   "2 hours 20 minutes · from $37.95 all-in.",
   "ticket", "https://www.centertheatregroup.org/shows-tickets/ahmanson/2026-27/christmas-carol-goes-wrong/", [("Last chance", "cat")],
   ("2026-12-12", "2027-01-10", "Ahmanson Theatre", "Los Angeles", False)),
+ ("out", "dineLA Restaurant Week",
+  "Fri Jan 15 to Fri Jan 29 · lunch and dinner menus at hundreds of restaurants across the county · "
+  "lunch and dinner prices run $15 to $65 and above, before drinks, tax and tip · no ticket needed, reservations recommended.",
+  "food", "https://www.discoverlosangeles.com/dinela", [("Jan 15–29", "cat")],
+  ("2027-01-15", "2027-01-29", "Participating restaurants", "Los Angeles", False)),
  ("art", "LA Art Show, Convention Center",
   "Jan 6–10 · opening night Wed 6–10pm, then Thu–Sun noon–7pm · galleries and museums from around the world, "
   "painting to performance · tickets on the show's site.",
@@ -353,7 +358,7 @@ def build_january():
     rows = lambda g: [place(n, d, c, u, t) for (gg, n, d, c, u, t, sc) in JANUARY if gg == g]
     b = head(title, desc, url, ld(nodes))
     b += ghero("Los Angeles &middot; January 2027", "Things to do in LA in January, <em>after the holidays</em>",
-               "Sixteen worth leaving the house for, from the Rose Parade to a Tuesday night run.")
+               "Seventeen worth leaving the house for, from the Rose Parade to a Tuesday night run.")
     b += facts([("Big week", "LA Art Show, Jan 6–10"), ("Closing soon", "Huntington, LACMA"),
                 ("Free", "Getty, Hammer, Endeavour"), ("Checked", CHECKED_JANUARY)])
     b += jump([("The first week", "first", "clock"), ("Art", "art", "museum"),
@@ -375,13 +380,13 @@ def build_january():
              "stage")
     b += placelist(rows("music"))
     b += sec("Out and about", "Free, and good for a new year.",
-             ["The <b>MLK Day Volunteer Festival</b> at the Coliseum is four hours of service projects with thousands of other people. The <b>Silver Lake Track Club</b> Tuesday run is free and slow enough to talk, and the gray whales are passing <b>Point Vicente</b> all month. More ideas for starting the year around other people are in <a href=\"/guides/meet-people-los-angeles/\">how to meet people in LA</a>."],
+             ["The <b>MLK Day Volunteer Festival</b> at the Coliseum is four hours of service projects with thousands of other people. <b>dineLA Restaurant Week</b> runs January 15 to 29 and menus are posted on its site. The <b>Silver Lake Track Club</b> Tuesday run is free and slow enough to talk, and the gray whales are passing <b>Point Vicente</b> all month. More ideas for starting the year around other people are in <a href=\"/guides/meet-people-los-angeles/\">how to meet people in LA</a>."],
              "out")
     b += placelist(rows("out"))
     b += oneline("If you only do one thing",
         "LA Art Show opening night on Wednesday, January 6, then dinner in Little Tokyo. Two weeks later, come back to the same neighbourhood for the JANM reopening.")
     b += sec("What we could not verify", "Left off on purpose.",
-             ["dineLA Restaurant Week, the Kingdom Day Parade and Little Tokyo's New Year celebration had not posted January 2027 dates when we checked. We will add them when they do. Lunar New Year has <a href=\"/guides/lunar-new-year-los-angeles/\">its own guide</a>."])
+             ["The Kingdom Day Parade and Little Tokyo's New Year celebration had not posted January 2027 dates when we checked on December 28. We will add them when they do. Lunar New Year has <a href=\"/guides/lunar-new-year-los-angeles/\">its own guide</a>."])
     b += live_block("tags:culture", "", 4, "On this week",
         "Refreshed every day from the same list that runs on the homepage.", "On this week", cat="ticket")
     b += morelinks([("New Year's Eve →", "/guides/new-years-eve-los-angeles/"),
@@ -410,7 +415,7 @@ LUNAR = [
   "walk", "https://runsignup.com/Race/CA/LosAngeles/LAChinatownFirecracker", [("Sign up early", "cat")],
   ("2027-02-20T08:00", "2027-02-21T11:00", "Chinatown Central Plaza", "Los Angeles", False)),
  ("dated", "Alhambra Lunar New Year Festival",
-  "Main Street, Alhambra · the festival's own site gives Sat Feb 13 · times and details are not posted yet, so check closer to the day.",
+  "Main Street, Alhambra · 33rd annual · Sat Feb 13, confirmed on the festival's own site on December 28 · the entertainment schedule and parking are not posted yet.",
   "food", "https://alhambralunarnewyear.com/", [("San Gabriel Valley", "cat")], None),
  ("tba", "Monterey Park Lunar New Year Festival", "The city's street festival · 2027 dates not announced yet.",
   "food", "https://www.montereypark.ca.gov/", [("Dates to come", "cat")], None),
@@ -462,12 +467,93 @@ def build_lunar():
     w(f"guides/{slug}/index.html", b)
 
 
+# ============================== SUPER BOWL LXI WEEK ==============================
+CHECKED_SB = "28 December 2026"
+SB_SRC = "https://www.nfl.com/news/nfl-unveils-official-lineup-of-super-bowl-lxi-events-across-los-angeles"
+SB = [
+ ("free", "ESPN Beach, Santa Monica Pier",
+  "Sun Feb 7 to Sat Feb 13 · ESPN and ABC broadcast daily from beachfront sets · a free activation on the pier with interactive games, "
+  "plus beach-wide activities, food and merchandise.",
+  "beach", SB_SRC, [("Free", "free")],
+  ("2027-02-07", "2027-02-13", "Santa Monica Pier", "Santa Monica", True)),
+ ("free", "Flag Football Game on YouTube, Venice Beach",
+  "Fri Feb 12 · a custom field on the sand · streams on YouTube · a limited number of free tickets for people in LA, first come, "
+  "first served · details to be announced closer to the day.",
+  "outdoors", SB_SRC, [("Free tickets, limited", "free")],
+  ("2027-02-12", "2027-02-12", "Venice Beach", "Los Angeles", True)),
+ ("paid", "Super Bowl Opening Night, SoFi Stadium",
+  "Mon Feb 8 · two back-to-back sessions, one for each conference champion, with players and coaches on stage · "
+  "$20 with fees, children 12 and under free · tickets on sale Dec 15.",
+  "ticket", SB_SRC, [("$20", "cat")],
+  ("2027-02-08", "2027-02-08", "SoFi Stadium", "Inglewood", False)),
+ ("paid", "Super Bowl Experience, Convention Center",
+  "Wed Feb 10 to Sat Feb 13 · autographs, a 40-yard dash on LED screens, the Lombardi Trophy and a display of all 60 rings, "
+  "with sensory hours · from $40, children 12 and under free daily · tickets on sale Dec 15.",
+  "ticket", SB_SRC, [("From $40", "cat")],
+  ("2027-02-10", "2027-02-13", "Los Angeles Convention Center", "Los Angeles", False)),
+ ("paid", "Host Committee Watch Party, Union Station",
+  "Sun Feb 14 · the official watch party at Metro Union Station, built around LA restaurants and their signature dishes, "
+  "with live entertainment · tickets go on sale in January, price not announced.",
+  "food", SB_SRC, [("Tickets in January", "cat")],
+  ("2027-02-14", "2027-02-14", "Metro Union Station", "Los Angeles", False)),
+ ("paid", "Super Bowl LXI, SoFi Stadium",
+  "Sun Feb 14 · kickoff 6:30pm Eastern, 3:30pm in LA · JAY-Z headlines the Apple Music halftime show.",
+  "ticket", SB_SRC, [("Feb 14", "cat")],
+  ("2027-02-14T15:30", "2027-02-14T19:30", "SoFi Stadium", "Inglewood", False)),
+]
+
+
+def build_superbowl():
+    slug = "super-bowl-week-los-angeles"
+    url = f"{SITE}/guides/{slug}/"
+    title = "Super Bowl LXI Week in Los Angeles: Free and Ticketed Events"
+    desc = ("Super Bowl LXI week in Los Angeles, Feb 7 to 14, 2027: what is free (ESPN Beach on the Santa Monica Pier, "
+            "the Venice Beach flag football game) and what needs a ticket.")
+    events = [event_node(n, u, *sc) for (g, n, d, c, u, t, sc) in SB if sc]
+    nodes = [webpage(title, url, desc, "2026-12-28", TODAY), breadcrumb("Super Bowl week", url),
+             {"@type": "ItemList", "name": "Super Bowl LXI week in Los Angeles", "url": url,
+              "numberOfItems": len(SB), "itemListOrder": "https://schema.org/ItemListUnordered",
+              "itemListElement": [{"@type": "ListItem", "position": i, "name": x[1], "url": x[4]}
+                                  for i, x in enumerate(SB, 1)]}] + events
+    rows = lambda g: [place(n, d, c, u, t) for (gg, n, d, c, u, t, sc) in SB if gg == g]
+    b = head(title, desc, url, ld(nodes))
+    b += ghero("Los Angeles &middot; February 7 to 14, 2027", "Super Bowl week in LA, <em>without a game ticket</em>",
+               "The game is at SoFi Stadium on Sunday, February 14. Most of the week happens elsewhere.")
+    b += facts([("Free", "Santa Monica Pier, Venice Beach"), ("Game day", "Sun Feb 14, 3:30pm PT"),
+                ("Tickets on sale", "Dec 15"), ("Checked", CHECKED_SB)])
+    b += jump([("Free", "free", "beach"), ("With a ticket", "paid", "ticket"), ("This week", "this-week", "ticket")])
+    b += intro(["The NFL and the Los Angeles Super Bowl Host Committee have published the week's public events. Two are free, a few are ticketed at modest prices, and the rest are invitation-only or hospitality packages, which are left out here.",
+                "Every date, time and price below comes from the NFL's own announcement. Where a price or detail has not been released, it says so."])
+    b += sec("Free", "Two ways in that cost nothing.",
+             ["<b>ESPN Beach</b> takes over the Santa Monica Pier for the week, and the pier activation is free. The <b>flag football game</b> at Venice Beach has a limited number of free tickets for people in LA; the NFL says more detail comes closer to the day, so check its page rather than assuming a time."],
+             "free")
+    b += placelist(rows("free"))
+    b += sec("With a ticket", "Priced, and on sale now or soon.",
+             ["Opening Night and the Super Bowl Experience went on sale December 15. The Union Station watch party is the Sunday option for anyone without a game ticket, and its tickets open in January. For a table on game day instead, see the <a href=\"/guides/date-ideas-los-angeles/\">date ideas guide</a> and our weekly picks."],
+             "paid")
+    b += placelist(rows("paid"))
+    b += oneline("If you only do one thing",
+        "Walk the Santa Monica Pier on a weekday that week. It is free, and it is the closest the public gets to the broadcast.")
+    b += sec("What we could not verify", "Left off on purpose.",
+             ["Prices and times for the Union Station watch party, and the Venice Beach ticket release, were not announced when we checked. NFL Honors at the Kia Forum on Saturday, February 13 has no ticket information in the announcement, so it is not listed."])
+    b += live_block("tags:culture", "", 4, "On this week",
+        "Refreshed every day from the same list that runs on the homepage.", "On this week", cat="ticket")
+    b += morelinks([("Date ideas →", "/guides/date-ideas-los-angeles/"),
+                    ("Things to do in January →", "/guides/things-to-do-los-angeles-january/"),
+                    ("All guides →", "/guides/")])
+    b += FOOT
+    w(f"guides/{slug}/index.html", b)
+
+
 NEW_GUIDES = [
  ("/guides/things-to-do-los-angeles-january/", "ticket", "January 2027 · checked on each organiser's site", "Things to Do in Los Angeles in January",
   "The Rose Parade, LA Art Show, two closing shows, the JANM reopening, Uchida at Disney Hall and free runs to start the year.",
   "weekly", "0.8"),
  ("/guides/lunar-new-year-los-angeles/", "walk", "February 2027 · checked on each organiser's site", "Lunar New Year in Los Angeles",
   "The Golden Dragon Parade on Feb 13, the Huntington festival, the Chinatown Firecracker Run and the San Gabriel Valley.",
+  "weekly", "0.8"),
+ ("/guides/super-bowl-week-los-angeles/", "ticket", "February 7 to 14, 2027 · checked on the NFL's site", "Super Bowl Week in Los Angeles",
+  "What is free (ESPN Beach, the Venice Beach flag football game) and what needs a ticket, from Opening Night to the Union Station watch party.",
   "weekly", "0.8"),
  ("/guides/whale-watching-los-angeles/", "beach", "December to April · checked on each operator's site", "Whale Watching in Los Angeles",
   "Gray whale season: boats from Long Beach, San Pedro, Redondo and Marina del Rey, the two Dana Point boats that promise a whale, and two free cliffs.",
@@ -508,6 +594,7 @@ if __name__ == "__main__":
     build_rainy()
     build_january()
     build_lunar()
+    build_superbowl()
     register()
     crosslink()
     print("built whale-watching, rainy-day, January and Lunar New Year guides; registered in index, sitemap, llms.txt")
