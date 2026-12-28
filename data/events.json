@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24",
-  "weekLabel": "Week of Dec 21",
+  "updated": "2026-12-28",
+  "weekLabel": "Week of Dec 28",
   "featured": [
     {
       "title": "NYELA: Countdown to 2027 at Gloria Molina Grand Park",
@@ -15,6 +15,19 @@
       "price": "Free",
       "starts": "20261231T200000",
       "ends": "20270101T010000"
+    },
+    {
+      "title": "John Mulaney: Mister Whatever at The Wiltern",
+      "pill": "Tickets · Mon 12/28",
+      "tagline": "Four nights of stand-up to close out the year, kicking off tonight at The Wiltern.",
+      "meta": "Mon Dec 28 · 7:30 PM · Koreatown · tickets",
+      "cta": "Get Tickets",
+      "link": "https://www.livenation.com/artist/K8vZ917CjDV/john-mulaney-events",
+      "tags": "culture date",
+      "area": "midcity",
+      "where": "The Wiltern, Koreatown",
+      "price": "Tickets",
+      "ends": "20261231T220000"
     },
     {
       "title": "Haps Club Happy Hour at ŌWA Venice",
@@ -308,20 +321,6 @@
       "addr": "15225 Palisades Village Ln, Pacific Palisades, CA 90272"
     },
     {
-      "title": "Los Angeles Ballet: The Nutcracker at the Dolby Theatre",
-      "month": "DEC",
-      "day": "22",
-      "cat": "Culture",
-      "tags": "culture date",
-      "area": "hollywood",
-      "where": "Dolby Theatre, Hollywood",
-      "price": "Tickets",
-      "link": "https://www.losangelesballet.org/2026-2027-season/the-nutcracker",
-      "tagline": "The last week of the run, with Tchaikovsky played live by the company’s orchestra. Matinees at 2, evenings at 7:30.",
-      "starts": "20261222T140000",
-      "ends": "20261227T163000"
-    },
-    {
       "title": "Viewing Stones Show at The Huntington",
       "month": "DEC",
       "day": "26",
@@ -335,21 +334,6 @@
       "starts": "20261226T100000",
       "ends": "20261230T170000",
       "addr": "1151 Oxford Rd, San Marino, CA 91108"
-    },
-    {
-      "title": "Macy Gray at Blue Note Los Angeles",
-      "month": "DEC",
-      "day": "26",
-      "cat": "Music",
-      "tags": "music date",
-      "area": "hollywood",
-      "where": "Blue Note Los Angeles, Hollywood",
-      "price": "Tickets",
-      "link": "https://www.bluenotejazz.com/la/shows/",
-      "tagline": "Two nights, Saturday and Sunday, with shows at 7:00 and 9:30 on Sunset.",
-      "starts": "20261226T190000",
-      "ends": "20261227T230000",
-      "addr": "6372 W Sunset Blvd, Los Angeles"
     },
     {
       "title": "Santo Contra Hombres Infernales at the Los Feliz 3",
@@ -517,6 +501,19 @@
       "addr": "700 Wilshire Blvd, Santa Monica, CA 90401"
     },
     {
+      "title": "Miracle at The Streamliner",
+      "month": "DEC",
+      "day": "31",
+      "cat": "Food",
+      "tags": "food date",
+      "area": "dtla",
+      "where": "The Streamliner, Union Station, Downtown",
+      "price": "Reservations",
+      "link": "https://www.everywherebeer.com/pages/the-streamliner-la",
+      "tagline": "The Christmas cocktail pop-up takes over the bar through Dec 31. Thursday to Sunday, from 3 PM, 1 on Sundays.",
+      "ends": "20261231T200000"
+    },
+    {
       "title": "Poncho Sanchez New Year’s Eve",
       "month": "DEC",
       "day": "31",
@@ -543,6 +540,18 @@
       "tagline": "Two bands, a DJ and a whiskey toast at midnight, in a distillery that used to be a 1920s mortuary. Doors 8:30.",
       "starts": "20261231T203000",
       "ends": "20270101T003000"
+    },
+    {
+      "title": "John Mulaney: Mister Whatever at The Wiltern",
+      "month": "DEC",
+      "day": "31",
+      "cat": "Culture",
+      "tags": "culture date",
+      "area": "midcity",
+      "where": "The Wiltern, Koreatown",
+      "price": "Tickets",
+      "link": "https://www.livenation.com/artist/K8vZ917CjDV/john-mulaney-events",
+      "ends": "20261231T220000"
     },
     {
       "title": "Rose Parade",
@@ -572,6 +581,20 @@
       "starts": "20270101T140000",
       "ends": "20270101T170000",
       "addr": "3910 Los Feliz Blvd, Los Angeles, CA 90027"
+    },
+    {
+      "title": "Krampus at Electric Lodge",
+      "month": "JAN",
+      "day": "3",
+      "cat": "Culture",
+      "tags": "culture date",
+      "area": "westside",
+      "where": "Electric Lodge, Venice",
+      "price": "From $58",
+      "link": "https://www.simpletix.com/e/krampus-2026-tickets-294544",
+      "tagline": "The Realm Company’s holiday thriller, told in dance, a block off Abbot Kinney. Select dates through Jan 3.",
+      "ends": "20270103T163000",
+      "addr": "1416 Electric Ave, Venice, CA 90291"
     },
     {
       "title": "Robyn Hitchcock Sings Syd Barrett at Lodge Room",
@@ -693,6 +716,20 @@
       "addr": "3910 Los Feliz Blvd, Los Angeles, CA 90027"
     },
     {
+      "title": "Enchanted: Forest of Light at Descanso Gardens",
+      "month": "JAN",
+      "day": "9",
+      "cat": "Outdoors",
+      "tags": "outdoors date",
+      "area": "eastside",
+      "where": "Descanso Gardens, La Cañada Flintridge",
+      "price": "From $29",
+      "link": "https://www.descansogardens.org/enchanted/",
+      "tagline": "The night light walk turns 10: the Ancient Forest, a new laser show with a snowfall finale, and giant koi. Through Jan 9.",
+      "ends": "20270109T235900",
+      "addr": "1418 Descanso Dr, La Cañada Flintridge, CA 91011"
+    },
+    {
       "title": "Second Sundays: Celebrating Doyle Lane at The Huntington",
       "month": "JAN",
       "day": "10",
@@ -736,6 +773,19 @@
       "starts": "20270110T200000",
       "ends": "20270110T220000",
       "addr": "3101 Pico Blvd, Santa Monica, CA 90405"
+    },
+    {
+      "title": "Golden Globes Restaurant Week in Beverly Hills",
+      "month": "JAN",
+      "day": "10",
+      "cat": "Food",
+      "tags": "food date",
+      "area": "westside",
+      "where": "Beverly Hills",
+      "price": "Reservations",
+      "link": "https://lovebeverlyhills.com/events/view/golden-globes-restaurant-week",
+      "tagline": "The first one: 32 restaurants, Spago and Nobu among them, run Globes menus and cocktails the week before the show.",
+      "ends": "20270110T235900"
     },
     {
       "title": "Haps Club Happy Hour at ŌWA Venice",
@@ -843,72 +893,18 @@
       "addr": "3101 Pico Blvd, Santa Monica, CA 90405"
     },
     {
-      "title": "Holly Jolly Christmas Bar at 3rd Base",
-      "month": "DEC",
-      "day": "27",
-      "cat": "Food",
-      "tags": "food date",
-      "area": "hollywood",
-      "where": "3rd Base, Hollywood",
-      "price": "Tickets from $20.35",
-      "link": "https://3rdbasehollywood.com/",
-      "tagline": "Christmas pop-up bar at 3rd Base on Cahuenga, 21 and over, through December 27.",
-      "ends": "20261227T235900",
-      "addr": "1562 N Cahuenga Blvd, Hollywood, CA 90028"
-    },
-    {
-      "title": "Miracle at The Streamliner",
-      "month": "DEC",
-      "day": "31",
-      "cat": "Food",
-      "tags": "food date",
-      "area": "dtla",
-      "where": "The Streamliner, Union Station, Downtown",
-      "price": "Reservations",
-      "link": "https://www.everywherebeer.com/pages/the-streamliner-la",
-      "tagline": "The Christmas cocktail pop-up takes over the bar through Dec 31. Thursday to Sunday, from 3 PM, 1 on Sundays.",
-      "ends": "20261231T200000"
-    },
-    {
-      "title": "Krampus at Electric Lodge",
+      "title": "The Brockman Gallery: Los Angeles, 1967–1990 at LACMA",
       "month": "JAN",
-      "day": "3",
+      "day": "24",
       "cat": "Culture",
-      "tags": "culture date",
-      "area": "westside",
-      "where": "Electric Lodge, Venice",
-      "price": "From $58",
-      "link": "https://www.simpletix.com/e/krampus-2026-tickets-294544",
-      "tagline": "The Realm Company’s holiday thriller, told in dance, a block off Abbot Kinney. Select dates through Jan 3.",
-      "ends": "20270103T163000",
-      "addr": "1416 Electric Ave, Venice, CA 90291"
-    },
-    {
-      "title": "Enchanted: Forest of Light at Descanso Gardens",
-      "month": "JAN",
-      "day": "9",
-      "cat": "Outdoors",
-      "tags": "outdoors date",
-      "area": "eastside",
-      "where": "Descanso Gardens, La Cañada Flintridge",
-      "price": "From $29",
-      "link": "https://www.descansogardens.org/enchanted/",
-      "tagline": "The night light walk turns 10: the Ancient Forest, a new laser show with a snowfall finale, and giant koi. Through Jan 9.",
-      "ends": "20270109T235900",
-      "addr": "1418 Descanso Dr, La Cañada Flintridge, CA 91011"
-    },
-    {
-      "title": "Golden Globes Restaurant Week in Beverly Hills",
-      "month": "JAN",
-      "day": "10",
-      "cat": "Food",
-      "tags": "food date",
-      "area": "westside",
-      "where": "Beverly Hills",
-      "price": "Reservations",
-      "link": "https://lovebeverlyhills.com/events/view/golden-globes-restaurant-week",
-      "tagline": "The first one: 32 restaurants, Spago and Nobu among them, run Globes menus and cocktails the week before the show.",
-      "ends": "20270110T235900"
+      "tags": "culture",
+      "area": "midcity",
+      "where": "LACMA (BCAM), Mid-Wilshire",
+      "price": "Tickets",
+      "link": "https://www.lacma.org/art/exhibition/brockman-gallery-los-angeles-1967-1990",
+      "tagline": "The first big show on the South L.A. gallery that launched David Hammons, Suzanne Jackson and Carrie Mae Weems. Through Jan 24.",
+      "ends": "20270124T235900",
+      "addr": "6067 Wilshire Blvd, Los Angeles"
     },
     {
       "title": "DUNE: The Experience",
@@ -1517,20 +1513,6 @@
       "tagline": "The smashburger counter’s West Adams location. Open daily, 11 to 9 on weekdays, 9 to 9 on weekends.",
       "addr": "3701 W Jefferson Blvd, Los Angeles, CA 90016",
       "added": "2026-11-22"
-    },
-    {
-      "title": "The Brockman Gallery: Los Angeles, 1967–1990 at LACMA",
-      "month": "DEC",
-      "day": "24",
-      "cat": "Culture",
-      "tags": "culture",
-      "area": "midcity",
-      "where": "LACMA (BCAM), Mid-Wilshire",
-      "price": "Tickets",
-      "link": "https://www.lacma.org/art/exhibition/brockman-gallery-los-angeles-1967-1990",
-      "tagline": "The first big show on the South L.A. gallery that launched David Hammons, Suzanne Jackson and Carrie Mae Weems. Through Jan 24.",
-      "ends": "20270124T235900",
-      "addr": "6067 Wilshire Blvd, Los Angeles"
     }
   ],
   "archive": [
@@ -1608,5 +1590,10 @@
       "area": "citywide",
       "ends": "20270110T220000"
     }
-  ]
+  ],
+  "announcement": {
+    "text": "Free & city-wide: NYELA — Countdown to 2027 at Grand Park, three stages, through 1 AM.",
+    "link": "https://grandparkla.org/nyela",
+    "ends": "20270101T010000"
+  }
 }
