@@ -264,21 +264,6 @@ DESCRIPTION:Runs Dec 26 - Dec 30. The 37th annual show of suiseki\, stones
 URL:https://www.huntington.org/event/viewing-stones-show
 END:VEVENT
 BEGIN:VEVENT
-UID:1b758a513e3ced58fa96@haps.club
-DTSTAMP:20261228T000000Z
-DTSTART:20261229T030000Z
-DTEND:20261229T043000Z
-SUMMARY:Santo Contra Hombres Infernales at the Los Feliz 3
-LOCATION:Los Feliz 3\, Los Feliz\, 1822 N Vermont Ave\, Los Angeles\, CA 9
- 0027
-DESCRIPTION:The masked wrestler’s 1961 film turns 65. Cinematic Void and
-  Lucha VaVoom present it\, 7 PM\, 74 minutes. Price: $16.\nhttps://www.am
- ericancinematheque.com/now-showing/cinematic-void-presents-santo-contra-h
- ombres-infernales-12-28-2026/
-URL:https://www.americancinematheque.com/now-showing/cinematic-void-presen
- ts-santo-contra-hombres-infernales-12-28-2026/
-END:VEVENT
-BEGIN:VEVENT
 UID:4afcca63ab1446a434b8@haps.club
 DTSTAMP:20261228T000000Z
 DTSTART:20270101T010000Z
