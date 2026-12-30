@@ -259,6 +259,18 @@ footer{padding:44px 0 56px;border-top:1px solid var(--line)}
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
   els.forEach(function(e){io.observe(e)});
 })();
+/* where the visit came from, same format as assets/chrome.js (Signup Source) */
+var HAPS_SRC=(function () {
+  var src = '';
+  try {
+    var q = new URLSearchParams(location.search), u = q.get('utm_source');
+    if (u) src = u + (q.get('utm_campaign') ? ' / ' + q.get('utm_campaign') : '');
+    else src = sessionStorage.getItem('haps_src') || (document.referrer && document.referrer.indexOf(location.host) < 0 ? new URL(document.referrer).hostname.replace(/^www\./, '') : 'direct');
+    src = src.slice(0, 120);
+    sessionStorage.setItem('haps_src', src);
+  } catch (e) { src = src || 'unknown'; }
+  return src;
+})();
 /* submit to MailerLite (Dinner Requests group) */
 document.getElementById('form').addEventListener('submit',function(ev){
   ev.preventDefault();var f=ev.target;
@@ -283,6 +295,7 @@ document.getElementById('form').addEventListener('submit',function(ev){
   d.append('fields[how_heard]',f.how_heard.value);
   d.append('fields[referred_by]',f.referred_by.value.trim());
   d.append('fields[favorite_restaurant]',f.favorite.value.trim());
+  d.append('fields[signup_page]',location.pathname);d.append('fields[signup_source]',HAPS_SRC);
   d.append('ml-submit','1');d.append('anticsrf','true');
   fetch(f.action,{method:'POST',body:d,mode:'no-cors'}).then(function(){
     document.getElementById('card').classList.add('sent');

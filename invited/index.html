@@ -170,7 +170,7 @@
     <div class="mark">By invitation</div>
     <div class="rule"></div>
     <h1>You’re invited.</h1>
-    <p class="lede">You have been personally invited to join a small group of Los&nbsp;Angeles founders, executives and entrepreneurs. These evenings are sponsored by Alex Nahai of <a href="https://www.alexnahailaw.com/" target="_blank" rel="noopener">Alex Nahai&nbsp;Law</a>.</p>
+    <p class="lede">Join a small group of Los&nbsp;Angeles founders, executives and entrepreneurs. These evenings are sponsored by Alex Nahai of <a href="https://www.alexnahailaw.com/" target="_blank" rel="noopener">Alex Nahai&nbsp;Law</a>.</p>
     <p class="lede give">Good drinks, easy conversation, no&nbsp;agenda.</p>
     <a class="jump" href="#request">Skip to sign up&nbsp;↓</a>
   </header>
@@ -269,7 +269,7 @@
         </label>
         <p class="hint">Kept private. It helps us introduce you to people at a similar&nbsp;stage.</p>
       </div>
-      <label><span>Who invited you</span><input type="text" name="invited_by" required></label>
+      <label><span>Who invited you, or how you found&nbsp;us</span><input type="text" name="invited_by" required></label>
       <label><span>Would you be open to sponsoring events?</span>
         <select name="sponsor" required>
           <option value="">Choose one</option>
@@ -315,6 +315,19 @@
   var host = new URLSearchParams(location.search).get("host");
   if (host) f.invited_by.value = host.replace(/[^A-Za-z .'-]/g, "").slice(0, 40);
 
+  // Where the visit came from, same format as assets/chrome.js (Signup Source).
+  var SRC = (function () {
+    var src = '';
+    try {
+      var q = new URLSearchParams(location.search), u = q.get('utm_source');
+      if (u) src = u + (q.get('utm_campaign') ? ' / ' + q.get('utm_campaign') : '');
+      else src = sessionStorage.getItem('haps_src') || (document.referrer && document.referrer.indexOf(location.host) < 0 ? new URL(document.referrer).hostname.replace(/^www\./, '') : 'direct');
+      src = src.slice(0, 120);
+      sessionStorage.setItem('haps_src', src);
+    } catch (e) { src = src || 'unknown'; }
+    return src;
+  })();
+
   f.addEventListener("submit", function (e) {
     e.preventDefault();
     msg.textContent = "";
@@ -328,7 +341,7 @@
     if (!v("role_type")) return msg.textContent = "Please choose what describes you best.";
     if (!v("industry")) return msg.textContent = "Please choose your industry.";
     if (!v("revenue")) return msg.textContent = "Please choose a revenue range, or Prefer not to say.";
-    if (!v("invited_by")) return msg.textContent = "Please tell us who invited you.";
+    if (!v("invited_by")) return msg.textContent = "Please tell us who invited you, or how you found us.";
     if (!v("sponsor")) return msg.textContent = "Please choose Yes or No for sponsoring events.";
     if (!f.consent.checked) return msg.textContent = "Please tick the box so we can reply.";
     var show = function () { f.style.display = "none"; document.getElementById("done").style.display = "block"; };
@@ -336,6 +349,7 @@
     var d = new FormData(), map = { email: "email", name: "full_name", phone: "phone", job_title: "title", company: "company",
       role_type: "role_type", industry: "industry", revenue_range: "revenue", referred_by: "invited_by", open_to_sponsoring: "sponsor", linkedin: "linkedin", cohort_interest: "cohort" };
     Object.keys(map).forEach(function (k) { if (v(map[k])) d.append("fields[" + k + "]", v(map[k])); });
+    d.append("fields[signup_page]", location.pathname); d.append("fields[signup_source]", SRC);
     d.append("ml-submit", "1"); d.append("anticsrf", "true");
     var btn = f.querySelector("button"); btn.disabled = true;
     fetch(ENDPOINT, { method: "POST", body: d })
