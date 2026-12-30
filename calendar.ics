@@ -305,19 +305,6 @@ URL:https://www.lodgeroomhlp.com/shows/a-new-years-eve-celebration-with-la
  -dead-night-allstars/
 END:VEVENT
 BEGIN:VEVENT
-UID:e6d1b6ec25f2a0b4717c@haps.club
-DTSTAMP:20261228T000000Z
-DTSTART:20270101T030000Z
-DTEND:20270101T081500Z
-SUMMARY:New Year’s Eve Glow Party and Fireworks in Marina del Rey
-LOCATION:Burton Chace Park\, Marina del Rey\, 13650 Mindanao Way\, Marina 
- del Rey\, CA 90292
-DESCRIPTION:A glow party from 7 PM\, then ten minutes of fireworks off the
-  south jetty at 11:59. Free with an RSVP. Price: Free.\nhttps://beaches.l
- acounty.gov/nye/
-URL:https://beaches.lacounty.gov/nye/
-END:VEVENT
-BEGIN:VEVENT
 UID:394ad726c0a48ea10ec4@haps.club
 DTSTAMP:20261228T000000Z
 DTSTART:20270101T030000Z
@@ -341,17 +328,6 @@ DESCRIPTION:The big dress-up one\, from 7 PM\, with fifteen minutes of fir
  eworks over the harbor at midnight. $195 on the day. Price: From $175.\nh
  ttps://www.queenmary.com/new-years-eve-celebrations.htm
 URL:https://www.queenmary.com/new-years-eve-celebrations.htm
-END:VEVENT
-BEGIN:VEVENT
-UID:ce3cff477e32eddc2491@haps.club
-DTSTAMP:20261228T000000Z
-DTSTART:20270101T040000Z
-DTEND:20270101T090000Z
-SUMMARY:NYELA: Countdown to 2027 at Gloria Molina Grand Park
-LOCATION:Gloria Molina Grand Park\, Downtown
-DESCRIPTION:The city’s free New Year’s Eve\, on three stages. Las Cafe
- teras and QUITAPENAS play. Price: Free.\nhttps://grandparkla.org/nyela
-URL:https://grandparkla.org/nyela
 END:VEVENT
 BEGIN:VEVENT
 UID:95f290b43b906f37cb2e@haps.club

@@ -80,9 +80,9 @@ FAQ.update({
  ],
  "new-years-eve-los-angeles": [
   ("What free New Year's Eve events are there in Los Angeles?",
-   "NYELA at Gloria Molina Grand Park downtown, 8pm to 1am on Dec 31, 2026, free with no ticket. On the Westside, the Marina del Rey Fireworks and Glow Party at Burton Chace Park, 7pm to midnight, free with an RSVP."),
+   "The two big ones are canceled this year because of the storm: NYELA at Gloria Molina Grand Park, and the Marina del Rey fireworks and glow party at Burton Chace Park."),
   ("Where can I watch fireworks in LA on New Year's Eve?",
-   "Marina del Rey's free fireworks launch from the south jetty at 11:59pm and are visible across most of the marina. In Long Beach, the Queen Mary puts on fifteen minutes of midnight fireworks over the harbor."),
+   "The Marina del Rey fireworks are canceled because of the storm. In Long Beach, the Queen Mary lists fifteen minutes of midnight fireworks over the harbor; check with the ship before you go, because rain is forecast."),
   ("When is the Rose Parade 2027?",
    "Friday, Jan 1, 2027, from 8am to about 10am on a 5.5-mile route in Pasadena, mostly along Colorado Boulevard. Watching from the curb is free; overnight street parking opens at noon on Dec 31."),
   ("Is LA Metro free on New Year's Eve?",

@@ -38,10 +38,8 @@ Hand-picked, dated events for the next 14 days, generated from the site's data a
 - [New Year’s Eve dinner at Azur](https://www.azurbeverlyhills.com/happenings): Thu Dec 31 · Azur, Beverly Hills · Mid-City · From $69
 - [A Yacht Rock NYE with Christopher Cross at Walt Disney Concert Hall](https://www.laphil.com/events/a-yacht-rock-nye-with-christopher-cross): Thu Dec 31 · Walt Disney Concert Hall, Downtown · Downtown · From $112
 - [New Year’s Eve with LA Dead Night Allstars at Lodge Room](https://www.lodgeroomhlp.com/shows/a-new-years-eve-celebration-with-la-dead-night-allstars/): Thu Dec 31 · Lodge Room, Highland Park · Eastside · Tickets
-- [New Year’s Eve Glow Party and Fireworks in Marina del Rey](https://beaches.lacounty.gov/nye/): Thu Dec 31 · Burton Chace Park, Marina del Rey · Westside · Free
 - [New Year’s Eve courtyard party at Manuela](https://www.manuela-la.com/): Thu Dec 31 · Manuela, Arts District · Downtown · $50
 - [Glitz and Glamour Masquerade on the Queen Mary](https://www.queenmary.com/new-years-eve-celebrations.htm): Thu Dec 31 · The Queen Mary, Long Beach · Citywide · From $175
-- [NYELA: Countdown to 2027 at Gloria Molina Grand Park](https://grandparkla.org/nyela): Thu Dec 31 · Gloria Molina Grand Park, Downtown · Downtown · Free
 - [NYE with Ozomatli and Cut Chemist at The Mint](https://dice.fm/event/pgyv7k-nye-with-ozomatli-and-cut-chemist-with-cochemea-31st-dec-the-mint-los-angeles-tickets): Thu Dec 31 · The Mint, Pico · Mid-City · $95
 - [New Year’s Eve at Dynasty Typewriter](https://calendar.dynastytypewriter.com/shows/new-year-s-eve-at-dynasty-typewriter-w-guy-branum-more-31-dec): Thu Dec 31 · Dynasty Typewriter, Westlake · Mid-City · $45
 - [New Year’s Eve comedy at The Crow](https://www.eventbrite.com/e/live-at-the-crow-comedy-show-new-years-eve-celebration-tickets-2001636225834): Thu Dec 31 · The Crow, Bergamot Station, Santa Monica · Westside · $39
@@ -64,6 +62,7 @@ Hand-picked, dated events for the next 14 days, generated from the site's data a
 - [Second Sundays: Celebrating Doyle Lane at The Huntington](https://www.huntington.org/event/second-sundays-celebrating-doyle-lane): Sun Jan 10 · The Huntington, San Marino · Eastside · With admission
 - [Los Angeles Breakfast Club book launch at the Philosophical Research Society](https://www.eventbrite.com/e/los-angeles-breakfast-club-book-launch-wsandi-hemmerlein-rachel-skytt-tickets-2006890018068): Sun Jan 10 · Philosophical Research Society, Los Feliz · Eastside · From $15
 - [Molly Miller Trio at McCabe’s Guitar Shop](https://www.mccabes.com/product/molly-miller-trio/): Sun Jan 10 · McCabe’s Guitar Shop, Santa Monica · Westside · $30
+- [Haps Club Happy Hour at ŌWA Venice](https://luma.com/hapsclubxowa): Tue Jan 12 · ŌWA, 1635 Abbot Kinney Blvd, Venice · Westside · Waitlist
 <!-- /AUTO:WEEK -->
 
 ## Guides
@@ -83,7 +82,7 @@ curated list that runs on the homepage. Every venue named is checked against its
 - [Best Museums in Los Angeles](https://haps.club/guides/best-museums-los-angeles/): Eleven worth the drive, sorted by mood, with what is free, which day each is closed and what it costs.
 - [How to Meet People in Los Angeles](https://haps.club/guides/meet-people-los-angeles/): Free run clubs, improv and swing classes, dinners with strangers, volunteering and leagues you can join alone.
 - [Date Ideas in Los Angeles](https://haps.club/guides/date-ideas-los-angeles/): Sorted by the kind of date: easy first dates, things to do together, big nights, free nights and rainy days.
-- [New Year's Eve in Los Angeles](https://haps.club/guides/new-years-eve-los-angeles/): Free NYELA at Grand Park, Marina del Rey fireworks at 11:59pm, a Disney Hall concert, cruises, and the Rose Parade on New Year's Day.
+- [New Year's Eve in Los Angeles](https://haps.club/guides/new-years-eve-los-angeles/): What is on indoors, what the storm has canceled, a Disney Hall concert, small rooms, and the Rose Parade on New Year's Day.
 - [Holiday Things to Do in Los Angeles](https://haps.club/guides/holiday-things-to-do-los-angeles/): Outdoor ice rinks, two Nutcrackers, the Messiah sing-along at Disney Hall and the free Music Center celebration, which has moved to December 20.
 - [Christmas Lights in Los Angeles](https://haps.club/guides/christmas-lights-los-angeles/): Descanso, Zoo Lights, the Griffith Park train, the free streets in Altadena and Woodland Hills, and the Marina del Rey boat parade, with this season's dates.
 - [Live Jazz in Los Angeles](https://haps.club/guides/live-jazz-los-angeles/): Six clubs sorted by the night you want, with nights, set times, covers and minimums.

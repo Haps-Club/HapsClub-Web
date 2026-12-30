@@ -3,20 +3,6 @@
   "weekLabel": "Week of Dec 28",
   "featured": [
     {
-      "title": "NYELA: Countdown to 2027 at Gloria Molina Grand Park",
-      "pill": "Free · Thu 12/31",
-      "tagline": "The city’s free New Year’s Eve, on three stages. Las Cafeteras and QUITAPENAS play.",
-      "meta": "Thu Dec 31 · 8 PM–1 AM · DTLA · Free",
-      "cta": "Details",
-      "link": "https://grandparkla.org/nyela",
-      "tags": "music free outdoors",
-      "area": "dtla",
-      "where": "Gloria Molina Grand Park, Downtown",
-      "price": "Free",
-      "starts": "20261231T200000",
-      "ends": "20270101T010000"
-    },
-    {
       "title": "John Mulaney: Mister Whatever at The Wiltern",
       "pill": "Tickets · Mon 12/28",
       "tagline": "Four nights of stand-up to close out the year, kicking off tonight at The Wiltern.",
@@ -396,21 +382,6 @@
       "addr": "104 N Ave 56, Los Angeles, CA 90042"
     },
     {
-      "title": "New Year’s Eve Glow Party and Fireworks in Marina del Rey",
-      "month": "DEC",
-      "day": "31",
-      "cat": "Outdoors",
-      "tags": "outdoors free date",
-      "area": "westside",
-      "where": "Burton Chace Park, Marina del Rey",
-      "price": "Free",
-      "link": "https://beaches.lacounty.gov/nye/",
-      "tagline": "A glow party from 7 PM, then ten minutes of fireworks off the south jetty at 11:59. Free with an RSVP.",
-      "starts": "20261231T190000",
-      "ends": "20270101T001500",
-      "addr": "13650 Mindanao Way, Marina del Rey, CA 90292"
-    },
-    {
       "title": "New Year’s Eve courtyard party at Manuela",
       "month": "DEC",
       "day": "31",
@@ -439,21 +410,6 @@
       "starts": "20261231T190000",
       "ends": "20270101T010000",
       "addr": "1126 Queens Hwy, Long Beach, CA 90802"
-    },
-    {
-      "title": "NYELA: Countdown to 2027 at Gloria Molina Grand Park",
-      "month": "DEC",
-      "day": "31",
-      "cat": "Music",
-      "tags": "music free outdoors",
-      "area": "dtla",
-      "where": "Gloria Molina Grand Park, Downtown",
-      "price": "Free",
-      "link": "https://grandparkla.org/nyela",
-      "tagline": "The city’s free New Year’s Eve, 8 PM to 1 AM on three stages. Las Cafeteras and QUITAPENAS play. No ticket needed.",
-      "starts": "20261231T200000",
-      "ends": "20270101T010000",
-      "addr": "200 N Grand Ave, Los Angeles, CA 90012"
     },
     {
       "title": "NYE with Ozomatli and Cut Chemist at The Mint",
@@ -1638,10 +1594,5 @@
       "area": "citywide",
       "ends": "20270110T220000"
     }
-  ],
-  "announcement": {
-    "text": "Free & city-wide: NYELA — Countdown to 2027 at Grand Park, three stages, through 1 AM.",
-    "link": "https://grandparkla.org/nyela",
-    "ends": "20270101T010000"
-  }
+  ]
 }

@@ -314,24 +314,14 @@ def build_holiday():
 
 # ============================== NEW YEAR'S EVE ==============================
 NYE = [
- ("free", "NYELA, Gloria Molina Grand Park",
-  "200 N Grand Ave, Downtown · Thu Dec 31, 2026, 8pm–1am · free, no ticket, and anyone selling one is not the park · "
-  "$10 flat parking at the Music Center and Disney Hall garages · Civic Center/Grand Park station on the B and D lines.",
-  "music", "https://grandparkla.org/nyela/", [("Free", "free"), ("Downtown", "cat")],
-  ("2026-12-31T20:00", "2027-01-01T01:00", "Gloria Molina Grand Park", "Los Angeles", True)),
- ("free", "Fireworks and Glow Party, Marina del Rey",
-  "Burton Chace Park, 13650 Mindanao Way · Dec 31, glow party 7pm to midnight · fireworks from the south jetty at 11:59pm, "
-  "about ten minutes, visible across the marina · free with an RSVP · marina lots $11–$20, the park's own lot is closed.",
-  "beach", "https://beaches.lacounty.gov/nye/", [("Free", "free"), ("Westside", "cat")],
-  ("2026-12-31T19:00", "2027-01-01T00:15", "Burton Chace Park", "Marina del Rey", True)),
  ("ticket", "A Yacht Rock NYE with Christopher Cross, LA Phil",
   "Walt Disney Concert Hall · Thu Dec 31, 2026 from 7pm, with the Pacific Jazz Orchestra · Winter Wonderland in BP Hall from 6pm · "
   "champagne for the first 350 in · tickets from $112.",
   "music", "https://www.laphil.com/events/a-yacht-rock-nye-with-christopher-cross", [("From $112", "cat")],
   ("2026-12-31T19:00", "2026-12-31T22:30", "Walt Disney Concert Hall", "Los Angeles", False)),
  ("ticket", "New Year's Eve dinner cruise, Marina del Rey",
-  "City Cruises from Fisherman's Village, Fiji Way · board 8:30pm, sail 9pm–12:30am · buffet, DJ, a toast and the "
-  "marina fireworks from the deck · cocktail attire · from $477.73 with fees and taxes.",
+  "City Cruises from Fisherman's Village, Fiji Way · board 8:30pm, sail 9pm–12:30am · buffet, DJ, and a "
+  "toast · cocktail attire · from $477.73 with fees and taxes.",
   "beach", "https://citycruises.com/tickets/marina-del-rey/marina-del-rey-new-years-eve-premier-dinner-cruise",
   [("On the water", "cat")], None),
  ("ticket", "Glitz & Glamour Masquerade, The Queen Mary",
@@ -376,8 +366,8 @@ NYE = [
 def build_nye():
     slug = "new-years-eve-los-angeles"
     url = f"{SITE}/guides/{slug}/"
-    title = f"New Year's Eve in Los Angeles {SEASON}: Free Parties and Fireworks"
-    desc = ("New Year's Eve in Los Angeles: free NYELA at Grand Park, Marina del Rey fireworks, a Disney Hall "
+    title = f"New Year's Eve in Los Angeles {SEASON}: Parties, Dinners and the Rose Parade"
+    desc = ("New Year's Eve in Los Angeles: what is on indoors, what the storm has canceled, a Disney Hall "
             "concert, and the Rose Parade on New Year's Day.")
     events = [event_node(n, u, s[0], s[1], s[2], s[3], s[4]) for (g, n, d, c, u, t, s) in NYE if s]
     nodes = [webpage(title, url, desc, PUB, TODAY), breadcrumb("New Year's Eve", url),
@@ -388,22 +378,21 @@ def build_nye():
     rows = lambda g: [place(n, d, c, u, t) for (gg, n, d, c, u, t, s) in NYE if gg == g]
     b = head(title, desc, url, ld(nodes))
     b += ghero("Los Angeles &middot; Dec 31", "New Year's Eve in LA, <em>without the cover charge</em>",
-               "Two free countdowns, ten small rooms with something on, five dinners worth booking, and a parade in the morning.")
-    b += facts([("Free countdown", "Grand Park, 8pm–1am"), ("Fireworks", "Marina del Rey, 11:59pm"),
+               "Ten small rooms with something on, five dinners worth booking, and a parade in the morning.")
+    b += facts([("Grand Park", "Canceled"), ("Marina fireworks", "Canceled"),
                 ("New Year's Day", "Rose Parade, 8am"), ("Checked", "28 December 2026")])
-    b += jump([("Free", "free", "walk"), ("Ticketed", "ticket", "ticket"), ("Small rooms", "rooms", "music"),
+    b += jump([("Canceled", "canceled", "walk"), ("Ticketed", "ticket", "ticket"), ("Small rooms", "rooms", "music"),
                ("Dinner", "dinner", "food"), ("Hotel parties", "party", "drink"),
                ("New Year's Day", "day", "clock"), ("Getting home", "home", "map"),
                ("This week", "this-week", "ticket")])
-    b += intro(["Most New Year's Eve advice in Los Angeles is a list of bars charging two hundred dollars for an open bar you will not use. The better nights are the ones where a lot of people stand in the same place at midnight, and in this city two of the best of those are free.",
+    b += intro(["Most New Year's Eve advice in Los Angeles is a list of bars charging two hundred dollars for an open bar you will not use. The two big free countdowns are canceled this year because of the storm, so the better nights are the small rooms with a band.",
                 "Times and prices were read on each organiser's own page, most recently on 28 December. Prices climb in the last week and the small rooms sell out, so check the link before you go."])
-    b += sec("Free", "The two countdowns worth going to.",
-             ["<b>NYELA at Grand Park</b> is the city's own party: a free stage downtown, projections on City Hall at midnight, and a crowd that takes the train in. This year's Countdown Stage has Las Cafeteras, QUITAPENAS and Mitchum Yacoub and the Brass Empire, a second stage is run by A House Called Zanzibar, and the midnight countdown goes up on City Hall with a poem by Autumn Breon. Rain or shine.",
-              "On the Westside, <b>Marina del Rey</b> does a free glow party at Burton Chace Park and launches fireworks off the south jetty at 11:59pm. You can see them from most of the marina, so a walk along the water works as well as a spot in the park."],
-             "free")
-    b += placelist(rows("free"))
+    b += sec("Canceled", "Both free countdowns are off.",
+             ["<b>NYELA at Grand Park</b> and the <b>Marina del Rey fireworks and glow party</b> have both been canceled because of the storm forecast for Dec 31. Their organizers posted the news on " + a("https://grandparkla.org/nyela/", "the park's page") + " and " + a("https://beaches.lacounty.gov/nye/", "the county's page") + ".",
+              "Rain is forecast through New Year's Day, so check with the venue before you set out for anything else on this page."],
+             "canceled")
     b += sec("Ticketed", "If you want a seat and a toast.",
-             ["The LA Phil's <b>Yacht Rock NYE</b> at Disney Hall is the grown-up choice: Christopher Cross, a jazz orchestra, champagne at the door, and you are out in time to make another party. The <b>dinner cruise</b> out of Marina del Rey puts you on the water for the fireworks. The <b>Queen Mary</b> masquerade in Long Beach is the big dress-up one, with its own fireworks over the harbor."],
+             ["The LA Phil's <b>Yacht Rock NYE</b> at Disney Hall is the grown-up choice: Christopher Cross, a jazz orchestra, champagne at the door, and you are out in time to make another party. The <b>dinner cruise</b> out of Marina del Rey puts you on the water at midnight. The <b>Queen Mary</b> masquerade in Long Beach is the big dress-up one, with its own fireworks over the harbor."],
              "ticket")
     b += placelist(rows("ticket"))
     b += sec("Small rooms", "Live music, a few feet away.",
@@ -426,13 +415,13 @@ def build_nye():
              "day")
     b += placelist(rows("day"))
     b += sec("Getting home", "The part that ruins the night if you skip it.",
-             ["Grand Park sits on top of the Metro, which is the main argument for going. Metro is free on every bus and train from 4am on Dec 31 to 3am on Jan 1, and the A, B, D and E lines run all night; the C and K lines stop at 2am. Take the B or D line to Civic Center/Grand Park, or the A or E line to Historic Broadway. The details are on "
-              + a("https://thesource.metro.net/ride-metro-for-free-on-christmas-eve-and-new-years-eve/", "Metro's own notice") + ". In Marina del Rey, Mindanao Way closes westbound from 5pm, so park in a county lot and walk in."],
+             ["Metro is free on every bus and train from 4am on Dec 31 to 3am on Jan 1, and the A, B, D and E lines run all night; the C and K lines stop at 2am. The details are on "
+              + a("https://thesource.metro.net/ride-metro-for-free-on-christmas-eve-and-new-years-eve/", "Metro's own notice") + "."],
              "home")
     b += oneline("If you only do one thing",
-        "Take the train to Grand Park. It is free, it is the one place in LA where a few thousand strangers count down together, and you do not have to find parking at 1am.")
+        "Book a small room, and take the train. Metro is free all night, and you do not have to find parking at 1am in the rain.")
     b += sec("What we could not verify", "Left off on purpose.",
-             ["The Long Beach waterfront party, Pasadena's New Year's Eve events, the Little Tokyo Oshogatsu festival and the January polar bear swims had no listing for this year on an official page when we checked. Maydan Market in West Adams emailed about an early-evening neighborhood party, and Crudo e Nudo is said to be serving a New Year's Eve tasting menu, but neither had it on its own site, so both are left off. Marina del Rey's page says there is no 9pm fireworks show this year, only midnight.",
+             ["The Long Beach waterfront party, Pasadena's New Year's Eve events, the Little Tokyo Oshogatsu festival and the January polar bear swims had no listing for this year on an official page when we checked. Maydan Market in West Adams emailed about an early-evening neighborhood party, and Crudo e Nudo is said to be serving a New Year's Eve tasting menu, but neither had it on its own site, so both are left off.",
               "If you are hosting something worth a mention, <a href=\"/about#tip\">send it in</a>."])
     b += live_block("tags:music", "", 4, "On this week",
         "Refreshed every day from the same list that runs on the homepage.", "On this week", cat="music")
@@ -690,7 +679,7 @@ NEW_GUIDES = [
   "Outdoor ice rinks, two Nutcrackers, the Messiah sing-along at Disney Hall and the free Music Center celebration, which has moved to December 20.",
   "weekly", "0.8"),
  ("/guides/new-years-eve-los-angeles/", "music", "Dec 31 · checked on each organiser's site", "New Year's Eve in Los Angeles",
-  "Free NYELA at Grand Park, Marina del Rey fireworks at 11:59pm, a Disney Hall concert, cruises, and the Rose Parade on New Year's Day.",
+  "What is on indoors, what the storm has canceled, a Disney Hall concert, small rooms, and the Rose Parade on New Year's Day.",
   "weekly", "0.8"),
  ("/guides/date-ideas-los-angeles/", "art", "Citywide · for two", "Date Ideas in Los Angeles",
   "Sorted by the kind of date: easy first dates, things to do together, big nights, free nights and rainy days.",
