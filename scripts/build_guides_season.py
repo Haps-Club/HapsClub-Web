@@ -345,8 +345,8 @@ NYE = [
  ('party', "W Hollywood NYE 2027", "6250 Hollywood Blvd, enter on Argyle · 9pm–2am · rooftop open bar tickets from about $110 with fees · the cheaper tickets are downstairs with cash bars · run by MADE Nightlife.", 'drink', 'https://whollywoodnye.com', [('21+', 'cat')], None),
  ('party', "Oliver Heldens, Avalon Hollywood", "1735 Vine St · Thu Dec 31, 10pm · $55 before fees.", 'music', 'https://avalonhollywood.com/event/oliver-heldens-nightclub-near-me-discover-avalon-hollywood-2026-december-31-best-night-club-near-me-hollywood-los-angeles/', [('21+', 'cat')], None),
  ("day", "Rose Parade, Pasadena",
-  "Fri Jan 1, 2027, 8am to about 10am · 5.5 miles, most of it on Colorado Blvd · free from the curb · "
-  "overnight street parking opens at noon Dec 31 and the route closes at 10pm · grandstand seats sold separately.",
+  "Postponed because of the storm · organizers are aiming for Sat Jan 2, check before you go · 5.5 miles, most of it on Colorado Blvd · free from the curb · "
+  "grandstand seats sold separately.",
   "walk", "https://tournamentofroses.com/rose-parade/", [("Free", "free")],
   ("2027-01-01T08:00", "2027-01-01T10:00", "Colorado Boulevard", "Pasadena", True)),
  ("day", "Rose Bowl Game, Pasadena",
@@ -368,7 +368,7 @@ def build_nye():
     url = f"{SITE}/guides/{slug}/"
     title = f"New Year's Eve in Los Angeles {SEASON}: Parties, Dinners and the Rose Parade"
     desc = ("New Year's Eve in Los Angeles: what is on indoors, what the storm has canceled, a Disney Hall "
-            "concert, and the Rose Parade on New Year's Day.")
+            "concert, and the latest on the postponed Rose Parade.")
     events = [event_node(n, u, s[0], s[1], s[2], s[3], s[4]) for (g, n, d, c, u, t, s) in NYE if s]
     nodes = [webpage(title, url, desc, PUB, TODAY), breadcrumb("New Year's Eve", url),
              {"@type": "ItemList", "name": "New Year's Eve in Los Angeles", "url": url,
@@ -378,9 +378,9 @@ def build_nye():
     rows = lambda g: [place(n, d, c, u, t) for (gg, n, d, c, u, t, s) in NYE if gg == g]
     b = head(title, desc, url, ld(nodes))
     b += ghero("Los Angeles &middot; Dec 31", "New Year's Eve in LA, <em>without the cover charge</em>",
-               "Ten small rooms with something on, five dinners worth booking, and a parade in the morning.")
+               "Ten small rooms with something on and five dinners worth booking.")
     b += facts([("Grand Park", "Canceled"), ("Marina fireworks", "Canceled"),
-                ("New Year's Day", "Rose Parade, 8am"), ("Checked", "28 December 2026")])
+                ("New Year's Day", "Rose Parade postponed"), ("Checked", "28 December 2026")])
     b += jump([("Canceled", "canceled", "walk"), ("Ticketed", "ticket", "ticket"), ("Small rooms", "rooms", "music"),
                ("Dinner", "dinner", "food"), ("Hotel parties", "party", "drink"),
                ("New Year's Day", "day", "clock"), ("Getting home", "home", "map"),
@@ -411,7 +411,7 @@ def build_nye():
              'party')
     b += placelist(rows('party'))
     b += sec("New Year's Day", "Falls on a Friday this time.",
-             ["The <b>Rose Parade</b> starts at 8am on Colorado Boulevard, and the people who see it best camped on the curb the night before. If that sounds like a lot, a <b>First Day Hike</b> with a ranger or a <b>brunch cruise</b> are the gentler ways to start the year. The Rose Bowl is a playoff quarterfinal this time, and its kickoff is set in early December."],
+             ["The <b>Rose Parade</b> is postponed because of the storm. Organizers are aiming for Saturday, January 2, so check <a href=\"https://tournamentofroses.com/weather-updates/\">their updates page</a> before you go. For the morning itself, look at a <b>First Day Hike</b> with a ranger or a <b>brunch cruise</b>, and check the forecast first. The Rose Bowl is a playoff quarterfinal this time, and its kickoff is set in early December."],
              "day")
     b += placelist(rows("day"))
     b += sec("Getting home", "The part that ruins the night if you skip it.",
@@ -679,7 +679,7 @@ NEW_GUIDES = [
   "Outdoor ice rinks, two Nutcrackers, the Messiah sing-along at Disney Hall and the free Music Center celebration, which has moved to December 20.",
   "weekly", "0.8"),
  ("/guides/new-years-eve-los-angeles/", "music", "Dec 31 · checked on each organiser's site", "New Year's Eve in Los Angeles",
-  "What is on indoors, what the storm has canceled, a Disney Hall concert, small rooms, and the Rose Parade on New Year's Day.",
+  "What is on indoors, what the storm has canceled, a Disney Hall concert, small rooms, and the latest on the postponed Rose Parade.",
   "weekly", "0.8"),
  ("/guides/date-ideas-los-angeles/", "art", "Citywide · for two", "Date Ideas in Los Angeles",
   "Sorted by the kind of date: easy first dates, things to do together, big nights, free nights and rainy days.",

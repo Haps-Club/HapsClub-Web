@@ -84,7 +84,7 @@ FAQ.update({
   ("Where can I watch fireworks in LA on New Year's Eve?",
    "The Marina del Rey fireworks are canceled because of the storm. In Long Beach, the Queen Mary lists fifteen minutes of midnight fireworks over the harbor; check with the ship before you go, because rain is forecast."),
   ("When is the Rose Parade 2027?",
-   "Friday, Jan 1, 2027, from 8am to about 10am on a 5.5-mile route in Pasadena, mostly along Colorado Boulevard. Watching from the curb is free; overnight street parking opens at noon on Dec 31."),
+   "It will not take place on Friday, Jan 1, because of the storm. Organizers are aiming for Saturday, Jan 2, 2027. Check tournamentofroses.com for the confirmed date and time before you go."),
   ("Is LA Metro free on New Year's Eve?",
    "Yes. Metro buses and trains are free from 4am on Thursday, Dec 31, 2026 to 3am on Friday, Jan 1, 2027. The A, B, D and E lines run all night, and the C and K lines run until 2am."),
   ("Is there a New Year's Eve concert in Los Angeles?",

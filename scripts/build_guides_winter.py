@@ -259,8 +259,8 @@ CHECKED_JANUARY = "10 December 2026"
 # (group, name, detail, cat, url, tags, schema (start, end, place, locality, free) or None)
 JANUARY = [
  ("start", "Rose Parade, Pasadena",
-  "Fri Jan 1 · 8–10am down Colorado Blvd from Orange Grove · curbside spots open from noon on Dec 31 · "
-  "grandstand seats sold separately · FloatFest, the floats up close, Jan 1–3 with its own ticket.",
+  "Postponed because of the storm · organizers are aiming for Sat Jan 2, check before you go · down Colorado Blvd from Orange Grove · "
+  "grandstand seats sold separately · FloatFest, the floats up close, has its own ticket.",
   "walk", "https://tournamentofroses.com/rose-parade/", [("Free at the curb", "free")],
   ("2027-01-01T08:00", "2027-01-01T10:00", "Colorado Boulevard", "Pasadena", True)),
  ("start", "Christmas Carol Goes Wrong, Ahmanson Theatre",
@@ -362,7 +362,7 @@ def build_january():
     b += intro(["January in Los Angeles gets written off as the quiet month, and it is, which is the point. The holiday crowds go home, the museums empty out, and the weather is often the best of the year between storms.",
                 "Every date, time and price was read on the organiser's or venue's own page. Where a venue does not publish a price, we link to it instead of guessing."])
     b += sec("The first week", "New Year's Day, and the last of December's shows.",
-             ["The <b>Rose Parade</b> is free if you are willing to claim a curb the afternoon before. The <b>Ahmanson</b>'s Christmas Carol Goes Wrong runs until January 10, and it is funnier after Christmas than before. For New Year's Eve itself, see the <a href=\"/guides/new-years-eve-los-angeles/\">New Year's Eve guide</a>."],
+             ["The <b>Rose Parade</b> is postponed because of the storm, and organizers are aiming for Saturday, January 2. It is free from the curb once the date is set. The <b>Ahmanson</b>'s Christmas Carol Goes Wrong runs until January 10, and it is funnier after Christmas than before. For New Year's Eve itself, see the <a href=\"/guides/new-years-eve-los-angeles/\">New Year's Eve guide</a>."],
              "first")
     b += placelist(rows("start"))
     b += sec("Art", "One big fair, two closings, one reopening.",
