@@ -251,19 +251,6 @@ DESCRIPTION:Runs Dec 21 - Dec 31. Snow falls over the village every evenin
 URL:https://palisadesvillageca.com/events/nightly-snowfall/
 END:VEVENT
 BEGIN:VEVENT
-UID:7edf320ada2994ab1800@haps.club
-DTSTAMP:20261228T000000Z
-DTSTART:20261226T180000Z
-DTEND:20261227T010000Z
-SUMMARY:Viewing Stones Show at The Huntington
-LOCATION:The Huntington\, San Marino\, 1151 Oxford Rd\, San Marino\, CA 91
- 108
-DESCRIPTION:Runs Dec 26 - Dec 30. The 37th annual show of suiseki\, stones
-  shaped by nothing but water and time. Daily 10 to 5\, reserve ahead. Pri
- ce: With admission.\nhttps://www.huntington.org/event/viewing-stones-show
-URL:https://www.huntington.org/event/viewing-stones-show
-END:VEVENT
-BEGIN:VEVENT
 UID:4afcca63ab1446a434b8@haps.club
 DTSTAMP:20261228T000000Z
 DTSTART:20270101T010000Z
@@ -452,18 +439,6 @@ DESCRIPTION:From 11 PM\, with a DJ on vinyl and a champagne toast at midni
  =24796&experienceId=888129
 URL:https://www.opentable.com/booking/experiences-availability?rid=24796&r
  estref=24796&experienceId=888129
-END:VEVENT
-BEGIN:VEVENT
-UID:9688f2da31d57e2160ec@haps.club
-DTSTAMP:20261228T000000Z
-DTSTART:20270101T160000Z
-DTEND:20270101T180000Z
-SUMMARY:Rose Parade
-LOCATION:Colorado Blvd\, Pasadena
-DESCRIPTION:Steps off at 8 AM from Green Street and Orange Grove. The rout
- e closes at 10 the night before\, so plan the walk in. Price: Free curbsi
- de.\nhttps://tournamentofroses.com/rose-parade/
-URL:https://tournamentofroses.com/rose-parade/
 END:VEVENT
 BEGIN:VEVENT
 UID:852fe6774adf0342129f@haps.club

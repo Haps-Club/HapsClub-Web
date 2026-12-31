@@ -307,21 +307,6 @@
       "addr": "15225 Palisades Village Ln, Pacific Palisades, CA 90272"
     },
     {
-      "title": "Viewing Stones Show at The Huntington",
-      "month": "DEC",
-      "day": "26",
-      "cat": "Culture",
-      "tags": "culture outdoors",
-      "area": "eastside",
-      "where": "The Huntington, San Marino",
-      "price": "With admission",
-      "link": "https://www.huntington.org/event/viewing-stones-show",
-      "tagline": "The 37th annual show of suiseki, stones shaped by nothing but water and time. Daily 10 to 5, reserve ahead.",
-      "starts": "20261226T100000",
-      "ends": "20261230T170000",
-      "addr": "1151 Oxford Rd, San Marino, CA 91108"
-    },
-    {
       "title": "John Mulaney: Mister Whatever at The Wiltern",
       "month": "DEC",
       "day": "28",
@@ -571,18 +556,17 @@
       "addr": "1633 Abbot Kinney Blvd, Venice, CA 90291"
     },
     {
-      "title": "Rose Parade",
-      "month": "JAN",
-      "day": "1",
+      "title": "Rose Parade: postponed",
+      "month": "TBA",
+      "day": "•",
       "cat": "Outdoors",
       "tags": "outdoors culture",
       "area": "eastside",
-      "where": "Colorado Blvd, Pasadena",
+      "where": "Colorado Blvd, Pasadena. Aiming for Sat, Jan 2, not confirmed",
       "price": "Free curbside",
       "link": "https://tournamentofroses.com/rose-parade/",
-      "tagline": "Steps off at 8 AM from Green Street and Orange Grove. The route closes at 10 the night before, so plan the walk in.",
-      "starts": "20270101T080000",
-      "ends": "20270101T100000"
+      "tagline": "Not happening January 1 because of the storm. Organizers are aiming for Saturday, January 2, and have not confirmed it.",
+      "ends": "20270102T235959"
     },
     {
       "title": "New Year’s Day Sound Bath at the Philosophical Research Society",

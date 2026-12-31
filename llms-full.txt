@@ -152,14 +152,6 @@ Updated 2026-12-28. Generated from https://haps.club/ data; times are America/Lo
 - Details: https://palisadesvillageca.com/events/nightly-snowfall/
 - About: Snow falls over the village every evening at 6, through New Year’s Eve. Get a coffee first and stand in it.
 
-### Viewing Stones Show at The Huntington
-- When: Saturday, December 26 to Dec 30, 10:00 AM
-- Where: The Huntington, San Marino, 1151 Oxford Rd, San Marino, CA 91108 (Eastside)
-- Price: With admission
-- Category: Culture
-- Details: https://www.huntington.org/event/viewing-stones-show
-- About: The 37th annual show of suiseki, stones shaped by nothing but water and time. Daily 10 to 5, reserve ahead.
-
 ### New Year’s Eve dinner at Azur
 - When: Thursday, December 31 to Jan 1, 5:00 PM
 - Where: Azur, Beverly Hills, 453 N Canon Dr, Beverly Hills, CA 90210 (Mid-City)
@@ -271,14 +263,6 @@ Updated 2026-12-28. Generated from https://haps.club/ data; times are America/Lo
 - Category: Music
 - Details: https://www.opentable.com/booking/experiences-availability?rid=24796&restref=24796&experienceId=888129
 - About: From 11 PM, with a DJ on vinyl and a champagne toast at midnight. Prepay on OpenTable; other drinks are on your tab.
-
-### Rose Parade
-- When: Friday, January 1, 8:00 AM
-- Where: Colorado Blvd, Pasadena (Eastside)
-- Price: Free curbside
-- Category: Outdoors
-- Details: https://tournamentofroses.com/rose-parade/
-- About: Steps off at 8 AM from Green Street and Orange Grove. The route closes at 10 the night before, so plan the walk in.
 
 ### New Year’s Day Sound Bath at the Philosophical Research Society
 - When: Friday, January 1, 2:00 PM
@@ -491,6 +475,7 @@ Updated 2026-12-28. Generated from https://haps.club/ data; times are America/Lo
 - [The World Stage: Thursday Jam](https://theworldstage.org): The World Stage, Leimert Park · Mid-City
 
 ### Outdoors
+- [Rose Parade: postponed](https://tournamentofroses.com/rose-parade/): Colorado Blvd, Pasadena. Aiming for Sat, Jan 2, not confirmed · Eastside
 - [Enchanted: Forest of Light at Descanso Gardens](https://www.descansogardens.org/enchanted/): Descanso Gardens, La Cañada Flintridge, 1418 Descanso Dr, La Cañada Flintridge, CA 91011 · Eastside
 - [Venice Run Club — Long Run Saturday](https://venicerunclub.co/pages/schedule): 2150 Dell Ave, Venice · Westside
 - [Get on the water in the Marina](https://visitmdr.com/play/activities-marina-del-rey): Marina del Rey · Westside
@@ -500,6 +485,7 @@ Updated 2026-12-28. Generated from https://haps.club/ data; times are America/Lo
 
 ## Newsletter archive
 
+- [New Year’s Eve. Free to Fancy](https://haps.club/archive/2026-12-29-new-years-eve-free-to-fancy/) (2026-12-29): My top five for New Year’s Eve from Beverly Hills to the Westside, then 15 picks sorted by price. Plus the waitlist for ŌWA on January 12.
 - [Thank You. Venice Is Next](https://haps.club/archive/2026-12-22-thank-you-venice-is-next/) (2026-12-22): Thank you for STOA and the dinner. Next up: OWA in Venice on January 12, plus picks for Christmas Eve and New Year’s Eve.
 - [Tacos, Carols and a Long Table](https://haps.club/archive/2026-12-15-tacos-carols-and-a-long-table/) (2026-12-15): Our dinner in Santa Monica on Thursday, plus holiday sing-alongs, Ghibli on the big screen and a free show Downtown.
 - [Wine, Boats and a Big Table](https://haps.club/archive/2026-12-08-wine-boats-and-a-big-table/) (2026-12-08): Happy hour at STOA tomorrow, our dinner next Thursday, and lit-up boats on Saturday.
